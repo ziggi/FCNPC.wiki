@@ -8,7 +8,7 @@ Everything in the plugin is prefixed with `FCNPC_`.
 * Optionally, [MapAndreas v1.2.1](http://forum.sa-mp.com/showthread.php?t=275492).
 
 ## Download
-The latest version can be found on the [releases page](../../releases).
+The latest version can be found on the [releases page](../releases).
 
 ## Installation
 * Put the `FCNPC.inc` file in the `pawno/include` folder.
