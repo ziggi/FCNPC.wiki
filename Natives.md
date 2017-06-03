@@ -14,4 +14,4 @@
 >   * `npcid`: The ID of the NPC to destroy.
 > * **Return values:**
 >   * `1`: The function executed successfully.
->   * `0`: The function failed to execute. An invalid playerid was given.
+>   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC.
