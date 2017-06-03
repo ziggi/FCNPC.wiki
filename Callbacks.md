@@ -35,4 +35,4 @@ Gets called when an NPC gets [respawned](./Natives#fcnpc_respawn).
 >   * `weaponid`: The ID of the [reason](http://wiki.sa-mp.com/wiki/Weapons) for the player's death.
 > * **Return values:** This callback does not handle returns.
 
-Gets called when an NPC gets [killed programmatically](./Natives#fcnpc_kill), or gets killed by another player.
+Gets called when an NPC gets killed [programmatically](./Natives#fcnpc_kill), or gets killed by another player, or gets killed by being inside an exploding vehicle. 
