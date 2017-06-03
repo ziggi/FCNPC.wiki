@@ -7,7 +7,7 @@ Questions can be asked in the [forum thread](http://forum.sa-mp.com/showthread.p
 ## Requirements
 * A [samp version](https://www.sa-mp.com/download.php) which is compatible with the latest FCNPC version.
 * Optionally, [MapAndreas v1.2.1](http://forum.sa-mp.com/showthread.php?t=275492).
-* Optionally, [foreach](https://github.com/Open-GTO/foreach), for add ability to use: `foreach (new npcid : FCNPC)`.
+* Optionally, [foreach](https://github.com/Open-GTO/foreach), to add the ability to use: `foreach (new npcid : FCNPC)`.
 
 ## Download
 The latest version can be found on the [releases page](/ziggi/FCNPC/releases).
