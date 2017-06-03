@@ -66,7 +66,7 @@ Kill an NPC.
 # Animations
 #### <a name="fcnpc_setanimation">FCNPC_SetAnimation`(npcid, animationid, Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
 > * **Parameters:**
->   * `npcid`: The ID of the NPC to destroy.
+>   * `npcid`: The ID of the NPC to set the animation of.
 >   * `animationid`: The ID of the animation.
 >   * `Float:fDelta`: The speed to play the animation.
 >   * `loop`: If set to 1, the animation will loop. If set to 0, the animation will play once.
@@ -82,7 +82,7 @@ Sets animation to NPC by changing sync data. Animation is replayed after restrea
 
 #### <a name="fcnpc_setanimationbyname">FCNPC_SetAnimationByName`(npcid, name[], Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
 > * **Parameters:**
->   * `npcid`: The ID of the NPC to destroy.
+>   * `npcid`: The ID of the NPC to set the animation of.
 >   * `name[]`: The name of the animation. Mask: `LIBNAME:ANIMNAME` (ex: `PED:WALK_DRUNK`).
 >   * `Float:fDelta`: The speed to play the animation.
 >   * `loop`: If set to 1, the animation will loop. If set to 0, the animation will play once.
@@ -98,7 +98,7 @@ Sets the animation to the NPC by changing sync data. Animation is replayed after
 
 #### <a name="fcnpc_resetanimation">FCNPC_ResetAnimation`(npcid)`</a>
 > * **Parameters:**
->   * `npcid`: The ID of the NPC to destroy.
+>   * `npcid`: The ID of the NPC to reset the animation of.
 > * **Return values:**
 >   * `1`: The function executed successfully.
 >   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC.
@@ -107,7 +107,7 @@ Resets the animation to the NPC by changing the sync data.
 
 #### <a name="fcnpc_getanimation">FCNPC_GetAnimation`(npcid, &animationid = 0, &Float:fDelta = 4.1, &loop = 0, &lockx = 1, &locky = 1, &freeze = 0, &time = 1)`</a>
 > * **Parameters:**
->   * `npcid`: The ID of the NPC to destroy.
+>   * `npcid`: The ID of the NPC to get the animation of.
 >   * `&animationid`: The name of the animation. Mask: `LIBNAME:ANIMNAME` (ex: `PED:WALK_DRUNK`).
 >   * `&Float:fDelta`: The speed to play the animation.
 >   * `&loop`: If set to 1, the animation will loop. If set to 0, the animation will play once.
@@ -123,7 +123,7 @@ Gets the animation from the NPC sync data.
 
 #### <a name="fcnpc_applyanimation">FCNPC_ApplyAnimation`(npcid, animlib[], animname[], Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
 > * **Parameters:**
->   * `npcid`: The ID of the NPC to destroy.
+>   * `npcid`: The ID of the NPC to set the animation of.
 >   * `animlib[]`: The animation library from which to apply an animation.
 >   * `animname[]`: The name of the animation to apply, within the specified library.
 >   * `Float:fDelta`: The speed to play the animation.
@@ -140,7 +140,7 @@ Sends the RPC packets to the streamed players, works like ApplyAnimation (should
 
 #### <a name="fcnpc_clearanimations">FCNPC_ClearAnimations`(npcid)`</a>
 > * **Parameters:**
->   * `npcid`: The ID of the NPC to destroy.
+>   * `npcid`: The ID of the NPC to clear the animations of.
 > * **Return values:**
 >   * `1`: The function executed successfully.
 >   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC.
