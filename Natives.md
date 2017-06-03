@@ -1,6 +1,6 @@
 [Home](Home) ▸ **Natives**
 
-#### <a name="FCNPC_Create">FCNPC_Create`(name[])`</a>
+#### <a name="fcnpc_create">FCNPC_Create`(name[])`</a>
 > * **Parameters:**
 >   * `name[]`: The playername the NPC should have. See [SetPlayerName](http://wiki.sa-mp.com/wiki/SetPlayerName) for any restrictions.
 > * **Return values:**
@@ -9,7 +9,7 @@
 
 Connect an NPC to the server.
 
-#### <a name="FCNPC_Destroy">FCNPC_Destroy`(npcid)`</a>
+#### <a name="fcnpc_destroy">FCNPC_Destroy`(npcid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to destroy.
 > * **Return values:**
@@ -18,7 +18,7 @@ Connect an NPC to the server.
 
 Disconnect an NPC from the server.
 
-#### <a name="FCNPC_Spawn">FCNPC_Spawn`(npcid, skinid, Float:x, Float:y, Float:z)`</a>
+#### <a name="fcnpc_spawn">FCNPC_Spawn`(npcid, skinid, Float:x, Float:y, Float:z)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to spawn.
 >   * `skinid`: The ID of the [skin](http://wiki.sa-mp.com/wiki/Skins) the NPC should use.
@@ -34,7 +34,7 @@ Disconnect an NPC from the server.
 
 Spawn an NPC for the **first** time.
 
-#### <a name="FCNPC_Respawn">FCNPC_Respawn`(npcid)`</a>
+#### <a name="fcnpc_respawn">FCNPC_Respawn`(npcid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to respawn.
 > * **Return values:**
@@ -49,7 +49,7 @@ Spawn an NPC for the **first** time.
 
 Respawn an NPC.
 
-#### <a name="FCNPC_Kill">FCNPC_Kill`(npcid)`</a>
+#### <a name="fcnpc_kill">FCNPC_Kill`(npcid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to kill.
 > * **Return values:**
@@ -64,7 +64,7 @@ Respawn an NPC.
 Kill an NPC.
 
 # Animations
-#### <a name="FCNPC_SetAnimation">FCNPC_SetAnimation`(npcid, animationid, Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
+#### <a name="fcnpc_setanimation">FCNPC_SetAnimation`(npcid, animationid, Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to destroy.
 >   * `animationid`: The ID of the animation.
@@ -80,7 +80,7 @@ Kill an NPC.
 
 Sets animation to NPC by changing sync data. Animation is replayed after restreaming. Needs to use FCNPC_ResetAnimation (with small delay) before replay the current animation.
 
-#### <a name="FCNPC_SetAnimationByName">FCNPC_SetAnimationByName`(npcid, name[], Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
+#### <a name="fcnpc_setanimationbyname">FCNPC_SetAnimationByName`(npcid, name[], Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to destroy.
 >   * `name[]`: The name of the animation. Mask: `LIBNAME:ANIMNAME` (ex: `PED:WALK_DRUNK`).
@@ -96,7 +96,7 @@ Sets animation to NPC by changing sync data. Animation is replayed after restrea
 
 Sets the animation to the NPC by changing sync data. Animation is replayed after restreaming. Needs to use FCNPC_ResetAnimation (with small delay) before replay the current animation.
 
-#### <a name="FCNPC_ResetAnimation">FCNPC_ResetAnimation`(npcid)`</a>
+#### <a name="fcnpc_resetanimation">FCNPC_ResetAnimation`(npcid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to destroy.
 > * **Return values:**
@@ -105,7 +105,7 @@ Sets the animation to the NPC by changing sync data. Animation is replayed after
 
 Resets the animation to the NPC by changing the sync data.
 
-#### <a name="FCNPC_GetAnimation">FCNPC_GetAnimation`(npcid, &animationid = 0, &Float:fDelta = 4.1, &loop = 0, &lockx = 1, &locky = 1, &freeze = 0, &time = 1)`</a>
+#### <a name="fcnpc_getanimation">FCNPC_GetAnimation`(npcid, &animationid = 0, &Float:fDelta = 4.1, &loop = 0, &lockx = 1, &locky = 1, &freeze = 0, &time = 1)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to destroy.
 >   * `&animationid`: The name of the animation. Mask: `LIBNAME:ANIMNAME` (ex: `PED:WALK_DRUNK`).
@@ -121,7 +121,7 @@ Resets the animation to the NPC by changing the sync data.
 
 Gets the animation from the NPC sync data.
 
-#### <a name="FCNPC_ApplyAnimation">FCNPC_ApplyAnimation`(npcid, animlib[], animname[], Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
+#### <a name="fcnpc_applyanimation">FCNPC_ApplyAnimation`(npcid, animlib[], animname[], Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to destroy.
 >   * `animlib[]`: The animation library from which to apply an animation.
@@ -138,7 +138,7 @@ Gets the animation from the NPC sync data.
 
 Sends the RPC packets to the streamed players, works like ApplyAnimation (should be recalled after restreaming).
 
-#### <a name="FCNPC_ClearAnimations">FCNPC_ClearAnimations`(npcid)`</a>
+#### <a name="fcnpc_clearanimations">FCNPC_ClearAnimations`(npcid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to destroy.
 > * **Return values:**
