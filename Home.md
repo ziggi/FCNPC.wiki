@@ -51,3 +51,31 @@ public OnPlayerStreamOut(playerid, forplayerid)
 	return 1;
 }
 ```
+
+## FCNPC Developers
+If you would like to help develop this plugin, you need to download the sources and build the project.
+### Sources
+To download the sources, use the following git command:
+```bash
+git clone --recursive https://github.com/ziggi/FCNPC.git
+```
+Note the use of the `--recursive` argument, because this repository contains submodules.
+
+### Building
+To build the project you can use [Visual Studio](https://www.visualstudio.com/). To generate the project you can use [CMake](https://cmake.org/).<br />
+On Windows, execute the following commands. This example is for Visual Studio 12 2013:
+```bash
+cd FCNPC
+mkdir build
+cd build
+cmake .. -G "Visual Studio 12"
+```
+
+On Linux, execute the following commands:
+```bash
+cd FCNPC
+mkdir build
+cd build
+cmake ..
+make
+```
