@@ -11,7 +11,7 @@
 >   * Defaults to `50` if not set manually in any script.
 >   * If you change this in one of your running scripts, it will change in every other running script as well. In other words, this is a global value.
 
-Set the update rate at which the plugin should update every NPC.
+Set the update rate at which the plugin should [update](./Callbacks#onupdate) every NPC.
 
 #### <a name="fcnpc_initmapandreas">FCNPC_InitMapAndreas`(address)`</a>
 > * **Parameters:**
