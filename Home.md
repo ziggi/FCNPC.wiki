@@ -19,3 +19,30 @@ The latest version can be found on the [releases page](../releases).
 * Put the `FCNPC.inc` file in the `pawno/include` folder.
 * Put `#include <FCNPC>` in the filterscript/gamemode you want to use the plugin in.
 * Any [redefinitions](./Definitions) should be put before `#include <FCNPC>`.
+* Declare the following callbacks in at least one of your scripts, if not done already:
+```Pawn
+public OnPlayerGiveDamage(playerid, damagedid, Float: amount, weaponid, bodypart)
+{
+	return 0;
+}
+
+public OnPlayerTakeDamage(playerid, issuerid, Float: amount, weaponid, bodypart)
+{
+	return 0;
+}
+
+public OnPlayerWeaponShot(playerid, weaponid, hittype, hitid, Float:fX, Float:fY, Float:fZ)
+{
+	return 1;
+}
+
+public OnPlayerStreamIn(playerid, forplayerid)
+{
+	return 1;
+}
+
+public OnPlayerStreamOut(playerid, forplayerid)
+{
+	return 1;
+}
+```
