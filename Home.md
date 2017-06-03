@@ -7,9 +7,10 @@ Questions can be asked in the [forum thread](http://forum.sa-mp.com/showthread.p
 ## Requirements
 * A [samp version](https://www.sa-mp.com/download.php) which is compatible with the latest FCNPC version.
 * Optionally, [MapAndreas v1.2.1](http://forum.sa-mp.com/showthread.php?t=275492).
+* Optionally, [foreach](https://github.com/Open-GTO/foreach), for add ability to use: `foreach (new npcid : FCNPC)`.
 
 ## Download
-The latest version can be found on the [releases page](../releases).
+The latest version can be found on the [releases page](/ziggi/FCNPC/releases).
 
 ## Installation
 * Create a `plugins` folder in the root of the server directory if one does not already exist.
@@ -63,12 +64,12 @@ Note the use of the `--recursive` argument, because this repository contains sub
 
 ### Building
 To build the project you can use [Visual Studio](https://www.visualstudio.com/). To generate the project you can use [CMake](https://cmake.org/).<br />
-On Windows, execute the following commands. This example is for Visual Studio 12 2013:
+On Windows, execute the following commands. This example is for Visual Studio 14 2017:
 ```bash
 cd FCNPC
 mkdir build
 cd build
-cmake .. -G "Visual Studio 12"
+cmake .. -G "Visual Studio 14 (2017)"
 ```
 
 On Linux, execute the following commands:
