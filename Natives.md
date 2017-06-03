@@ -1,5 +1,6 @@
 [Home](Home) ▸ **Natives**
 
+# General
 #### <a name="fcnpc_create">FCNPC_Create`(name[])`</a>
 > * **Parameters:**
 >   * `name[]`: The playername the NPC should have. See [SetPlayerName](http://wiki.sa-mp.com/wiki/SetPlayerName) for any restrictions.
@@ -63,6 +64,7 @@ Respawn an NPC.
 
 Kill an NPC.
 
+# Checks
 #### <a name="fcnpc_isspawned">FCNPC_IsSpawned`(npcid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to check.
