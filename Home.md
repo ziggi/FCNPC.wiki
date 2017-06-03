@@ -19,6 +19,11 @@ The latest version can be found on the [releases page](../releases).
 * Put the `FCNPC.inc` file in the `pawno/include` folder.
 * Put `#include <FCNPC>` in the filterscript/gamemode you want to use the plugin in.
 * Any [redefinitions](./Definitions) should be put before `#include <FCNPC>`.
+* If your NPCs will use MapAndreas, initialize MapAndreas as follows if not done already. If your script is a gamemode, put the following lines under [OnGameModeInit](http://wiki.sa-mp.com/wiki/OnGameModeInit). If it is a filterscript, put them under [OnFilterScriptInit](http://wiki.sa-mp.com/wiki/OnFilterScriptInit).
+```Pawn
+MapAndreas_Init(MAP_ANDREAS_MODE_FULL);
+FCNPC_InitMapAndreas(MapAndreas_GetAddress());
+```
 * Declare the following callbacks in at least one of your scripts, if not done already:
 ```Pawn
 public OnPlayerGiveDamage(playerid, damagedid, Float: amount, weaponid, bodypart)
