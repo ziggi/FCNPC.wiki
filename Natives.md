@@ -14,7 +14,7 @@ Connect an NPC to the server.
 >   * `npcid`: The ID of the NPC to destroy.
 > * **Return values:**
 >   * `1`: The function executed successfully.
->   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC.
+>   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC.
 
 Disconnect an NPC from the server.
 
@@ -27,7 +27,7 @@ Disconnect an NPC from the server.
 >   * `Float:z`: The Z coordinate to position the NPC at.
 > * **Return values:**
 >   * `1`: The function executed successfully.
->   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC, or the NPC is already spawned.
+>   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC, or the NPC is already spawned.
 > * **Notes:**
 >   * The NPC will have `100.0` health, `0.0` armour, [weapon](http://wiki.sa-mp.com/wiki/Weapons) `Fist` with ammo `0` and ammoInClip `0`, [special action](http://wiki.sa-mp.com/wiki/SpecialActions) `SPECIAL_ACTION_NONE` and [player state](http://wiki.sa-mp.com/wiki/Playerstates) `PLAYER_STATE_ONFOOT`.
 >   * If the NPC has already been spawned a **first** time or is dead, use [FCNPC_Respawn](#fcnpc_respawn) instead.
@@ -39,7 +39,7 @@ Spawn an NPC for the **first** time.
 >   * `npcid`: The ID of the NPC to respawn.
 > * **Return values:**
 >   * `1`: The function executed successfully.
->   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC, or the NPC is not yet spawned a **first** time.
+>   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC, or the NPC is not yet spawned a **first** time.
 > * **Notes:**
 >   * If the NPC was previously dead, his health will be reset to `100.0` and his armour to `0.0`. If not, his health and armour will not change.
 >   * The NPC will respawn on the position he is currently at, face the angle he has currently and perform the [special action](http://wiki.sa-mp.com/wiki/SpecialActions) he is performing currently.
@@ -54,7 +54,7 @@ Respawn an NPC.
 >   * `npcid`: The ID of the NPC to kill.
 > * **Return values:**
 >   * `1`: The function executed successfully.
->   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC, or the NPC is already dead.
+>   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC, or the NPC is already dead.
 > * **Notes:**
 >   * The killerid will be `INVALID_PLAYER_ID` and the [reason](http://wiki.sa-mp.com/wiki/Weapons) will be `Suicide`.
 >   * The NPC will stop aiming, his [player state](http://wiki.sa-mp.com/wiki/Playerstates) will be set to `PLAYER_STATE_WASTED`, his [keys](http://wiki.sa-mp.com/wiki/Keys) will be set to `KEY_NONE` and the his velocity will be set to `0.0, 0.0, 0.0`.
@@ -62,6 +62,60 @@ Respawn an NPC.
 >   * If the NPC was previously playing back a node, it will be stopped and [OnFinishNode](./Callbacks#onfinishnode) will be called. The NPC's [keys](http://wiki.sa-mp.com/wiki/Keys) will be reset to `KEY_NONE` again and the NPC's velocity will be reset to `0.0, 0.0, 0.0` again.
 
 Kill an NPC.
+
+#### <a name="fcnpc_isspawned">FCNPC_IsSpawned`(npcid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC to check.
+> * **Return values:**
+>   * `1`: The function executed successfully. The NPC is spawned.
+>   * `0`:
+>     * The function executed successfully. The NPC is not spawned.
+>     * The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC.
+
+Checks whether an NPC is spawned.
+
+#### <a name="fcnpc_isdead">FCNPC_IsDead`(npcid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC to check.
+> * **Return values:**
+>   * `1`: The function executed successfully. The NPC is dead.
+>   * `0`:
+>     * The function executed successfully. The NPC is not dead.
+>     * The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC.
+
+Checks whether an NPC is dead ([player state](http://wiki.sa-mp.com/wiki/Playerstates) == `PLAYER_STATE_WASTED`).
+
+#### <a name="fcnpc_isvalid">FCNPC_IsValid`(npcid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC to check.
+> * **Return values:**
+>   * `1`: The function executed successfully. The given ID is a valid playerid, is online and is an NPC.
+>   * `0`: The function executed successfully. The given ID is an invalid playerid, or the playerid given is not online, or the playerid given is not an NPC.
+
+Checks whether a given ID is a valid NPC.
+
+#### <a name="fcnpc_isstreamedin">FCNPC_IsStreamedIn`(npcid, forplayerid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC to check.
+>   * `forplayerid`: The ID of the player to check.
+> * **Return values:**
+>   * `1`: The function executed successfully. The NPC is streamed in for the given player.
+>   * `0`:
+>     * The function executed successfully. The NPC is not streamed in for the given player.
+>     * The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC, or the forplayerid given was invalid, or the forplayerid given was not online, or the given forplayerid is the NPC.
+
+Checks whether an NPC is streamed in for the given player.
+
+#### <a name="fcnpc_isstreamedinforanyone">FCNPC_IsStreamedForAnyone`(npcid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC to check.
+> * **Return values:**
+>   * `1`: The function executed successfully. The NPC is streamed in for at least one player.
+>   * `0`:
+>     * The function executed successfully. The NPC is not streamed in for any player.
+>     * The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC.
+
+Checks whether an NPC is streamed in for any player.
 
 # Animations
 #### <a name="fcnpc_setanimation">FCNPC_SetAnimation`(npcid, animationid, Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
