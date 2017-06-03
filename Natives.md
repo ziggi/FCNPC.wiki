@@ -6,9 +6,10 @@
 >   * `rate`: The time in ms the NPCs update.
 > * **Return values:**
 >   * `1`: The function executed successfully.
->   * `0`: The function failed to execute. A rate < 0 was given.
+>   * `0`: The function failed to execute. A rate < `0` was given.
 > * **Notes:**
 >   * Defaults to `50` if not set manually in any script.
+>   * A value < `5` will be act as `5`, since the SA-MP server has a sleep time of 5ms.
 >   * If you change this in one of your running scripts, it will change in every other running script as well. In other words, this is a global value.
 
 Set the update rate at which the plugin should [update](./Callbacks#onupdate) every NPC.
