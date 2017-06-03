@@ -18,8 +18,38 @@ Connect an NPC to the server.
 
 Disconnect an NPC from the server.
 
-# Animations
 
+
+
+
+#### <a name="FCNPC_Spawn">FCNPC_Spawn`(npcid, skinid, Float:x, Float:y, Float:z)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC to spawn.
+>   * `skinid`: The ID of the [skin](http://wiki.sa-mp.com/wiki/Skins) the NPC should use.
+>   * `Float:x`: The X coordinate to position the NPC at.
+>   * `Float:y`: The Y coordinate to position the NPC at.
+>   * `Float:z`: The Z coordinate to position the NPC at.
+> * **Return values:**
+>   * `1`: The function executed successfully.
+>   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC, or the NPC is already spawned.
+> * **Notes:**
+>   * The NPC will have `100.0` health, `0.0` armour, [weapon](http://wiki.sa-mp.com/wiki/Weapons) `Fist` with ammo `0` and ammoInClip `0`, [special action](http://wiki.sa-mp.com/wiki/SpecialActions) `SPECIAL_ACTION_NONE` and [player state](http://wiki.sa-mp.com/wiki/Playerstates) `PLAYER_STATE_ONFOOT`.
+>   * If the NPC has already been spawned a first time or is dead, use [FCNPC_Respawn](#fcnpc_respawn) instead.
+
+Spawn an NPC for the **first** time.
+
+
+
+
+
+
+
+
+
+
+
+
+# Animations
 #### <a name="FCNPC_SetAnimation">FCNPC_SetAnimation`(npcid, animationid, Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to destroy.
