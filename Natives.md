@@ -18,10 +18,6 @@ Connect an NPC to the server.
 
 Disconnect an NPC from the server.
 
-
-
-
-
 #### <a name="FCNPC_Spawn">FCNPC_Spawn`(npcid, skinid, Float:x, Float:y, Float:z)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to spawn.
@@ -34,7 +30,7 @@ Disconnect an NPC from the server.
 >   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC, or the NPC is already spawned.
 > * **Notes:**
 >   * The NPC will have `100.0` health, `0.0` armour, [weapon](http://wiki.sa-mp.com/wiki/Weapons) `Fist` with ammo `0` and ammoInClip `0`, [special action](http://wiki.sa-mp.com/wiki/SpecialActions) `SPECIAL_ACTION_NONE` and [player state](http://wiki.sa-mp.com/wiki/Playerstates) `PLAYER_STATE_ONFOOT`.
->   * If the NPC has already been spawned a first time or is dead, use [FCNPC_Respawn](#fcnpc_respawn) instead.
+>   * If the NPC has already been spawned a **first** time or is dead, use [FCNPC_Respawn](#fcnpc_respawn) instead.
 
 Spawn an NPC for the **first** time.
 
@@ -44,10 +40,20 @@ Spawn an NPC for the **first** time.
 
 
 
+#### <a name="FCNPC_Respawn">FCNPC_Respawn`(npcid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC to respawn.
+> * **Return values:**
+>   * `1`: The function executed successfully.
+>   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC, or the NPC is not yet spawned a **first** time.
+> * **Notes:**
+>   * If the NPC was previously dead, his health will be reset to `100.0` and his armour to `0.0`. If not, his health and armour will not change.
+>   * The NPC will respawn on the position he is currently at, face the angle he has currently and perform the [special action](http://wiki.sa-mp.com/wiki/SpecialActions) he is performing currently.
+>   * If the NPC was previously playing back a recording, it will be briefly paused and be then resumed again.
+>   * The NPC's [player state](http://wiki.sa-mp.com/wiki/Playerstates) will be reset to `PLAYER_STATE_ONFOOT` no matter what. If he was previously in a vehicle, he will be put back in that vehicle on the seat he was previously and his state will be set to `PLAYER_STATE_DRIVER` or `PLAYER_STATE_PASSENGER` accordingly. He will also assume the position and facing angle of the vehicle.
+>   * If the NPC has not yet been spawned a **first** time, use [FCNPC_Spawn](#fcnpc_spawn) instead.
 
-
-
-
+Respawn an NPC.
 
 # Animations
 #### <a name="FCNPC_SetAnimation">FCNPC_SetAnimation`(npcid, animationid, Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
