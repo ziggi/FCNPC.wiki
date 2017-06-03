@@ -18,6 +18,8 @@ Connect an NPC to the server.
 
 Disconnect an NPC from the server.
 
+# Animations
+
 #### <a name="FCNPC_SetAnimation">FCNPC_SetAnimation`(npcid, animationid, Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to destroy.
