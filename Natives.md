@@ -1,6 +1,6 @@
 [Home](Home) ▸ **Natives**
 
-# General
+# Global
 #### <a name="fcnpc_setupdaterate">FCNPC_SetUpdateRate`(rate)`</a>
 > * **Parameters:**
 >   * `rate`: The time in ms the NPCs update.
@@ -18,10 +18,14 @@ Set the update rate at which the plugin should update every NPC.
 >   * `address`: The address returned by [MapAndreas_GetAddress](http://forum.sa-mp.com/showpost.php?p=3130004&postcount=153).
 > * **Return values:**
 >   * `1`: The function executed successfully. The NPCs can now use MapAndreas.
->   * `0`: The function failed to execute. MapAndreas is not inited and therefore the given address was `NULL` or `0`. Use [MapAndreas_Init](http://forum.sa-mp.com/showthread.php?t=275492) first.
+>   * `0`: The function failed to execute. MapAndreas is not inited and therefore the given address was `0`. Use [MapAndreas_Init](http://forum.sa-mp.com/showthread.php?t=275492) first.
+> * **Notes:**
+>   * The NPCs can't use MapAndreas if not set manually in any script.
+>   * If you change this in one of your running scripts, it will change in every other running script as well. In other words, this is a global value.
 
 Stores the memory address of MapAndreas in the FCNPC plugin so that the map data doesn't have to be loaded a second time and is only present in MapAndreas.
 
+# General
 #### <a name="fcnpc_create">FCNPC_Create`(name[])`</a>
 > * **Parameters:**
 >   * `name[]`: The playername the NPC should have. See [SetPlayerName](http://wiki.sa-mp.com/wiki/SetPlayerName) for any restrictions.
