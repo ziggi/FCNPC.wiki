@@ -11,6 +11,10 @@ Everything in the plugin is prefixed with `FCNPC_`.
 The latest version can be found on the [releases page](../releases).
 
 ## Installation
+* Create a `plugins` folder in the root of the server directory if one does not already exist.
+* Put the `fcnpc.dll` file (for Windows) or the `fcnpc.so` file (for Linux) in the `plugins` folder.
+* Add a `plugins` line in the `server.cfg` file if one does not already exist.
+* Add `fcnpc` (for Windows) or `fcnpc.so` (for Linux) to that line. If there is already another plugin on that line separate the plugins by using a space between them.
 * Put the `FCNPC.inc` file in the `pawno/include` folder.
 * Put `#include <FCNPC>` in the filterscript/gamemode you want to use the plugin in.
 * Any [redefinitions](./Definitions) should be put before `#include <FCNPC>`.
