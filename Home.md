@@ -19,7 +19,6 @@ The latest version can be found on the [releases page](/ziggi/FCNPC/releases).
 * Add `fcnpc` (for Windows) or `fcnpc.so` (for Linux) to that line. If there is already another plugin on that line separate the plugins by using a space between them.
 * Put the `FCNPC.inc` file in the `pawno/include` folder.
 * Put `#include <FCNPC>` in the filterscript/gamemode you want to use the plugin in.
-* Any [redefinitions](./Definitions) should be put before `#include <FCNPC>`.
 * If your NPCs will use MapAndreas, initialize MapAndreas as follows if not done already. If your script is a gamemode, put the following lines under [OnGameModeInit](http://wiki.sa-mp.com/wiki/OnGameModeInit). If it is a filterscript, put them under [OnFilterScriptInit](http://wiki.sa-mp.com/wiki/OnFilterScriptInit).
 ```Pawn
 MapAndreas_Init(MAP_ANDREAS_MODE_FULL);
