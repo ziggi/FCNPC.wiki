@@ -1,4 +1,5 @@
-Everything in the plugin is prefixed with `FCNPC_`.
+Everything in the plugin is prefixed with `FCNPC_`.<br />
+Questions can be asked in the [forum thread](http://forum.sa-mp.com/showthread.php?t=428066), or in the [Russian forum thread](http://forum.sa-mp.com/showthread.php?t=602965).
 * [Definitions](./Definitions)
 * [Callbacks](./Callbacks)
 * [Natives](./Natives)
