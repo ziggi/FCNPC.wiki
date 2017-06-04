@@ -231,3 +231,122 @@ Sends the RPC packets to the streamed players, works like ApplyAnimation (should
 >   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC.
 
 Clears all animations for the given player by sending RPC packet to the streamed players, works like ClearAnimations.
+
+# Move path
+#### <a name="fcnpc_createmovepath">FCNPC_CreateMovePath`()`</a>
+> * **Return values:**
+>   * The function returns created move path id.
+
+Creates new move path.
+
+#### <a name="fcnpc_destroymovepath">FCNPC_DestroyMovePath`(pathid)`</a>
+> * **Parameters:**
+>   * `pathid`: The ID of the move path.
+> * **Return values:**
+>   * `1`: The function executed successfully.
+>   * `0`: The function failed to execute. An invalid move path id was given.
+
+Destroys move path from the memory.
+
+#### <a name="fcnpc_isvalidmovepath">FCNPC_IsValidMovePath`(pathid)`</a>
+> * **Parameters:**
+>   * `pathid`: The ID of the move path.
+> * **Return values:**
+>   * `1`: The function executed successfully. The move path is valid.
+>   * `0`: The function failed to execute. An invalid move path id was given.
+
+Checks whether a move path is valid.
+
+#### <a name="fcnpc_addpointtopath">FCNPC_AddPointToPath`(pathid, Float:x, Float:y, Float:z)`</a>
+> * **Parameters:**
+>   * `pathid`: The ID of the move path.
+>   * `Float:x`: The X coordinate to position the point at.
+>   * `Float:y`: The Y coordinate to position the point at.
+>   * `Float:z`: The Z coordinate to position the point at.
+> * **Return values:**
+>   * `1`: The function executed successfully.
+>   * `0`: The function failed to execute. An invalid move path id was given.
+
+Adds point to the move path.
+
+#### <a name="fcnpc_addpointstopath">FCNPC_AddPointsToPath`(pathid, Float:points[][3], const size = sizeof(points))`</a>
+> * **Parameters:**
+>   * `pathid`: The ID of the move path.
+>   * `Float:points[][3]`: The array of the array of coordinate points.
+>   * `size`: The size of the `points` array. Default is `sizeof(points)`.
+> * **Return values:**
+>   * `1`: The function executed successfully.
+>   * `0`: The function failed to execute. An invalid move path id was given.
+
+Adds points to the move path.
+
+#### <a name="fcnpc_addpointstopath2">FCNPC_AddPointsToPath2`(pathid, Float:points_x[], Float:points_y[], Float:points_z[], const size = sizeof(points_x))`</a>
+> * **Parameters:**
+>   * `pathid`: The ID of the move path.
+>   * `Float:points_x[]`: The array of the X coordinate points.
+>   * `Float:points_y[]`: The array of the Y coordinate points.
+>   * `Float:points_z[]`: The array of the Z coordinate points.
+>   * `size`: The size of the `points` arrays. Default is `sizeof(points_x)`.
+> * **Return values:**
+>   * `1`: The function executed successfully.
+>   * `0`: The function failed to execute. An invalid move path id was given.
+
+Adds points to the move path.
+
+#### <a name="fcnpc_removepointfrompath">FCNPC_RemovePointFromPath`(pathid, pointid)`</a>
+> * **Parameters:**
+>   * `pathid`: The ID of the move path.
+>   * `pointid`: The ID of the move path point.
+> * **Return values:**
+>   * `1`: The function executed successfully.
+>   * `0`: The function failed to execute. An invalid move path id or point id was given.
+
+Removes point from the move path.
+
+#### <a name="fcnpc_isvalidmovepoint">FCNPC_IsValidMovePoint`(pathid, pointid)`</a>
+> * **Parameters:**
+>   * `pathid`: The ID of the move path.
+>   * `pointid`: The ID of the move path point.
+> * **Return values:**
+>   * `1`: The function executed successfully. The move path point is valid.
+>   * `0`: The function failed to execute. An invalid move path id or point id was given.
+
+Checks whether a move path point is valid.
+
+#### <a name="fcnpc_getmovepoint">FCNPC_GetMovePoint`(pathid, pointid, &Float:x, &Float:y, &Float:z)`</a>
+> * **Parameters:**
+>   * `pathid`: The ID of the move path.
+>   * `pointid`: The ID of the move path point.
+>   * `&Float:x`: The X coordinate to position the point at.
+>   * `&Float:y`: The Y coordinate to position the point at.
+>   * `&Float:z`: The Z coordinate to position the point at.
+> * **Return values:**
+>   * `1`: The function executed successfully.
+>   * `0`: The function failed to execute. An invalid move path id or point id was given.
+
+Gets a move path point coordinates.
+
+#### <a name="fcnpc_getnumbermovepoint">FCNPC_GetNumberMovePoint`(pathid)`</a>
+> * **Parameters:**
+>   * `pathid`: The ID of the move path.
+> * **Return values:**
+>   * `-1`: The function failed to execute. An invalid move path id was given.
+>   * The number of the move points in the move path.
+
+Gets the number of the move points in the move path.
+
+#### <a name="fcnpc_gobymovepath">FCNPC_GoByMovePath`(npcid, pathid, type = MOVE_TYPE_AUTO, Float:speed = MOVE_SPEED_AUTO, bool:UseMapAndreas = false, Float:radius = 0.0, bool:setangle = true, Float:dist_offset = 0.0)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC
+>   * `pathid`: The ID of the move path.
+>   * `type`: The [type](./Definitions) of the move. Default is `MOVE_TYPE_AUTO`.
+>   * `Float:speed`: The [speed](./Definitions) of the move. Default is `MOVE_SPEED_AUTO`.
+>   * `bool:UseMapAndreas`: Use whether MapAndreas plugin for the getting Z coords while NPC is moving. Default is `false`.
+>   * `Float:radius`: To change a position on the point at random offset. Default is `0.0`.
+>   * `bool:setangle`: Change whether NPC angle while moving. Default is `true`.
+>   * `Float:dist_offset`: The offset distance to the point. Default is `0.0`.
+> * **Return values:**
+>   * `1`: The function executed successfully.
+>   * `0`: The function failed to execute. An invalid move path id or point id was given.
+
+Moves an NPC by the move path.
