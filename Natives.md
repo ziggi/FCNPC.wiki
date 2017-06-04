@@ -12,7 +12,6 @@
 >   * A value < `5` will act as `5`, since the SA-MP server has a sleep time of 5ms.
 >   * Actions that will happen every update: on foot and in vehicle driver and passenger synchronisation, processing death and death in vehicles, hydra thrust angle, setting NPC position when a passenger in a vehicle, aiming and [weapon states](http://wiki.sa-mp.com/wiki/Weapon_States).
 >   * Some actions will happen every 5ms regardless of the update rate: processing playback, nodes, movement, aiming data, entering and exiting vehicles, vehicle and object surfing, reloading, shooting and melee attacks.
-
 >   * If you change this in one of your running scripts, it will change in every other running script as well. In other words, this is a global value.
 
 Set the update rate at which the plugin should [update](./Callbacks#onupdate) every NPC.
@@ -338,7 +337,7 @@ Gets the number of the move points in the move path.
 
 #### <a name="fcnpc_gobymovepath">FCNPC_GoByMovePath`(npcid, pathid, type = MOVE_TYPE_AUTO, Float:speed = MOVE_SPEED_AUTO, bool:UseMapAndreas = false, Float:radius = 0.0, bool:setangle = true, Float:dist_offset = 0.0)`</a>
 > * **Parameters:**
->   * `npcid`: The ID of the NPC
+>   * `npcid`: The ID of the NPC.
 >   * `pathid`: The ID of the move path.
 >   * `type`: The [type](./Definitions) of the move. Default is `MOVE_TYPE_AUTO`.
 >   * `Float:speed`: The [speed](./Definitions) of the move. Default is `MOVE_SPEED_AUTO`.
