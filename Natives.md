@@ -235,6 +235,7 @@ Clears all animations for the given player by sending RPC packet to the streamed
 # Move path
 #### <a name="fcnpc_createmovepath">FCNPC_CreateMovePath`()`</a>
 > * **Return values:**
+>   * `INVALID_MOVEPATH_ID`: The function failed to execute. Memory allocation failure.
 >   * The function returns created move path id.
 
 Creates new move path.
