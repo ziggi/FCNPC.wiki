@@ -350,3 +350,29 @@ Gets the number of the move points in the move path.
 >   * `0`: The function failed to execute. An invalid move path id or point id was given.
 
 Moves an NPC by the move path.
+
+# Health and armour
+
+# Appearance
+
+# Keys
+
+# Positioning
+
+# Weapons
+
+# Movement
+
+# Attacking
+
+# Vehicles
+
+# Surfing
+
+# Playback
+
+# Nodes
+
+# Paths
+
+# MapAndreas
