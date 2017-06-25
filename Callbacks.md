@@ -72,10 +72,33 @@ Gets called when an NPC is streamed in by a player.
 Gets called when an NPC is streamed out by a player.
 
 # Survivability
+#### <a name="fcnpc_ontakedamage">FCNPC_OnTakeDamage`(npcid, damagerid, weaponid, bodypart, Float:health_loss)`</a>
+#### <a name="fcnpc_ongivedamage">FCNPC_OnGiveDamage`(npcid, damagedid, weaponid, bodypart, Float:health_loss)`</a>
+
 # Movement
+#### <a name="fcnpc_onreachdestination">FCNPC_OnReachDestination`(npcid)`</a>
+
 # Weapons
+#### <a name="fcnpc_onweaponshot">FCNPC_OnWeaponShot`(npcid, weaponid, hittype, hitid, Float:x, Float:y, Float:z)`</a>
+#### <a name="fcnpc_onweaponstatechange">FCNPC_OnWeaponStateChange`(npcid, weapon_state)`</a>
+
 # Vehicles
+#### <a name="fcnpc_onvehicleentrycomplete">FCNPC_OnVehicleEntryComplete`(npcid, vehicleid, seat)`</a>
+#### <a name="fcnpc_onvehicleexitcomplete">FCNPC_OnVehicleExitComplete`(npcid)`</a>
+#### <a name="fcnpc_onvehicletakedamage">FCNPC_OnVehicleTakeDamage`(npcid, damagerid, vehicleid, weaponid, Float:x, Float:y, Float:z)`</a>
+
 # Playback
+#### <a name="fcnpc_onfinishplayback">FCNPC_OnFinishPlayback`(npcid)`</a>
+
 # Nodes
+#### <a name="fcnpc_onfinishnode">FCNPC_OnFinishNode`(npcid)`</a>
+#### <a name="fcnpc_onfinishnodepoint">FCNPC_OnFinishNodePoint`(npcid, point)`</a>
+#### <a name="fcnpc_onchangenode">FCNPC_OnChangeNode`(npcid, nodeid)`</a>
+
 # Paths
+#### <a name="fcnpc_onfinishmovepath">FCNPC_OnFinishMovePath`(npcid, pathid)`</a>
+#### <a name="fcnpc_onfinishmovepathpoint">FCNPC_OnFinishMovePathPoint`(npcid, pathid, pointid)`</a>
+
 # MapAndreas
+#### <a name="fcnpc_onchangeheightpos">FCNPC_OnChangeHeightPos`(npcid, Float:new_z, Float:old_z)`</a>
+This callback is disabled by default. See [FCNPC_SetMinHeightPosCall](./Natives#fcnpc_setminheightposcall) to enable it.
