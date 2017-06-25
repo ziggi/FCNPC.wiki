@@ -14,7 +14,7 @@
 >   * Some actions will happen every 5ms regardless of the update rate: processing playback, nodes, movement, aiming data, entering and exiting vehicles, vehicle and object surfing, reloading, shooting and melee attacks.
 >   * If you change this in one of your running scripts, it will change in every other running script as well. In other words, this is a global value.
 
-Set the update rate at which the plugin should [update](./Callbacks#onupdate) every NPC.
+Set the update rate at which the plugin should [update](./Callbacks#fcnpc_onupdate) every NPC.
 
 #### <a name="fcnpc_initmapandreas">FCNPC_InitMapAndreas`(address)`</a>
 > * **Parameters:**
@@ -87,8 +87,8 @@ Respawn an NPC.
 > * **Notes:**
 >   * The killerid will be `INVALID_PLAYER_ID` and the [reason](http://wiki.sa-mp.com/wiki/Weapons) will be `Suicide`.
 >   * The NPC will stop aiming, his [player state](http://wiki.sa-mp.com/wiki/Playerstates) will be set to `PLAYER_STATE_WASTED`, his [keys](http://wiki.sa-mp.com/wiki/Keys) will be set to `KEY_NONE` and the his velocity will be set to `0.0, 0.0, 0.0`.
->   * If the NPC was previously playing back a recording, it will be stopped and [OnFinishPlayback](./Callbacks#onfinishplayback) will be called. The NPC's [keys](http://wiki.sa-mp.com/wiki/Keys) will be reset to `KEY_NONE` again and the NPC's velocity will be reset to `0.0, 0.0, 0.0` again.
->   * If the NPC was previously playing back a node, it will be stopped and [OnFinishNode](./Callbacks#onfinishnode) will be called. The NPC's [keys](http://wiki.sa-mp.com/wiki/Keys) will be reset to `KEY_NONE` again and the NPC's velocity will be reset to `0.0, 0.0, 0.0` again.
+>   * If the NPC was previously playing back a recording, it will be stopped and [OnFinishPlayback](./Callbacks#fcnpc_onfinishplayback) will be called. The NPC's [keys](http://wiki.sa-mp.com/wiki/Keys) will be reset to `KEY_NONE` again and the NPC's velocity will be reset to `0.0, 0.0, 0.0` again.
+>   * If the NPC was previously playing back a node, it will be stopped and [OnFinishNode](./Callbacks#fcnpc_onfinishnode) will be called. The NPC's [keys](http://wiki.sa-mp.com/wiki/Keys) will be reset to `KEY_NONE` again and the NPC's velocity will be reset to `0.0, 0.0, 0.0` again.
 
 Kill an NPC.
 
