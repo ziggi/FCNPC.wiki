@@ -1,5 +1,6 @@
 [Home](Home) ▸ **Callbacks**
 
+# General
 #### <a name="fcnpc_oncreate">FCNPC_OnCreate`(npcid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that connected to the server.
@@ -36,3 +37,14 @@ Gets called when an NPC gets [respawned](./Natives#fcnpc_respawn).
 > * **Return values:** This callback does not handle returns.
 
 Gets called when an NPC gets killed [programmatically](./Natives#fcnpc_kill), or gets killed by another player, or gets killed by being inside an exploding vehicle. 
+
+
+
+
+
+#### <a name="fcnpc_onupdate">FCNPC_OnUpdate`(npcid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that updated.
+> * **Return values:** This callback ... .
+
+Gets called when an NPC ... .
