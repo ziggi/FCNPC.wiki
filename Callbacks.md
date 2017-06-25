@@ -46,8 +46,10 @@ Gets called when an NPC gets killed [programmatically](./Natives#fcnpc_kill), or
 >   * `0`: ... .
 > * **Notes:**
 >   * The NPC has to be spawned and alive for this callback to be called.
+>   * This callback is called many times per second for each NPC. Only use it when you know what it's meant for (or more importantly what it's NOT meant for).
+>   * The frequency with which this callback is called for each NPC is determined by [FCNPC_SetUpdateRate](./Natives#fcnpc_setupdaterate).
 
-Gets called when an NPC gets [updated](./Natives#fcnpc_setupdateraterate).
+Gets called when an NPC gets updated by the plugin.
 
 #### <a name="fcnpc_onstreamin">FCNPC_OnStreamIn`(npcid, forplayerid)`</a>
 > * **Parameters:**
