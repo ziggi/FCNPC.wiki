@@ -38,13 +38,34 @@ Gets called when an NPC gets [respawned](./Natives#fcnpc_respawn).
 
 Gets called when an NPC gets killed [programmatically](./Natives#fcnpc_kill), or gets killed by another player, or gets killed by being inside an exploding vehicle. 
 
-
-
-
-
 #### <a name="fcnpc_onupdate">FCNPC_OnUpdate`(npcid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that updated.
 > * **Return values:** This callback ... .
 
 Gets called when an NPC ... .
+
+#### <a name="fcnpc_onstreamin">FCNPC_OnStreamIn`(npcid, forplayerid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that updated.
+>   * `forplayerid`: The ID of the player that ... .
+> * **Return values:** This callback ... .
+
+Gets called when an NPC ... .
+
+#### <a name="fcnpc_onstreamout">FCNPC_OnStreamOut`(npcid, forplayerid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that updated.
+>   * `forplayerid`: The ID of the player that ... .
+> * **Return values:** This callback ... .
+
+Gets called when an NPC ... .
+
+# Survivability
+# Movement
+# Weapons
+# Vehicles
+# Playback
+# Nodes
+# Paths
+# MapAndreas
