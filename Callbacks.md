@@ -42,8 +42,8 @@ Gets called when an NPC gets killed [programmatically](./Natives#fcnpc_kill), or
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that updated.
 > * **Return values:**
->   * `1`: ... .
->   * `0`: ... .
+>   * `1`: The update from this NPC will be sent to players.
+>   * `0`: The update from this NPC will not be sent to players.
 > * **Notes:**
 >   * The NPC has to be spawned and alive for this callback to be called.
 >   * This callback is called many times per second for each NPC. Only use it when you know what it's meant for (or more importantly what it's NOT meant for).
