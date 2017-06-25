@@ -41,25 +41,33 @@ Gets called when an NPC gets killed [programmatically](./Natives#fcnpc_kill), or
 #### <a name="fcnpc_onupdate">FCNPC_OnUpdate`(npcid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that updated.
-> * **Return values:** This callback ... .
+> * **Return values:**
+>   * `1`: ... .
+>   * `0`: ... .
+> * **Notes:**
+>   * The NPC has to be spawned and alive for this callback to be called.
 
-Gets called when an NPC ... .
+Gets called when an NPC gets [updated](./Natives#fcnpc_setupdateraterate).
 
 #### <a name="fcnpc_onstreamin">FCNPC_OnStreamIn`(npcid, forplayerid)`</a>
 > * **Parameters:**
->   * `npcid`: The ID of the NPC that updated.
->   * `forplayerid`: The ID of the player that ... .
-> * **Return values:** This callback ... .
+>   * `npcid`: The ID of the NPC that streamed in.
+>   * `forplayerid`: The ID of the player that streamed the NPC in.
+> * **Return values:** This callback does not handle returns.
+> * **Notes:**
+>   * NPCs can't stream each other, only players can stream NPCs.
 
-Gets called when an NPC ... .
+Gets called when an NPC is streamed in by a player.
 
 #### <a name="fcnpc_onstreamout">FCNPC_OnStreamOut`(npcid, forplayerid)`</a>
 > * **Parameters:**
->   * `npcid`: The ID of the NPC that updated.
->   * `forplayerid`: The ID of the player that ... .
-> * **Return values:** This callback ... .
+>   * `npcid`: The ID of the NPC that streamed out.
+>   * `forplayerid`: The ID of the player that streamed the NPC out.
+> * **Return values:** This callback does not handle returns.
+> * **Notes:**
+>   * NPCs can't stream each other, only players can stream NPCs.
 
-Gets called when an NPC ... .
+Gets called when an NPC is streamed out by a player.
 
 # Survivability
 # Movement
