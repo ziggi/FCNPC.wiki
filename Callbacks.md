@@ -73,7 +73,36 @@ Gets called when an NPC is streamed out by a player.
 
 # Survivability
 #### <a name="fcnpc_ontakedamage">FCNPC_OnTakeDamage`(npcid, damagerid, weaponid, bodypart, Float:health_loss)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that took damage.
+>   * `damagerid`: The ID of the player or NPC that caused damage.
+>   * `weaponid`: The [reason](http://wiki.sa-mp.com/wiki/Weapons) that caused damage.
+>   * `bodypart`: The [body part](http://wiki.sa-mp.com/wiki/Body_Parts) that was hit.
+>   * `Float:health_loss`: The amount of health/armour the npcid has lost (combined).
+> * **Return values:** This callback does not handle returns. TODO
+> * **Notes:**
+>   * For this callback to work correctly, you need to have [OnPlayerTakeDamage](http://wiki.sa-mp.com/wiki/OnPlayerTakeDamage) declared in the script you want to use the plugin. Otherwise erroneous damage values can occur!
+>   * See [this](http://wiki.sa-mp.com/wiki/OnPlayerGiveDamage) wiki page for some exeptions regarding the weaponid.
+>   * The health_loss is always the maximum damage the weaponid can do, even when the health left is less than that maximum damage. So when an NPC has `100.0` health and gets shot with a Desert Eagle which has a damage value of `46.2`, it takes 3 shots to kill that NPC. All 3 shots will show a health_loss of `46.2`, even though when the last shot hits, the NPC only has `7.6` health left. This is conform with OnPlayerTakeDamage.
+>   * A dead NPC can still take damage from another NPC.
+
+Gets called when an NPC takes damage from a player or other NPC.
+
 #### <a name="fcnpc_ongivedamage">FCNPC_OnGiveDamage`(npcid, damagedid, weaponid, bodypart, Float:health_loss)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that gave damage.
+>   * `damagedid`: The ID of the player that received damage.
+>   * `weaponid`: The [reason](http://wiki.sa-mp.com/wiki/Weapons) that caused damage.
+>   * `bodypart`: The [body part](http://wiki.sa-mp.com/wiki/Body_Parts) that was hit.
+>   * `Float:health_loss`: The amount of health/armour the damagedid has lost (combined).
+> * **Return values:** This callback does not handle returns.
+> * **Notes:**
+>   * For this callback to work correctly, you need to have [OnPlayerGiveDamage](http://wiki.sa-mp.com/wiki/OnPlayerGiveDamage) declared in the script you want to use the plugin. Otherwise erroneous damage values can occur!
+>   * See [this](http://wiki.sa-mp.com/wiki/OnPlayerGiveDamage) wiki page for some exeptions regarding the weaponid.
+>   * The health_loss is always the maximum damage the weaponid can do, even when the health left is less than that maximum damage. So when an NPC has `100.0` health and gets shot with a Desert Eagle which has a damage value of `46.2`, it takes 3 shots to kill that NPC. All 3 shots will show a health_loss of `46.2`, even though when the last shot hits, the NPC only has `7.6` health left. This is conform with OnPlayerGiveDamage.
+>   * This callback is not called when an NPC gives damage to another NPC.
+
+Gets called when an NPC gives damage to a player.
 
 # Movement
 #### <a name="fcnpc_onreachdestination">FCNPC_OnReachDestination`(npcid)`</a>
