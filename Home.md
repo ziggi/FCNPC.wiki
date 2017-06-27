@@ -24,7 +24,7 @@ The latest version can be found on the [releases page](/ziggi/FCNPC/releases).
 MapAndreas_Init(MAP_ANDREAS_MODE_FULL);
 FCNPC_InitMapAndreas(MapAndreas_GetAddress());
 ```
-* Declare the following callbacks in all the scripts you want to use this plugin, if not done already. Otherwise erroneous damage values can occur and NPCs could take more damage than normal!
+* Declare the following callbacks in all the scripts you want to use this plugin, if not done already. Otherwise erroneous damage values will occur and NPCs will take more damage than normal!
 ```Pawn
 public OnPlayerGiveDamage(playerid, damagedid, Float: amount, weaponid, bodypart)
 {
