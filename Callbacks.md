@@ -81,7 +81,7 @@ Gets called when an NPC is streamed out by a player.
 >   * `Float:health_loss`: The amount of health/armour the npcid has lost (combined).
 > * **Return values:** This callback does not handle returns. TODO
 > * **Notes:**
->   * For this callback to work correctly, you need to have [OnPlayerTakeDamage](http://wiki.sa-mp.com/wiki/OnPlayerTakeDamage) declared in the script you want to use the plugin. Otherwise erroneous damage values can occur!
+>   * For this callback to work correctly, you need to have [OnPlayerTakeDamage](http://wiki.sa-mp.com/wiki/OnPlayerTakeDamage) declared in the script you want to use the plugin. Otherwise erroneous damage values can occur and NPCs could take more damage than normal!
 >   * The health_loss is always the maximum damage the weaponid can do, even when the health left is less than that maximum damage. So when an NPC has `100.0` health and gets shot with a Desert Eagle which has a damage value of `46.2`, it takes 3 shots to kill that NPC. All 3 shots will show a health_loss of `46.2`, even though when the last shot hits, the NPC only has `7.6` health left. This is conform with OnPlayerTakeDamage.
 >   * See [this](http://wiki.sa-mp.com/wiki/OnPlayerGiveDamage) wiki page for some exeptions regarding the weaponid.
 >   * A dead NPC can still take damage from another NPC.
@@ -97,7 +97,7 @@ Gets called when an NPC takes damage from a player or other NPC.
 >   * `Float:health_loss`: The amount of health/armour the damagedid has lost (combined).
 > * **Return values:** This callback does not handle returns.
 > * **Notes:**
->   * For this callback to work correctly, you need to have [OnPlayerGiveDamage](http://wiki.sa-mp.com/wiki/OnPlayerGiveDamage) declared in the script you want to use the plugin. Otherwise erroneous damage values can occur!
+>   * For this callback to work correctly, you need to have [OnPlayerGiveDamage](http://wiki.sa-mp.com/wiki/OnPlayerGiveDamage) declared in the script you want to use the plugin. Otherwise erroneous damage values can occur and NPCs could take more damage than normal!
 >   * The health_loss is always the maximum damage the weaponid can do, even when the health left is less than that maximum damage. So when an NPC has `100.0` health and gets shot with a Desert Eagle which has a damage value of `46.2`, it takes 3 shots to kill that NPC. All 3 shots will show a health_loss of `46.2`, even though when the last shot hits, the NPC only has `7.6` health left. This is conform with OnPlayerGiveDamage.
 >   * See [this](http://wiki.sa-mp.com/wiki/OnPlayerGiveDamage) wiki page for some exeptions regarding the weaponid.
 >   * This callback is not called when an NPC gives damage to another NPC.
