@@ -108,6 +108,11 @@ Gets called when an NPC gives damage to a player.
 
 # Movement
 #### <a name="fcnpc_onreachdestination">FCNPC_OnReachDestination`(npcid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that reached his destination.
+> * **Return values:** This callback does not handle returns.
+
+Gets called when an NPC reaches his [FCNPC_GoTo](./Natives#fcnpc_goto) destination.
 
 # Weapons
 #### <a name="fcnpc_onweaponshot">FCNPC_OnWeaponShot`(npcid, weaponid, hittype, hitid, Float:x, Float:y, Float:z)`</a>
