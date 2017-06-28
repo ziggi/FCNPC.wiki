@@ -112,7 +112,7 @@ Gets called when an NPC gives damage to a player.
 >   * `npcid`: The ID of the NPC that reached his destination.
 > * **Return values:** This callback does not handle returns.
 
-Gets called when an NPC reaches his [FCNPC_GoTo](./Natives#fcnpc_goto) destination.
+Gets called when an NPC reaches his [FCNPC_GoTo](./Natives#fcnpc_goto) or [FCNPC_GoToPlayer](./Natives#fcnpc_gotoplayer) destination.
 
 # Weapons
 #### <a name="fcnpc_onweaponshot">FCNPC_OnWeaponShot`(npcid, weaponid, hittype, hitid, Float:x, Float:y, Float:z)`</a>
