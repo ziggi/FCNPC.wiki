@@ -28,27 +28,27 @@ FCNPC_InitMapAndreas(MapAndreas_GetAddress());
 ```Pawn
 public OnPlayerGiveDamage(playerid, damagedid, Float: amount, weaponid, bodypart)
 {
-	return 0;
+	return 0; //0 allows this callback to be called in other scripts.
 }
 
 public OnPlayerTakeDamage(playerid, issuerid, Float: amount, weaponid, bodypart)
 {
-	return 0;
+	return 0; //0 allows this callback to be called in other scripts.
 }
 
 public OnPlayerWeaponShot(playerid, weaponid, hittype, hitid, Float:fX, Float:fY, Float:fZ)
 {
-	return 1;
+	return 1; //1 allows the bullet to cause damage.
 }
 
 public OnPlayerStreamIn(playerid, forplayerid)
 {
-	return 1;
+	return 1; //Return value is not important here
 }
 
 public OnPlayerStreamOut(playerid, forplayerid)
 {
-	return 1;
+	return 1; //Return value is not important here
 }
 ```
 
