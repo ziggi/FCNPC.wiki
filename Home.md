@@ -24,33 +24,6 @@ The latest version can be found on the [releases page](/ziggi/FCNPC/releases).
 MapAndreas_Init(MAP_ANDREAS_MODE_FULL);
 FCNPC_InitMapAndreas(MapAndreas_GetAddress());
 ```
-* Declare the following callbacks in all the scripts you want to use this plugin and make sure they return the correct value, if not done already. Otherwise erroneous damage values will occur and NPCs will take more damage than normal!
-```Pawn
-public OnPlayerGiveDamage(playerid, damagedid, Float: amount, weaponid, bodypart)
-{
-	return 0; //0 allows this callback to be called in other scripts.
-}
-
-public OnPlayerTakeDamage(playerid, issuerid, Float: amount, weaponid, bodypart)
-{
-	return 0; //0 allows this callback to be called in other scripts.
-}
-
-public OnPlayerWeaponShot(playerid, weaponid, hittype, hitid, Float:fX, Float:fY, Float:fZ)
-{
-	return 1; //1 allows the bullet to cause damage.
-}
-
-public OnPlayerStreamIn(playerid, forplayerid)
-{
-	return 1; //Return value is not important here
-}
-
-public OnPlayerStreamOut(playerid, forplayerid)
-{
-	return 1; //Return value is not important here
-}
-```
 
 ## FCNPC Developers
 If you would like to help develop this plugin, you need to download the sources and build the project.
