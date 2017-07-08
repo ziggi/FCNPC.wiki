@@ -31,7 +31,7 @@ Get the tick rate set in [FCNPC_SetTickRate](#fcnpc_settickrate).
 >   * Defaults to `50` if not set manually in any script.
 >   * A value < the [tick rate](#fcnpc_settickrate) will act as the tick rate.
 >   * Actions that will happen every update: on foot and in vehicle driver and passenger synchronisation, processing death and death in vehicles, hydra thrust angle, setting NPC position when a passenger in a vehicle, aiming and [weapon states](http://wiki.sa-mp.com/wiki/Weapon_States).
->   * Some actions will happen every 5ms regardless of the update rate: processing playback, nodes, movement, aiming data, entering and exiting vehicles, vehicle and object surfing, reloading, shooting and melee attacks.
+>   * Some actions will happen every plugin tick regardless of the update rate: processing playback, nodes, movement, aiming data, entering and exiting vehicles, vehicle and object surfing, reloading, shooting and melee attacks.
 >   * If you change this in one of your running scripts, it will change in every other running script as well. In other words, this is a global value.
 
 Set the update rate at which the plugin should [update](./Callbacks#fcnpc_onupdate) every NPC.
