@@ -1,6 +1,26 @@
 [Home](Home) ▸ **Natives**
 
 # Global
+
+#### <a name="fcnpc_settickrate">FCNPC_SetTickRate`(rate)`</a>
+> * **Parameters:**
+>   * `rate`: The time in ms the plugin updates.
+> * **Return values:**
+>   * `1`: The function executed successfully.
+>   * `0`: The function failed to execute. A rate < `0` was given.
+> * **Notes:**
+>   * Defaults to `5` if not set manually in any script, which is the default sleep time of the SA-MP server.
+>   * A value < the [server sleep time](http://wiki.sa-mp.com/wiki/Server.cfg) will act as server sleep time.
+>   * You only need to set this if the sleep time of your server is different than the default sleep time set in `server.cfg`.
+
+Set the tick rate at which the plugin should update.
+
+#### <a name="fcnpc_gettickrate">FCNPC_GetTickRate`()`</a>
+> * **Parameters:** This function has no parameters.
+> * **Return values:** The tick rate.
+
+Get the tick rate set in [FCNPC_SetTickRate](#fcnpc_settickrate).
+
 #### <a name="fcnpc_setupdaterate">FCNPC_SetUpdateRate`(rate)`</a>
 > * **Parameters:**
 >   * `rate`: The time in ms the NPCs update.
@@ -21,25 +41,6 @@ Set the update rate at which the plugin should [update](./Callbacks#fcnpc_onupda
 > * **Return values:** The update rate.
 
 Get the update rate set in [FCNPC_SetUpdateRate](#fcnpc_setupdaterate).
-
-#### <a name="fcnpc_settickrate">FCNPC_SetTickRate`(rate)`</a>
-> * **Parameters:**
->   * `rate`: The time in ms the plugin updates.
-> * **Return values:**
->   * `1`: The function executed successfully.
->   * `0`: The function failed to execute. A rate < `0` was given.
-> * **Notes:**
->   * Defaults to `5` if not set manually in any script, which is the default sleep time of the SA-MP server.
->   * A value < the [server sleep time](http://wiki.sa-mp.com/wiki/Server.cfg) will act as server sleep time.
->   * You only need to set this if the sleep time of your server is different than the default sleep time set in `server.cfg`.
-
-Set the tick rate at which the plugin should update.
-
-#### <a name="fcnpc_gettickrate">FCNPC_GetTickRate`()`</a>
-> * **Parameters:** This function has no parameters.
-> * **Return values:** The tick rate.
-
-Get the tick rate set in [FCNPC_SetTickRate](#fcnpc_settickrate).
 
 #### <a name="fcnpc_initmapandreas">FCNPC_InitMapAndreas`(address)`</a>
 > * **Parameters:**
