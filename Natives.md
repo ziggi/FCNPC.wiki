@@ -10,7 +10,7 @@
 >   * `0`: The function failed to execute. A rate < `0` was given.
 > * **Notes:**
 >   * Defaults to `5` if not set manually in any script, which is the default sleep time of the SA-MP server.
->   * A value < the [server sleep time](http://wiki.sa-mp.com/wiki/Server.cfg) will act as server sleep time.
+>   * A value < the [server sleep time](http://wiki.sa-mp.com/wiki/Server.cfg) will act as the server sleep time.
 >   * You only need to set this if the sleep time of your server is different than the default sleep time set in `server.cfg`.
 
 Set the tick rate at which the plugin should update.
