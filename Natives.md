@@ -12,6 +12,7 @@
 >   * Defaults to `5` if not set manually in any script, which is the default sleep time of the SA-MP server.
 >   * A value < the [server sleep time](http://wiki.sa-mp.com/wiki/Server.cfg) will act as the server sleep time.
 >   * You only need to set this if the sleep time of your server is different than the default sleep time set in `server.cfg`.
+>   * If you change this in one of your running scripts, it will change in every other running script as well. In other words, this is a global value.
 
 Set the tick rate at which the plugin should update.
 
