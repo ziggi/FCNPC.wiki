@@ -163,6 +163,21 @@ Gets called when an NPC [enters](./Natives#fcnpc_entervehicle) a vehicle.
 Gets called when an NPC [exits](./Natives#fcnpc_exitvehicle) a vehicle.
 
 #### <a name="fcnpc_onvehicletakedamage">FCNPC_OnVehicleTakeDamage`(npcid, damagerid, vehicleid, weaponid, Float:x, Float:y, Float:z)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC whose vehicle took damage.
+>   * `damagerid`: The ID of the player or NPC that caused damage.
+>   * `vehicleid`: The ID of the NPC's vehicle that took damage.
+>   * `weaponid`: The [reason](http://wiki.sa-mp.com/wiki/Weapons) that caused damage.
+>   * `Float:x`: The X coordinate that the shot hit.
+>   * `Float:Y`: The Y coordinate that the shot hit.
+>   * `Float:Z`: The Z coordinate that the shot hit.
+> * **Return values:**
+>   * `1`: The NPC's vehicle will receive the damage.
+>   * `0`: The NPC's vehicle will not receive the damage.
+> * **Notes:**
+>   * [Lag compensation](http://wiki.sa-mp.com/wiki/Lag_Compensation) has to be enabled in `server.cfg` if not done already. Otherwise NPC vehicle damage will not work and this callback will not be called.
+
+Gets called when an NPC's vehicle that that NPC is driving takes damage from a player or other NPC.
 
 # Playback
 #### <a name="fcnpc_onfinishplayback">FCNPC_OnFinishPlayback`(npcid)`</a>
