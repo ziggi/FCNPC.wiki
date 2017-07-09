@@ -143,6 +143,16 @@ Gets called when an NPC changes weapon state or when [FCNPC_SetWeaponState](./Na
 
 # Vehicles
 #### <a name="fcnpc_onvehicleentrycomplete">FCNPC_OnVehicleEntryComplete`(npcid, vehicleid, seat)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that entered a vehicle.
+>   * `vehicleid`: The ID of the vehicle that the NPC entered.
+>   * `seat`: The ID of the [seat](http://wiki.sa-mp.com/wiki/GetPlayerVehicleSeat) of that vehicle.
+> * **Return values:** This callback does not handle returns.
+> * **Notes:**
+>   * This callback is not called when [FCNPC_PutInVehicle](./Natives#fcnpc_putinvehicle) is used.
+
+Gets called when an NPC successfully [enters](./Natives#fcnpc_entervehicle) a vehicle.
+
 #### <a name="fcnpc_onvehicleexitcomplete">FCNPC_OnVehicleExitComplete`(npcid)`</a>
 #### <a name="fcnpc_onvehicletakedamage">FCNPC_OnVehicleTakeDamage`(npcid, damagerid, vehicleid, weaponid, Float:x, Float:y, Float:z)`</a>
 
