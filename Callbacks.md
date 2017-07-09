@@ -114,6 +114,23 @@ Gets called when an NPC reaches his [FCNPC_GoTo](./Natives#fcnpc_goto) or [FCNPC
 
 # Weapons
 #### <a name="fcnpc_onweaponshot">FCNPC_OnWeaponShot`(npcid, weaponid, hittype, hitid, Float:x, Float:y, Float:z)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that shot a weapon.
+>   * `weaponid`: The ID of the [weapon](http://wiki.sa-mp.com/wiki/Weapons) shot by the NPC.
+>   * `hittype`: The [type](http://wiki.sa-mp.com/wiki/BulletHitTypes) of thing the shot hit.
+>   * `hitid`: The ID of the thing that was hit.
+>   * `Float:x`: The X coordinate that the shot hit.
+>   * `Float:Y`: The Y coordinate that the shot hit.
+>   * `Float:Z`: The Z coordinate that the shot hit.
+> * **Return values:**
+>   * `1`: The shot from this NPC will cause damage.
+>   * `0`: The shot from this NPC will not cause damage.
+> * **Notes:**
+>   * Only bullet weapons are supported.
+>   * See [OnPlayerWeaponShot](http://wiki.sa-mp.com/wiki/OnPlayerWeaponShot) for any other notes.
+
+Gets called when an NPC fires a shot from a weapon, or when [FCNPC_TriggerWeaponShot](./Natives#fcnpc_triggerweaponshot) is called.
+
 #### <a name="fcnpc_onweaponstatechange">FCNPC_OnWeaponStateChange`(npcid, weapon_state)`</a>
 
 # Vehicles
