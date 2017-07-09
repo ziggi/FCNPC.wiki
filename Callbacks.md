@@ -151,9 +151,17 @@ Gets called when an NPC changes weapon state or when [FCNPC_SetWeaponState](./Na
 > * **Notes:**
 >   * This callback is not called when [FCNPC_PutInVehicle](./Natives#fcnpc_putinvehicle) is used.
 
-Gets called when an NPC successfully [enters](./Natives#fcnpc_entervehicle) a vehicle.
+Gets called when an NPC [enters](./Natives#fcnpc_entervehicle) a vehicle.
 
 #### <a name="fcnpc_onvehicleexitcomplete">FCNPC_OnVehicleExitComplete`(npcid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that exited a vehicle.
+> * **Return values:** This callback does not handle returns.
+> * **Notes:**
+>   * This callback is not called when [FCNPC_RemoveFromVehicle](./Natives#fcnpc_removefromvehicle) is used.
+
+Gets called when an NPC [exits](./Natives#fcnpc_exitvehicle) a vehicle.
+
 #### <a name="fcnpc_onvehicletakedamage">FCNPC_OnVehicleTakeDamage`(npcid, damagerid, vehicleid, weaponid, Float:x, Float:y, Float:z)`</a>
 
 # Playback
