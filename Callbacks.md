@@ -132,6 +132,14 @@ Gets called when an NPC reaches his [FCNPC_GoTo](./Natives#fcnpc_goto) or [FCNPC
 Gets called when an NPC fires a shot from a weapon, or when [FCNPC_TriggerWeaponShot](./Natives#fcnpc_triggerweaponshot) is called.
 
 #### <a name="fcnpc_onweaponstatechange">FCNPC_OnWeaponStateChange`(npcid, weapon_state)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that changed weapon state.
+>   * `weapon_state`: The new [weapon state](http://wiki.sa-mp.com/wiki/Weapon_States).
+> * **Return values:** This callback does not handle returns.
+> * **Notes:**
+>   * This callback is not called when the weapon state changes to `WEAPONSTATE_UNKNOWN`.
+
+Gets called when an NPC changes weapon state or when [FCNPC_SetWeaponState](./Natives#fcnpc_setweaponstate) is called.
 
 # Vehicles
 #### <a name="fcnpc_onvehicleentrycomplete">FCNPC_OnVehicleEntryComplete`(npcid, vehicleid, seat)`</a>
