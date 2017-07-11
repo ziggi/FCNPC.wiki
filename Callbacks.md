@@ -185,7 +185,7 @@ Gets called when an NPC's vehicle that that NPC is driving takes damage from a p
 >   * `npcid`: The ID of the NPC that finished playback.
 > * **Return values:** This callback does not handle returns.
 
-Gets called when an NPC finishes playing back a recording file, when [FCNPC_StopPlayingPlayback](./Natives#fcnpc_stopplayingplayback) is called, when an NPC gets [destroyed](./Natives#fcnpc_destroy), when an NPC gets [killed](./Natives#fcnpc_kill) programatically or via damage, or when an NPC starts playing [node](./Natives#fcnpc_playnode).
+Gets called when an NPC finishes playing back a recording file, when [FCNPC_StopPlayingPlayback](./Natives#fcnpc_stopplayingplayback) is called, when an NPC gets [destroyed](./Natives#fcnpc_destroy), when an NPC gets [killed](./Natives#fcnpc_kill) programatically or via damage, or when an NPC starts playing a [node](./Natives#fcnpc_playnode).
 
 # Nodes
 #### <a name="fcnpc_onfinishnode">FCNPC_OnFinishNode`(npcid)`</a>
