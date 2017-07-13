@@ -2,7 +2,7 @@
 
 # Global
 
-#### <a name="fcnpc_settickrate">FCNPC_SetTickRate`(rate)`</a>
+#### <a name="fcnpc_settickrate">FCNPC_SetTickRate</a>`(rate)`
 > * **Parameters:**
 >   * `rate`: The amount of server ticks it takes for the plugin to update.
 > * **Return values:**
@@ -15,13 +15,13 @@
 
 Set the tick rate at which the plugin should update.
 
-#### <a name="fcnpc_gettickrate">FCNPC_GetTickRate`()`</a>
+#### <a name="fcnpc_gettickrate">FCNPC_GetTickRate</a>`()`
 > * **Parameters:** This function has no parameters.
 > * **Return values:** The tick rate.
 
 Get the tick rate set in [FCNPC_SetTickRate](#fcnpc_settickrate).
 
-#### <a name="fcnpc_setupdaterate">FCNPC_SetUpdateRate`(rate)`</a>
+#### <a name="fcnpc_setupdaterate">FCNPC_SetUpdateRate</a>`(rate)`
 > * **Parameters:**
 >   * `rate`: The time in ms the NPCs update.
 > * **Return values:**
@@ -35,13 +35,13 @@ Get the tick rate set in [FCNPC_SetTickRate](#fcnpc_settickrate).
 
 Set the update rate at which the plugin should [update](./Callbacks#fcnpc_onupdate) every NPC.
 
-#### <a name="fcnpc_getupdaterate">FCNPC_GetUpdateRate`()`</a>
+#### <a name="fcnpc_getupdaterate">FCNPC_GetUpdateRate</a>`()`
 > * **Parameters:** This function has no parameters.
 > * **Return values:** The update rate.
 
 Get the update rate set in [FCNPC_SetUpdateRate](#fcnpc_setupdaterate).
 
-#### <a name="fcnpc_initmapandreas">FCNPC_InitMapAndreas`(address)`</a>
+#### <a name="fcnpc_initmapandreas">FCNPC_InitMapAndreas</a>`(address)`
 > * **Parameters:**
 >   * `address`: The address returned by [MapAndreas_GetAddress](http://forum.sa-mp.com/showpost.php?p=3130004&postcount=153).
 > * **Return values:**
@@ -54,7 +54,7 @@ Get the update rate set in [FCNPC_SetUpdateRate](#fcnpc_setupdaterate).
 Stores the memory address of MapAndreas in the FCNPC plugin so that the map data doesn't have to be loaded a second time and is only present in MapAndreas.
 
 # General
-#### <a name="fcnpc_create">FCNPC_Create`(name[])`</a>
+#### <a name="fcnpc_create">FCNPC_Create</a>`(name[])`
 > * **Parameters:**
 >   * `name[]`: The playername the NPC should have. See [SetPlayerName](http://wiki.sa-mp.com/wiki/SetPlayerName) for any restrictions.
 > * **Return values:**
@@ -63,7 +63,7 @@ Stores the memory address of MapAndreas in the FCNPC plugin so that the map data
 
 Connect an NPC to the server.
 
-#### <a name="fcnpc_destroy">FCNPC_Destroy`(npcid)`</a>
+#### <a name="fcnpc_destroy">FCNPC_Destroy</a>`(npcid)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to destroy.
 > * **Return values:**
@@ -72,7 +72,7 @@ Connect an NPC to the server.
 
 Disconnect an NPC from the server.
 
-#### <a name="fcnpc_spawn">FCNPC_Spawn`(npcid, skinid, Float:x, Float:y, Float:z)`</a>
+#### <a name="fcnpc_spawn">FCNPC_Spawn</a>`(npcid, skinid, Float:x, Float:y, Float:z)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to spawn.
 >   * `skinid`: The ID of the [skin](http://wiki.sa-mp.com/wiki/Skins) the NPC should use.
@@ -88,7 +88,7 @@ Disconnect an NPC from the server.
 
 Spawn an NPC for the **first** time.
 
-#### <a name="fcnpc_respawn">FCNPC_Respawn`(npcid)`</a>
+#### <a name="fcnpc_respawn">FCNPC_Respawn</a>`(npcid)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to respawn.
 > * **Return values:**
@@ -103,7 +103,7 @@ Spawn an NPC for the **first** time.
 
 Respawn an NPC.
 
-#### <a name="fcnpc_kill">FCNPC_Kill`(npcid)`</a>
+#### <a name="fcnpc_kill">FCNPC_Kill</a>`(npcid)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to kill.
 > * **Return values:**
@@ -118,7 +118,7 @@ Respawn an NPC.
 Kill an NPC.
 
 # Checks
-#### <a name="fcnpc_isspawned">FCNPC_IsSpawned`(npcid)`</a>
+#### <a name="fcnpc_isspawned">FCNPC_IsSpawned</a>`(npcid)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to check.
 > * **Return values:**
@@ -129,7 +129,7 @@ Kill an NPC.
 
 Checks whether an NPC is spawned.
 
-#### <a name="fcnpc_isdead">FCNPC_IsDead`(npcid)`</a>
+#### <a name="fcnpc_isdead">FCNPC_IsDead</a>`(npcid)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to check.
 > * **Return values:**
@@ -140,7 +140,7 @@ Checks whether an NPC is spawned.
 
 Checks whether an NPC is dead ([player state](http://wiki.sa-mp.com/wiki/Playerstates) == `PLAYER_STATE_WASTED`).
 
-#### <a name="fcnpc_isvalid">FCNPC_IsValid`(npcid)`</a>
+#### <a name="fcnpc_isvalid">FCNPC_IsValid</a>`(npcid)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to check.
 > * **Return values:**
@@ -149,7 +149,7 @@ Checks whether an NPC is dead ([player state](http://wiki.sa-mp.com/wiki/Players
 
 Checks whether a given ID is a valid NPC.
 
-#### <a name="fcnpc_isstreamedin">FCNPC_IsStreamedIn`(npcid, forplayerid)`</a>
+#### <a name="fcnpc_isstreamedin">FCNPC_IsStreamedIn</a>`(npcid, forplayerid)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to check.
 >   * `forplayerid`: The ID of the player to check.
@@ -161,7 +161,7 @@ Checks whether a given ID is a valid NPC.
 
 Checks whether an NPC is streamed in for the given player.
 
-#### <a name="fcnpc_isstreamedinforanyone">FCNPC_IsStreamedForAnyone`(npcid)`</a>
+#### <a name="fcnpc_isstreamedinforanyone">FCNPC_IsStreamedForAnyone</a>`(npcid)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to check.
 > * **Return values:**
@@ -173,7 +173,7 @@ Checks whether an NPC is streamed in for the given player.
 Checks whether an NPC is streamed in for any player.
 
 # Animations
-#### <a name="fcnpc_setanimation">FCNPC_SetAnimation`(npcid, animationid, Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
+#### <a name="fcnpc_setanimation">FCNPC_SetAnimation</a>`(npcid, animationid, Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to set the animation of.
 >   * `animationid`: The ID of the animation.
@@ -189,7 +189,7 @@ Checks whether an NPC is streamed in for any player.
 
 Sets animation to NPC by changing sync data. Animation is replayed after restreaming. Needs to use FCNPC_ResetAnimation (with small delay) before replay the current animation.
 
-#### <a name="fcnpc_setanimationbyname">FCNPC_SetAnimationByName`(npcid, name[], Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
+#### <a name="fcnpc_setanimationbyname">FCNPC_SetAnimationByName</a>`(npcid, name[], Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to set the animation of.
 >   * `name[]`: The name of the animation. Mask: `LIBNAME:ANIMNAME` (ex: `PED:WALK_DRUNK`).
@@ -205,7 +205,7 @@ Sets animation to NPC by changing sync data. Animation is replayed after restrea
 
 Sets the animation to the NPC by changing sync data. Animation is replayed after restreaming. Needs to use FCNPC_ResetAnimation (with small delay) before replay the current animation.
 
-#### <a name="fcnpc_resetanimation">FCNPC_ResetAnimation`(npcid)`</a>
+#### <a name="fcnpc_resetanimation">FCNPC_ResetAnimation</a>`(npcid)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to reset the animation of.
 > * **Return values:**
@@ -214,7 +214,7 @@ Sets the animation to the NPC by changing sync data. Animation is replayed after
 
 Resets the animation to the NPC by changing the sync data.
 
-#### <a name="fcnpc_getanimation">FCNPC_GetAnimation`(npcid, &animationid = 0, &Float:fDelta = 4.1, &loop = 0, &lockx = 1, &locky = 1, &freeze = 0, &time = 1)`</a>
+#### <a name="fcnpc_getanimation">FCNPC_GetAnimation</a>`(npcid, &animationid = 0, &Float:fDelta = 4.1, &loop = 0, &lockx = 1, &locky = 1, &freeze = 0, &time = 1)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to get the animation of.
 >   * `&animationid`: The name of the animation. Mask: `LIBNAME:ANIMNAME` (ex: `PED:WALK_DRUNK`).
@@ -230,7 +230,7 @@ Resets the animation to the NPC by changing the sync data.
 
 Gets the animation from the NPC sync data.
 
-#### <a name="fcnpc_applyanimation">FCNPC_ApplyAnimation`(npcid, animlib[], animname[], Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
+#### <a name="fcnpc_applyanimation">FCNPC_ApplyAnimation</a>`(npcid, animlib[], animname[], Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to set the animation of.
 >   * `animlib[]`: The animation library from which to apply an animation.
@@ -247,7 +247,7 @@ Gets the animation from the NPC sync data.
 
 Sends the RPC packets to the streamed players, works like ApplyAnimation (should be recalled after restreaming).
 
-#### <a name="fcnpc_clearanimations">FCNPC_ClearAnimations`(npcid)`</a>
+#### <a name="fcnpc_clearanimations">FCNPC_ClearAnimations</a>`(npcid)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to clear the animations of.
 > * **Return values:**
@@ -257,14 +257,14 @@ Sends the RPC packets to the streamed players, works like ApplyAnimation (should
 Clears all animations for the given player by sending RPC packet to the streamed players, works like ClearAnimations.
 
 # Move path
-#### <a name="fcnpc_createmovepath">FCNPC_CreateMovePath`()`</a>
+#### <a name="fcnpc_createmovepath">FCNPC_CreateMovePath</a>`()`
 > * **Return values:**
 >   * `INVALID_MOVEPATH_ID`: The function failed to execute. Memory allocation failure.
 >   * The function returns created move path id.
 
 Creates new move path.
 
-#### <a name="fcnpc_destroymovepath">FCNPC_DestroyMovePath`(pathid)`</a>
+#### <a name="fcnpc_destroymovepath">FCNPC_DestroyMovePath</a>`(pathid)`
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 > * **Return values:**
@@ -273,7 +273,7 @@ Creates new move path.
 
 Destroys move path from the memory.
 
-#### <a name="fcnpc_isvalidmovepath">FCNPC_IsValidMovePath`(pathid)`</a>
+#### <a name="fcnpc_isvalidmovepath">FCNPC_IsValidMovePath</a>`(pathid)`
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 > * **Return values:**
@@ -282,7 +282,7 @@ Destroys move path from the memory.
 
 Checks whether a move path is valid.
 
-#### <a name="fcnpc_addpointtopath">FCNPC_AddPointToPath`(pathid, Float:x, Float:y, Float:z)`</a>
+#### <a name="fcnpc_addpointtopath">FCNPC_AddPointToPath</a>`(pathid, Float:x, Float:y, Float:z)`
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 >   * `Float:x`: The X coordinate to position the point at.
@@ -294,7 +294,7 @@ Checks whether a move path is valid.
 
 Adds point to the move path.
 
-#### <a name="fcnpc_addpointstopath">FCNPC_AddPointsToPath`(pathid, Float:points[][3], const size = sizeof(points))`</a>
+#### <a name="fcnpc_addpointstopath">FCNPC_AddPointsToPath</a>`(pathid, Float:points[][3], const size = sizeof(points))`
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 >   * `Float:points[][3]`: The array of the array of coordinate points.
@@ -305,7 +305,7 @@ Adds point to the move path.
 
 Adds points to the move path.
 
-#### <a name="fcnpc_addpointstopath2">FCNPC_AddPointsToPath2`(pathid, Float:points_x[], Float:points_y[], Float:points_z[], const size = sizeof(points_x))`</a>
+#### <a name="fcnpc_addpointstopath2">FCNPC_AddPointsToPath2</a>`(pathid, Float:points_x[], Float:points_y[], Float:points_z[], const size = sizeof(points_x))`
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 >   * `Float:points_x[]`: The array of the X coordinate points.
@@ -318,7 +318,7 @@ Adds points to the move path.
 
 Adds points to the move path.
 
-#### <a name="fcnpc_removepointfrompath">FCNPC_RemovePointFromPath`(pathid, pointid)`</a>
+#### <a name="fcnpc_removepointfrompath">FCNPC_RemovePointFromPath</a>`(pathid, pointid)`
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 >   * `pointid`: The ID of the move path point.
@@ -328,7 +328,7 @@ Adds points to the move path.
 
 Removes point from the move path.
 
-#### <a name="fcnpc_isvalidmovepoint">FCNPC_IsValidMovePoint`(pathid, pointid)`</a>
+#### <a name="fcnpc_isvalidmovepoint">FCNPC_IsValidMovePoint</a>`(pathid, pointid)`
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 >   * `pointid`: The ID of the move path point.
@@ -338,7 +338,7 @@ Removes point from the move path.
 
 Checks whether a move path point is valid.
 
-#### <a name="fcnpc_getmovepoint">FCNPC_GetMovePoint`(pathid, pointid, &Float:x, &Float:y, &Float:z)`</a>
+#### <a name="fcnpc_getmovepoint">FCNPC_GetMovePoint</a>`(pathid, pointid, &Float:x, &Float:y, &Float:z)`
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 >   * `pointid`: The ID of the move path point.
@@ -351,7 +351,7 @@ Checks whether a move path point is valid.
 
 Gets a move path point coordinates.
 
-#### <a name="fcnpc_getnumbermovepoint">FCNPC_GetNumberMovePoint`(pathid)`</a>
+#### <a name="fcnpc_getnumbermovepoint">FCNPC_GetNumberMovePoint</a>`(pathid)`
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 > * **Return values:**
@@ -360,7 +360,7 @@ Gets a move path point coordinates.
 
 Gets the number of the move points in the move path.
 
-#### <a name="fcnpc_gobymovepath">FCNPC_GoByMovePath`(npcid, pathid, type = MOVE_TYPE_AUTO, Float:speed = MOVE_SPEED_AUTO, bool:UseMapAndreas = false, Float:radius = 0.0, bool:setangle = true, Float:dist_offset = 0.0)`</a>
+#### <a name="fcnpc_gobymovepath">FCNPC_GoByMovePath</a>`(npcid, pathid, type = MOVE_TYPE_AUTO, Float:speed = MOVE_SPEED_AUTO, bool:UseMapAndreas = false, Float:radius = 0.0, bool:setangle = true, Float:dist_offset = 0.0)`
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC.
 >   * `pathid`: The ID of the move path.
