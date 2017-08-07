@@ -26,6 +26,32 @@ MapAndreas_Init(MAP_ANDREAS_MODE_FULL);
 FCNPC_InitMapAndreas(MapAndreas_GetAddress());
 ```
 
+## Simplest Example Script
+This example filterscript creates an NPC named `FirstNPC` and spawns him at the center of the map. More advanced examples can be found [here](../../tree/master/sampsvr_files/filterscripts).
+```Pawn
+#define FILTERSCRIPT
+#include <a_samp>
+#include <FCNPC>
+
+new MyTestNPC = INVALID_PLAYER_ID;
+
+#if defined FILTERSCRIPT
+public OnFilterScriptInit()
+{
+	MyTestNPC = FCNPC_Create("FirstNPC");
+	FCNPC_Spawn(MyTestNPC, 0, 0.0, 0.0, 3.1);
+	return 1;
+}
+
+public OnFilterScriptExit()
+{
+	FCNPC_Destroy(MyTestNPC);
+	MyTestNPC = INVALID_PLAYER_ID;
+	return 1;
+}
+#endif
+```
+
 ## FCNPC Developers
 If you would like to help develop this plugin, you need to download the sources and build the project.
 ### Sources
