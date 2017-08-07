@@ -14,7 +14,7 @@ The latest version can be found on the [releases page](/ziggi/FCNPC/releases).
 
 ## Installation
 * Create a `plugins` folder in the root of the server directory if one does not already exist.
-* Put the `fcnpc.dll` file (for Windows) or the `fcnpc.so` file (for Linux) in the `plugins` folder.
+* Put the `FCNPC.dll` file (for Windows) or the `FCNPC.so` file (for Linux) in the `plugins` folder.
 * Add a `plugins` line in the `server.cfg` file if one does not already exist.
 * Add `FCNPC` (for Windows) or `FCNPC.so` (for Linux) to that line. If there is already another plugin on that line separate the plugins by using a space between them.
 * Put the `FCNPC.inc` file in the `pawno/include` folder.
