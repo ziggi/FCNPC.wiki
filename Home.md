@@ -27,7 +27,7 @@ FCNPC_InitMapAndreas(MapAndreas_GetAddress());
 ```
 
 ## Simplest Example Script
-This example filterscript creates an NPC named `FirstNPC` and spawns him at the center of the map. More advanced examples can be found [here](../../tree/master/sampsvr_files/filterscripts).
+This example filterscript creates an NPC named `FirstNPC` and spawns him at the center of the map. More advanced examples can be found [here](../tree/master/sampsvr_files/filterscripts).
 ```Pawn
 #define FILTERSCRIPT
 #include <a_samp>
