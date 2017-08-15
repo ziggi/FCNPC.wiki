@@ -259,7 +259,7 @@ Clears all animations for the given player by sending RPC packet to the streamed
 # Move path
 #### <a name="fcnpc_createmovepath">FCNPC_CreateMovePath`()`</a>
 > * **Return values:**
->   * `INVALID_MOVEPATH_ID`: The function failed to execute. Memory allocation failure.
+>   * `FCNPC_INVALID_MOVEPATH_ID`: The function failed to execute. Memory allocation failure.
 >   * The function returns created move path id.
 
 Creates new move path.
@@ -360,12 +360,12 @@ Gets a move path point coordinates.
 
 Gets the number of the move points in the move path.
 
-#### <a name="fcnpc_gobymovepath">FCNPC_GoByMovePath`(npcid, pathid, type = MOVE_TYPE_AUTO, Float:speed = MOVE_SPEED_AUTO, bool:UseMapAndreas = false, Float:radius = 0.0, bool:setangle = true, Float:dist_offset = 0.0)`</a>
+#### <a name="fcnpc_gobymovepath">FCNPC_GoByMovePath`(npcid, pathid, type = FCNPC_MOVE_TYPE_AUTO, Float:speed = FCNPC_MOVE_SPEED_AUTO, bool:UseMapAndreas = false, Float:radius = 0.0, bool:setangle = true, Float:dist_offset = 0.0)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC.
 >   * `pathid`: The ID of the move path.
->   * `type`: The [type](./Definitions) of the move. Default is `MOVE_TYPE_AUTO`.
->   * `Float:speed`: The [speed](./Definitions) of the move. Default is `MOVE_SPEED_AUTO`.
+>   * `type`: The [type](./Definitions) of the move. Default is `FCNPC_MOVE_TYPE_AUTO`.
+>   * `Float:speed`: The [speed](./Definitions) of the move. Default is `FCNPC_MOVE_SPEED_AUTO`.
 >   * `bool:UseMapAndreas`: Use whether MapAndreas plugin for the getting Z coords while NPC is moving. Default is `false`.
 >   * `Float:radius`: To change a position on the point at random offset. Default is `0.0`.
 >   * `bool:setangle`: Change whether NPC angle while moving. Default is `true`.
