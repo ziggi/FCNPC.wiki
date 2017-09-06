@@ -51,26 +51,6 @@ Gets called when an NPC gets killed [programmatically](./Natives#fcnpc_kill), or
 
 Gets called when an NPC gets updated by the plugin.
 
-#### <a name="fcnpc_onstreamin">FCNPC_OnStreamIn`(npcid, forplayerid)`</a>
-> * **Parameters:**
->   * `npcid`: The ID of the NPC that streamed in.
->   * `forplayerid`: The ID of the player that streamed the NPC in.
-> * **Return values:** This callback does not handle returns.
-> * **Notes:**
->   * NPCs can't stream each other, only players can stream NPCs.
-
-Gets called when an NPC is streamed in by a player.
-
-#### <a name="fcnpc_onstreamout">FCNPC_OnStreamOut`(npcid, forplayerid)`</a>
-> * **Parameters:**
->   * `npcid`: The ID of the NPC that streamed out.
->   * `forplayerid`: The ID of the player that streamed the NPC out.
-> * **Return values:** This callback does not handle returns.
-> * **Notes:**
->   * NPCs can't stream each other, only players can stream NPCs.
-
-Gets called when an NPC is streamed out by a player.
-
 # Survivability
 #### <a name="fcnpc_ontakedamage">FCNPC_OnTakeDamage`(npcid, damagerid, weaponid, bodypart, Float:health_loss)`</a>
 > * **Parameters:**
@@ -138,6 +118,27 @@ Gets called when an NPC fires a shot from a weapon, or when [FCNPC_TriggerWeapon
 >   * This callback is not called when the weapon state changes to `WEAPONSTATE_UNKNOWN`.
 
 Gets called when an NPC changes weapon state or when [FCNPC_SetWeaponState](./Natives#fcnpc_setweaponstate) is called.
+
+# Streaming
+#### <a name="fcnpc_onstreamin">FCNPC_OnStreamIn`(npcid, forplayerid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that streamed in.
+>   * `forplayerid`: The ID of the player that streamed the NPC in.
+> * **Return values:** This callback does not handle returns.
+> * **Notes:**
+>   * NPCs can't stream each other, only players can stream NPCs.
+
+Gets called when an NPC is streamed in by a player.
+
+#### <a name="fcnpc_onstreamout">FCNPC_OnStreamOut`(npcid, forplayerid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that streamed out.
+>   * `forplayerid`: The ID of the player that streamed the NPC out.
+> * **Return values:** This callback does not handle returns.
+> * **Notes:**
+>   * NPCs can't stream each other, only players can stream NPCs.
+
+Gets called when an NPC is streamed out by a player.
 
 # Vehicles
 #### <a name="fcnpc_onvehicleentrycomplete">FCNPC_OnVehicleEntryComplete`(npcid, vehicleid, seat)`</a>
