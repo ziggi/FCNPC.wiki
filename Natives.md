@@ -61,7 +61,7 @@ Stores the memory address of MapAndreas in the FCNPC plugin so that the map data
 >   * `Valid playerid`: The function executed successfully.
 >   * `INVALID_PLAYER_ID`: The function failed to execute. An invalid name was given, or there was already another player connected with the given name, or the server was full, or `maxnpc` in `server.cfg` was reached.
 
-Connect an NPC to the server.
+Connect an NPC to the server. Or, if an NPC are already connected to the server, returns his ID.
 
 #### <a name="fcnpc_destroy">FCNPC_Destroy`(npcid)`</a>
 > * **Parameters:**
