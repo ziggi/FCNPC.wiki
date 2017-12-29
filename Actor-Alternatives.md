@@ -27,6 +27,11 @@
 > * **Description:** Destroy an actor.
 > * **FCNPC equivalent:** [FCNPC_Destroy](./Natives#fcnpc_destroy)
 
+#### <a name="isvalidactor">IsValidActor`(actorid)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/IsValidActor
+> * **Description:** Checks wether a given ID is a valid actor.
+> * **FCNPC equivalent:** [FCNPC_IsValid](./Natives#fcnpc_isvalid)
+
 #### <a name="getactorpos">GetActorPos`(actorid, &Float:X, &Float:Y, &Float:Z)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/GetActorPos
 > * **Description:** Get the position of an actor.
