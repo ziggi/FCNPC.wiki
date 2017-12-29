@@ -52,6 +52,36 @@
 > * **Description:** Set the facing angle of an actor.
 > * **FCNPC equivalent:** [FCNPC_SetAngle](./Natives#fcnpc_setangle)
 
+#### <a name="getactorhealth">GetActorHealth`(actorid, &Float:health)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/GetActorHealth
+> * **Description:** Get the health of an actor.
+> * **FCNPC equivalent:** [FCNPC_GetHealth](./Natives#fcnpc_gethealth)
+
+#### <a name="setactorhealth">SetActorHealth`(actorid, Float:health)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/SetActorHealth
+> * **Description:** Set the health of an actor.
+> * **FCNPC equivalent:** [FCNPC_SetHealth](./Natives#fcnpc_sethealth)
+
+#### <a name="getactorvirtualworld">GetActorVirtualWorld`(actorid)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/GetActorVirtualWorld
+> * **Description:** Get the virtual world of an actor.
+> * **FCNPC equivalent:** [FCNPC_GetVirtualWorld](./Natives#fcnpc_getvirtualworld)
+
+#### <a name="setactorvirtualworld">SetActorVirtualWorld`(actorid, vworld)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/SetActorVirtualWorld
+> * **Description:** Set the virtual world of an actor.
+> * **FCNPC equivalent:** [FCNPC_SetVirtualWorld](./Natives#fcnpc_setvirtualworld)
+
+#### <a name="isactorinvulnerable">IsActorInvulnerable`(actorid)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/IsActorInvulnerable
+> * **Description:** Checks whether an actor is invulnerable.
+> * **FCNPC equivalent:** [FCNPC_IsInvulnerable](./Natives#fcnpc_isinvulnerable)
+
+#### <a name="setactorinvulnerable">SetActorInvulnerable`(actorid, invulnerable = true)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/SetActorInvulnerable
+> * **Description:** Set the invulnerability of an actor.
+> * **FCNPC equivalent:** [FCNPC_SetInvulnerable](./Natives#fcnpc_setinvulnerable)
+
 #### <a name="isactorstreamedin">IsActorStreamedIn`(actorid, forplayerid)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/IsActorStreamedIn
 > * **Description:** Checks whether an actor is streamed in for a player.
