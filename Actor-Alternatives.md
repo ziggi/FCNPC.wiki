@@ -86,3 +86,13 @@
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/IsActorStreamedIn
 > * **Description:** Checks whether an actor is streamed in for a player.
 > * **FCNPC equivalent:** [FCNPC_IsStreamedIn](./Natives#fcnpc_isstreamedin)
+
+#### <a name="applyactoranimation">ApplyActorAnimation`(actorid, animlib[], animname[], Float:fDelta, loop, lockx, locky, freeze, time)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/ApplyActorAnimation
+> * **Description:** Apply an animation to an actor.
+> * **FCNPC equivalent:** [FCNPC_ApplyAnimation](./Natives#fcnpc_applyanimation)
+
+#### <a name="clearactoranimations">ClearActorAnimations`(actorid)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/ClearActorAnimations
+> * **Description:** Clear any animations applied to an actor.
+> * **FCNPC equivalent:** [FCNPC_ClearAnimations](./Natives#fcnpc_clearanimations)
