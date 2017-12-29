@@ -14,3 +14,4 @@
 * [Natives](./Natives)
   * [Global](./Natives#global)
   * [General](./Natives#general)
+* [FCNPC alternatives for standard NPC callbacks](./)
