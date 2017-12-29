@@ -96,3 +96,18 @@
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/ClearActorAnimations
 > * **Description:** Clear any animations applied to an actor.
 > * **FCNPC equivalent:** [FCNPC_ClearAnimations](./Natives#fcnpc_clearanimations)
+
+#### <a name="getplayertargetactor">GetPlayerTargetActor`(playerid)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/GetPlayerTargetActor
+> * **Description:** Get the ID of the actor which is aimed at by a player.
+> * **FCNPC equivalent:** *None, not needed, use [GetPlayerTargetPlayer](http://wiki.sa-mp.com/wiki/GetPlayerTargetPlayer).*
+
+#### <a name="getplayercameratargetactor">GetPlayerCameraTargetActor`(playerid)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/GetPlayerCameraTargetActor
+> * **Description:** Get the ID of the actor which is being looked at by a player.
+> * **FCNPC equivalent:** *None, not needed, use [GetPlayerCameraTargetPlayer](http://wiki.sa-mp.com/wiki/GetPlayerCameraTargetPlayer).*
+
+#### <a name="getactorpoolsize">GetActorPoolSize`()`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/GetActorPoolSize
+> * **Description:** Get the highest actorid created on the server.
+> * **FCNPC equivalent:** *None, not needed since the NPC IDs start from the top.* If you really need it, use [GetPlayerPoolSize](http://wiki.sa-mp.com/wiki/GetPlayerPoolSize) or [FCNPC_GetValidArray](./Natives#fcnpc_getvalidarray).
