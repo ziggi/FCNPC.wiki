@@ -87,7 +87,7 @@
 > * **Description:** Checks whether a player is an actual player or an NPC.
 > * **FCNPC equivalent:** [FCNPC_IsValid](./Natives#fcnpc_isvalid)
 
-#### <a name="npc_getmypos">NPC:GetMyPos`(Float:x, Float:y, Float:z)`</a>
+#### <a name="npc_getmypos">NPC:GetMyPos`(&Float:x, &Float:y, &Float:z)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:GetMyPos
 > * **Description:** Get the position of an NPC.
 > * **FCNPC equivalent:** [FCNPC_GetPosition](./Natives#fcnpc_getposition)
@@ -97,7 +97,7 @@
 > * **Description:** Set the position of an NPC.
 > * **FCNPC equivalent:** [FCNPC_SetPosition](./Natives#fcnpc_setposition)
 
-#### <a name="npc_getmyfacingangle">NPC:GetMyFacingAngle`(Float:angle)`</a>
+#### <a name="npc_getmyfacingangle">NPC:GetMyFacingAngle`(&Float:angle)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:GetMyFacingAngle
 > * **Description:** Get the facing angle of an NPC.
 > * **FCNPC equivalent:** [FCNPC_GetAngle](./Natives#fcnpc_getangle)
@@ -127,7 +127,7 @@
 > * **Description:** Resume playing back a recording.
 > * **FCNPC equivalent:** [FCNPC_ResumePlayingPlayback](./Natives#fcnpc_resumeplayingplayback)
 
-#### <a name="npc_getdistancefrommetopoint">NPC:GetDistanceFromMeToPoint`(Float:x, Float:y, Float:z, Float:Distance)`</a>
+#### <a name="npc_getdistancefrommetopoint">NPC:GetDistanceFromMeToPoint`(Float:x, Float:y, Float:z, &Float:Distance)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:GetDistanceFromMeToPoint
 > * **Description:** Get the distance between an NPC and a point.
 > * **FCNPC equivalent:** *None, not needed, use [GetPlayerDistanceFromPoint](http://wiki.sa-mp.com/wiki/GetPlayerDistanceFromPoint).*
