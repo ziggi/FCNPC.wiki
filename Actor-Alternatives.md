@@ -51,3 +51,8 @@
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/SetActorFacingAngle
 > * **Description:** Set the facing angle of an actor.
 > * **FCNPC equivalent:** [FCNPC_SetAngle](./Natives#fcnpc_setangle)
+
+#### <a name="isactorstreamedin">IsActorStreamedIn`(actorid, forplayerid)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/IsActorStreamedIn
+> * **Description:** Checks whether an actor is streamed in for a player.
+> * **FCNPC equivalent:** [FCNPC_IsStreamedIn](./Natives#fcnpc_isstreamedin)
