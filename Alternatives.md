@@ -4,12 +4,12 @@
 #### <a name="npc_onnpcmodeinit">NPC:OnNPCModeInit`()`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:OnNPCModeInit
 > * **Description:** Gets called when an NPC script gets loaded.
-> * **FCNPC equivalent:** None. Not relevant, we don't use npc modes.
+> * **FCNPC equivalent:** *None, not relevant, we don't use npc modes.*
 
 #### <a name="npc_onnpcmodeexit">NPC:OnNPCModeExit`()`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:OnNPCModeExit
 > * **Description:** Gets called when an NPC script gets unloaded.
-> * **FCNPC equivalent:** None. Not relevant, we don't use npc modes.
+> * **FCNPC equivalent:** *None, not relevant, we don't use npc modes.*
 
 #### <a name="npc_onnpcconnect">NPC:OnNPCConnect`(myplayerid)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:OnNPCConnect
@@ -77,3 +77,77 @@
 > * **FCNPC equivalent:** *None, but can be simulated by hooking the player version of OnPlayerText and SendPlayerMessageToAll.* Opposed to the player version of this callback, this callback gets called everytime anyone says anything in the chat. This includes any player and any other NPC or the same NPC himself with [SendChat](http://wiki.sa-mp.com/wiki/NPC:SendChat).
 
 # Natives
+#### <a name="connectnpc">ConnectNPC`(name[], script[])`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/ConnectNPC (no NPC: prefix)
+> * **Description:** Connect an NPC to the server.
+> * **FCNPC equivalent:** [FCNPC_Create](./Natives#fcnpc_create)
+
+#### <a name="isplayernpc">IsPlayerNPC`(playerid)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/IsPlayerNPC (no NPC: prefix)
+> * **Description:** Checks whether a player is an actual player or an NPC.
+> * **FCNPC equivalent:** [FCNPC_IsValid](./Natives#fcnpc_isvalid)
+
+#### <a name="npc_getmypos">NPC:GetMyPos`(Float:x, Float:y, Float:z)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:GetMyPos
+> * **Description:** Get the position of the NPC.
+> * **FCNPC equivalent:** [FCNPC_GetPosition](./Natives#fcnpc_getposition)
+
+#### <a name="npc_setmypos">NPC:SetMyPos`(Float:x, Float:y, Float:z)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:SetMyPos
+> * **Description:** Set the position of the NPC.
+> * **FCNPC equivalent:** [FCNPC_SetPosition](./Natives#fcnpc_setposition)
+
+#### <a name="npc_getmyfacingangle">NPC:GetMyFacingAngle`(Float:angle)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:GetMyFacingAngle
+> * **Description:** Get the facing angle of the NPC.
+> * **FCNPC equivalent:** [FCNPC_GetAngle](./Natives#fcnpc_getangle)
+
+#### <a name="npc_setmyfacingangle">NPC:SetMyFacingAngle`(Float:angle)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:SetMyFacingAngle
+> * **Description:** Set the facing angle of the NPC.
+> * **FCNPC equivalent:** [FCNPC_SetAngle](./Natives#fcnpc_setangle)
+
+#### <a name="npc_startrecordingplayback">NPC:StartRecordingPlayback`(playbacktype, recordname[])`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:StartRecordingPlayback
+> * **Description:** Start playing back a recording.
+> * **FCNPC equivalent:** [FCNPC_StartPlayingPlayback](./Natives#fcnpc_startplayingplayback)
+
+#### <a name="npc_stoprecordingplayback">NPC:StopRecordingPlayback`()`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:StopRecordingPlayback
+> * **Description:** Stop playing back a recording.
+> * **FCNPC equivalent:** [FCNPC_StopPlayingPlayback](./Natives#fcnpc_stopplayingplayback)
+
+#### <a name="npc_pauserecordingplayback">NPC:PauseRecordingPlayback`()`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:PauseRecordingPlayback
+> * **Description:** Pause playing back a recording.
+> * **FCNPC equivalent:** [FCNPC_PausePlayingPlayback](./Natives#fcnpc_pauseplayingplayback)
+
+#### <a name="npc_resumerecordingplayback">NPC:ResumeRecordingPlayback`()`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:ResumeRecordingPlayback
+> * **Description:** Resume playing back a recording.
+> * **FCNPC equivalent:** [FCNPC_ResumePlayingPlayback](./Natives#fcnpc_resumeplayingplayback)
+
+#### <a name="npc_getdistancefrommetopoint">NPC:GetDistanceFromMeToPoint`(Float:x, Float:y, Float:z, Float:Distance)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:GetDistanceFromMeToPoint
+> * **Description:** Get the distance between the NPC and a point.
+> * **FCNPC equivalent:** *None, not needed, use [GetPlayerDistanceFromPoint](http://wiki.sa-mp.com/wiki/GetPlayerDistanceFromPoint).*
+
+#### <a name="npc_isplayerstreamedin">NPC:IsPlayerStreamedIn`(playerid)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:IsPlayerStreamedIn (don't confuse with http://wiki.sa-mp.com/wiki/IsPlayerStreamedIn)
+> * **Description:** Checks whether a player is streamed in for the NPC.
+> * **FCNPC equivalent:** *None.* NPCs don't stream anything, only a player's client does that, so using the player version of IsPlayerStreamedIn with the first parameter the player and the second the NPC will not work as an alternative. [FCNPC_IsStreamedIn](./Natives#fcnpc_isstreamedin) can be used to check if an NPC is streamed in for a player, which is the equivalent of the player version of IsPlayerStreamedIn with the first parameter the NPC and the second the player and not the NPC version of IsPlayerStreamedIn.
+
+#### <a name="npc_isvehiclestreamedin">NPC:IsVehicleStreamedIn`(vehicleid)`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:IsVehicleStreamedIn (don't confuse with http://wiki.sa-mp.com/wiki/IsVehicleStreamedIn)
+> * **Description:** Checks whether a vehicle is streamed in for the NPC.
+> * **FCNPC equivalent:** *None.* NPCs don't stream anything, only a player's client does that, so using the player version of IsVehicleStreamedIn will not work as an alternative.
+
+#### <a name="npc_sendchat">NPC:SendChat`(msg[])`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:SendChat
+> * **Description:** Let the NPC send a player text in chat.
+> * **FCNPC equivalent:** *None, not needed, use [SendPlayerMessageToAll](http://wiki.sa-mp.com/wiki/SendPlayerMessageToAll).*
+
+#### <a name="npc_sendcommand">NPC:SendCommand`(commandtext[])`</a>
+> * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:SendCommand
+> * **Description:** Let the NPC execute a command.
+> * **FCNPC equivalent:** *None, not needed, use [CallRemoteFunction](http://wiki.sa-mp.com/wiki/CallRemoteFunction) to simulate calling OnPlayerCommandText.*
