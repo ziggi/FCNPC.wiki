@@ -4,8 +4,6 @@ Questions can be asked in the [forum thread](http://forum.sa-mp.com/showthread.p
 * [Callbacks](./Callbacks)
 * [Natives](./Natives)
 * [Standard NPC alternatives](./Alternatives)
-  * [Callbacks](./Alternatives#callbacks)
-  * [Natives](./Alternatives#natives)
 
 ## Requirements
 * A [samp version](http://sa-mp.com/download.php) which is compatible with the latest FCNPC version.
