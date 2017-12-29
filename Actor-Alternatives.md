@@ -20,7 +20,7 @@
 #### <a name="createactor">CreateActor`(modelid, Float:X, Float:Y, Float:Z, Float:Rotation)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/CreateActor
 > * **Description:** Create an actor.
-> * **FCNPC equivalent:** [FCNPC_Create](./Natives#fcnpc_create)
+> * **FCNPC equivalent:** [FCNPC_Create](./Natives#fcnpc_create) with [FCNPC_SetPosition](./Natives#fcnpc_setposition) and [FCNPC_SetAngle](./Natives#fcnpc_setangle)
 
 #### <a name="destroyactor">DestroyActor`(actorid)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/DestroyActor
