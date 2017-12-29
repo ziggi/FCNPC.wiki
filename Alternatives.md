@@ -74,6 +74,6 @@
 #### <a name="npc_onplayertext">NPC:OnPlayerText`(playerid, text[])`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:OnPlayerText (don't confuse with http://wiki.sa-mp.com/wiki/OnPlayerText)
 > * **Description:** Gets called when anyone says anything in the chat.
-> * **FCNPC equivalent:** *None, but can be simulated by hooking the player version of OnPlayerText and SendPlayerMessageToAll* Opposed to the player version of this callback, this callback gets called everytime anyone says anything in the chat. This includes any player, any other NPC, or the same NPC himself.
+> * **FCNPC equivalent:** *None, but can be simulated by hooking the player version of OnPlayerText and SendPlayerMessageToAll.* Opposed to the player version of this callback, this callback gets called everytime anyone says anything in the chat. This includes any player and any other NPC or the same NPC himself with [SendChat](http://wiki.sa-mp.com/wiki/NPC:SendChat).
 
 # Natives
