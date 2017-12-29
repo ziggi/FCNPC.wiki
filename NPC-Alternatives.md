@@ -68,8 +68,8 @@
 
 #### <a name="npc_onclientmessage">NPC:OnClientMessage`(color, text[])`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:OnClientMessage
-> * **Description:** Gets called when the NPC sees a client message (broadcast or personally to him).
-> * **FCNPC equivalent:** *None, but can be simulated by hooking SendClientMessageToAll and SendClientMessage.* This callback gets called whenever the NPC sees a client message. This will be everytime a [SendClientMessageToAll](http://wiki.sa-mp.com/wiki/SendClientMessageToAll) function is used and everytime a [SendClientMessage](http://wiki.sa-mp.com/wiki/SendClientMessage) function is used towards the NPC. This callback won't be called when someone says something in the chat.
+> * **Description:** Gets called when an NPC sees a client message (broadcast or personally to him).
+> * **FCNPC equivalent:** *None, but can be simulated by hooking SendClientMessageToAll and SendClientMessage.* This callback gets called whenever an NPC sees a client message. This will be everytime a [SendClientMessageToAll](http://wiki.sa-mp.com/wiki/SendClientMessageToAll) function is used and everytime a [SendClientMessage](http://wiki.sa-mp.com/wiki/SendClientMessage) function is used towards an NPC. This callback won't be called when someone says something in the chat.
 
 #### <a name="npc_onplayertext">NPC:OnPlayerText`(playerid, text[])`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:OnPlayerText (don't confuse with http://wiki.sa-mp.com/wiki/OnPlayerText)
@@ -89,22 +89,22 @@
 
 #### <a name="npc_getmypos">NPC:GetMyPos`(Float:x, Float:y, Float:z)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:GetMyPos
-> * **Description:** Get the position of the NPC.
+> * **Description:** Get the position of an NPC.
 > * **FCNPC equivalent:** [FCNPC_GetPosition](./Natives#fcnpc_getposition)
 
 #### <a name="npc_setmypos">NPC:SetMyPos`(Float:x, Float:y, Float:z)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:SetMyPos
-> * **Description:** Set the position of the NPC.
+> * **Description:** Set the position of an NPC.
 > * **FCNPC equivalent:** [FCNPC_SetPosition](./Natives#fcnpc_setposition)
 
 #### <a name="npc_getmyfacingangle">NPC:GetMyFacingAngle`(Float:angle)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:GetMyFacingAngle
-> * **Description:** Get the facing angle of the NPC.
+> * **Description:** Get the facing angle of an NPC.
 > * **FCNPC equivalent:** [FCNPC_GetAngle](./Natives#fcnpc_getangle)
 
 #### <a name="npc_setmyfacingangle">NPC:SetMyFacingAngle`(Float:angle)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:SetMyFacingAngle
-> * **Description:** Set the facing angle of the NPC.
+> * **Description:** Set the facing angle of an NPC.
 > * **FCNPC equivalent:** [FCNPC_SetAngle](./Natives#fcnpc_setangle)
 
 #### <a name="npc_startrecordingplayback">NPC:StartRecordingPlayback`(playbacktype, recordname[])`</a>
@@ -129,25 +129,25 @@
 
 #### <a name="npc_getdistancefrommetopoint">NPC:GetDistanceFromMeToPoint`(Float:x, Float:y, Float:z, Float:Distance)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:GetDistanceFromMeToPoint
-> * **Description:** Get the distance between the NPC and a point.
+> * **Description:** Get the distance between an NPC and a point.
 > * **FCNPC equivalent:** *None, not needed, use [GetPlayerDistanceFromPoint](http://wiki.sa-mp.com/wiki/GetPlayerDistanceFromPoint).*
 
 #### <a name="npc_isplayerstreamedin">NPC:IsPlayerStreamedIn`(playerid)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:IsPlayerStreamedIn (don't confuse with http://wiki.sa-mp.com/wiki/IsPlayerStreamedIn)
-> * **Description:** Checks whether a player is streamed in for the NPC.
-> * **FCNPC equivalent:** *None.* NPCs don't stream anything, only a player's client does that, so using the player version of IsPlayerStreamedIn with the first parameter the player and the second the NPC will not work as an alternative. [FCNPC_IsStreamedIn](./Natives#fcnpc_isstreamedin) can be used to check if an NPC is streamed in for a player, which is the equivalent of the player version of IsPlayerStreamedIn with the first parameter the NPC and the second the player and not the NPC version of IsPlayerStreamedIn.
+> * **Description:** Checks whether a player is streamed in for an NPC.
+> * **FCNPC equivalent:** *None.* NPCs don't stream anything, only a player's client does that, so using the player version of IsPlayerStreamedIn with the first parameter the player and the second an NPC will not work as an alternative. [FCNPC_IsStreamedIn](./Natives#fcnpc_isstreamedin) can be used to check if an NPC is streamed in for a player, which is the equivalent of the player version of IsPlayerStreamedIn with the first parameter an NPC and the second the player and not the NPC version of IsPlayerStreamedIn.
 
 #### <a name="npc_isvehiclestreamedin">NPC:IsVehicleStreamedIn`(vehicleid)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:IsVehicleStreamedIn (don't confuse with http://wiki.sa-mp.com/wiki/IsVehicleStreamedIn)
-> * **Description:** Checks whether a vehicle is streamed in for the NPC.
+> * **Description:** Checks whether a vehicle is streamed in for an NPC.
 > * **FCNPC equivalent:** *None.* NPCs don't stream anything, only a player's client does that, so using the player version of IsVehicleStreamedIn will not work as an alternative.
 
 #### <a name="npc_sendchat">NPC:SendChat`(msg[])`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:SendChat
-> * **Description:** Let the NPC send a player text in chat.
+> * **Description:** Let an NPC send a player text in chat.
 > * **FCNPC equivalent:** *None, not needed, use [SendPlayerMessageToAll](http://wiki.sa-mp.com/wiki/SendPlayerMessageToAll).*
 
 #### <a name="npc_sendcommand">NPC:SendCommand`(commandtext[])`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:SendCommand
-> * **Description:** Let the NPC execute a command.
+> * **Description:** Let an NPC execute a command.
 > * **FCNPC equivalent:** *None, not needed, use [CallRemoteFunction](http://wiki.sa-mp.com/wiki/CallRemoteFunction) to simulate calling OnPlayerCommandText.*
