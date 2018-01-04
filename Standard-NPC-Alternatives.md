@@ -1,4 +1,4 @@
-[Home](Home) ▸ **NPC Alternatives**
+[Home](Home) ▸ **Standard NPC Alternatives**
 
 # Callbacks
 #### <a name="npc_onnpcmodeinit">NPC:OnNPCModeInit`()`</a>
