@@ -3,7 +3,7 @@ Questions can be asked in the [forum thread](http://forum.sa-mp.com/showthread.p
 * [Definitions](./Definitions)
 * [Callbacks](./Callbacks)
 * [Natives](./Natives)
-* [Standard NPC alternatives](./NPC-Alternatives)
+* [Standard NPC alternatives](./Standard-NPC-Alternatives)
 * [Actor alternatives](./Actor-Alternatives)
 
 ## Requirements
