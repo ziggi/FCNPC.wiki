@@ -13,7 +13,7 @@ Gets called when an NPC gets [created](./Natives#fcnpc_create).
 >   * `npcid`: The ID of the NPC that disconnected from the server.
 > * **Return values:** This callback does not handle returns.
 
-Gets called when an NPC gets [destroyed](./Natives#fcnpc_destroy).
+Gets called when an NPC gets [destroyed](./Natives#fcnpc_destroy), or gets disconnected from the server (kickef/banned).
 
 #### <a name="fcnpc_onspawn">FCNPC_OnSpawn`(npcid)`</a>
 > * **Parameters:**
