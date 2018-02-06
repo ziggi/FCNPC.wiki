@@ -64,7 +64,7 @@ Gets called when an NPC gets updated by the plugin.
 >   * `0`: The NPC will not receive the damage.
 > * **Notes:**
 >   * The health_loss is always the maximum damage the weaponid can do, even when the health left is less than that maximum damage. So when an NPC has `100.0` health and gets shot with a Desert Eagle which has a damage value of `46.2`, it takes 3 shots to kill that NPC. All 3 shots will show a health_loss of `46.2`, even though when the last shot hits, the NPC only has `7.6` health left. This is conform with OnPlayerTakeDamage.
->   * See [this](http://wiki.sa-mp.com/wiki/OnPlayerGiveDamage) wiki page for some exeptions regarding the weaponid.
+>   * See [this](http://wiki.sa-mp.com/wiki/OnPlayerTakeDamage) wiki page for some exeptions regarding the weaponid.
 
 Gets called when an NPC takes damage from a player or other NPC.
 
