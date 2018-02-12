@@ -144,10 +144,10 @@ Checks whether an NPC is dead ([player state](http://wiki.sa-mp.com/wiki/Players
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to check.
 > * **Return values:**
->   * `1`: The function executed successfully. The given ID is a valid playerid, is online and is an NPC.
->   * `0`: The function executed successfully. The given ID is an invalid playerid, or the playerid given is not online, or the playerid given is not an NPC.
+>   * `1`: The function executed successfully. The given ID is a valid playerid, is online and is an NPC created by FCNPC.
+>   * `0`: The function executed successfully. The given ID is an invalid playerid, or the playerid given is not online, or the playerid given is not an NPC created by FCNPC.
 
-Checks whether a given ID is a valid NPC.
+Checks whether a given ID is a valid NPC. This function returns 0 in `OnPlayerConnect` for newly created NPC.
 
 #### <a name="fcnpc_isstreamedin">FCNPC_IsStreamedIn`(npcid, forplayerid)`</a>
 > * **Parameters:**
