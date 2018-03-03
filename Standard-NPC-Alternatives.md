@@ -85,7 +85,7 @@
 #### <a name="isplayernpc">IsPlayerNPC`(playerid)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/IsPlayerNPC (no NPC: prefix)
 > * **Description:** Checks whether a player is an actual player or an NPC.
-> * **FCNPC equivalent:** [FCNPC_IsValid](./Natives#fcnpc_isvalid)
+> * **FCNPC equivalent:** [FCNPC_IsValid](./Natives#fcnpc_isvalid). IsPlayerNPC will still work with NPCs created with FCNPC, but if you specifically want to check if the NPC is created with FCNPC and is not a standard NPC, you will need FCNPC_IsValid. 
 
 #### <a name="npc_getmypos">NPC:GetMyPos`(&Float:x, &Float:y, &Float:z)`</a>
 > * **SA-MP wiki:** http://wiki.sa-mp.com/wiki/NPC:GetMyPos
