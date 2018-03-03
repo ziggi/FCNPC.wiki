@@ -65,6 +65,8 @@ Gets called when an NPC gets updated by the plugin.
 > * **Notes:**
 >   * The health_loss is always the maximum damage the weaponid can do, even when the health left is less than that maximum damage. So when an NPC has `100.0` health and gets shot with a Desert Eagle which has a damage value of `46.2`, it takes 3 shots to kill that NPC. All 3 shots will show a health_loss of `46.2`, even though when the last shot hits, the NPC only has `7.6` health left. This is conform with OnPlayerTakeDamage.
 >   * See [this](http://wiki.sa-mp.com/wiki/OnPlayerTakeDamage) wiki page for some exeptions regarding the weaponid.
+>   * When a player is in a different interior than an NPC, the NPC is still visible and can thus also take damage from that player.
+>   * This callback is not called when the NPC is [invulnerable](./Natives#fcnpc_setinvulnerable).
 
 Gets called when an NPC takes damage from a player or other NPC.
 
@@ -79,6 +81,7 @@ Gets called when an NPC takes damage from a player or other NPC.
 > * **Notes:**
 >   * The health_loss is always the maximum damage the weaponid can do, even when the health left is less than that maximum damage. So when an NPC has `100.0` health and gets shot with a Desert Eagle which has a damage value of `46.2`, it takes 3 shots to kill that NPC. All 3 shots will show a health_loss of `46.2`, even though when the last shot hits, the NPC only has `7.6` health left. This is conform with OnPlayerGiveDamage.
 >   * See [this](http://wiki.sa-mp.com/wiki/OnPlayerGiveDamage) wiki page for some exeptions regarding the weaponid.
+>   * When a player is in a different interior than an NPC, the NPC is still visible and can thus also deal damage to that player.
 
 Gets called when an NPC gives damage to a player or other NPC.
 
@@ -87,6 +90,8 @@ Gets called when an NPC gives damage to a player or other NPC.
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that reached his destination.
 > * **Return values:** This callback does not handle returns.
+> * **Notes:**
+>   * This callback is not called when [FCNPC_Stop](./Natives#fcnpc_stop) is used.
 
 Gets called when an NPC reaches his [FCNPC_GoTo](./Natives#fcnpc_goto) or [FCNPC_GoToPlayer](./Natives#fcnpc_gotoplayer) destination.
 
@@ -175,6 +180,8 @@ Gets called when an NPC [exits](./Natives#fcnpc_exitvehicle) a vehicle.
 >   * `0`: The NPC's vehicle will not receive the damage.
 > * **Notes:**
 >   * [Lag compensation](http://wiki.sa-mp.com/wiki/Lag_Compensation) has to be enabled in `server.cfg` if not done already. Otherwise NPC vehicle damage will not work and this callback will not be called.
+>   * When a player is in a different interior than an NPC, the NPC's vehicle can also take damage from that player.
+>   * This callback will still be called when the NPC is [invulnerable](./Natives#fcnpc_setinvulnerable).
 
 Gets called when an NPC's vehicle that that NPC is driving takes damage from a player or other NPC.
 
