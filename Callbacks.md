@@ -180,7 +180,7 @@ Gets called when an NPC [exits](./Natives#fcnpc_exitvehicle) a vehicle.
 >   * `0`: The NPC's vehicle will not receive the damage.
 > * **Notes:**
 >   * [Lag compensation](http://wiki.sa-mp.com/wiki/Lag_Compensation) has to be enabled in `server.cfg` if not done already. Otherwise NPC vehicle damage will not work and this callback will not be called.
->   * When a player is in a different interior than an NPC, the NPC's vehicle can also take damage from that player.
+>   * When a player is in a different interior than an NPC, the NPC's vehicle can still take damage from that player.
 >   * This callback will still be called when the NPC is [invulnerable](./Natives#fcnpc_setinvulnerable).
 
 Gets called when an NPC's vehicle that that NPC is driving takes damage from a player or other NPC.
