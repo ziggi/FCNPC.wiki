@@ -35,20 +35,20 @@ This example filterscript creates an NPC named `FirstNPC` and spawns him at the 
 #include <a_samp>
 #include <FCNPC>
 
-new MyTestNPC = INVALID_PLAYER_ID;
+new myFirstNPC = INVALID_PLAYER_ID;
 
 #if defined FILTERSCRIPT
 public OnFilterScriptInit()
 {
-	MyTestNPC = FCNPC_Create("FirstNPC");
-	FCNPC_Spawn(MyTestNPC, 0, 0.0, 0.0, 3.1);
+	myFirstNPC = FCNPC_Create("FirstNPC");
+	FCNPC_Spawn(myFirstNPC, 0, 0.0, 0.0, 3.1);
 	return 1;
 }
 
 public OnFilterScriptExit()
 {
-	FCNPC_Destroy(MyTestNPC);
-	MyTestNPC = INVALID_PLAYER_ID;
+	FCNPC_Destroy(myFirstNPC);
+	myFirstNPC = INVALID_PLAYER_ID;
 	return 1;
 }
 #endif
