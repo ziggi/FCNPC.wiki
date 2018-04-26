@@ -13,7 +13,7 @@ Gets called when an NPC gets [created](./Natives#fcnpc_create).
 >   * `npcid`: The ID of the NPC that disconnected from the server.
 > * **Return values:** This callback does not handle returns.
 
-Gets called when an NPC gets [destroyed](./Natives#fcnpc_destroy), or gets disconnected from the server (kicked/banned).
+Gets called when an NPC gets [destroyed](./Natives#fcnpc_destroy), or when an NPC gets disconnected from the server (kicked/banned).
 
 #### <a name="fcnpc_onspawn">FCNPC_OnSpawn`(npcid)`</a>
 > * **Parameters:**
@@ -36,7 +36,7 @@ Gets called when an NPC gets [respawned](./Natives#fcnpc_respawn).
 >   * `weaponid`: The ID of the [reason](http://wiki.sa-mp.com/wiki/Weapons) for the player's death.
 > * **Return values:** This callback does not handle returns.
 
-Gets called when an NPC gets killed [programmatically](./Natives#fcnpc_kill), or gets killed by another player, or gets killed by being inside an exploding vehicle. 
+Gets called when an NPC gets killed [programmatically](./Natives#fcnpc_kill), or when an NPC gets killed by another player, or when an NPC gets killed by being inside an exploding vehicle. 
 
 #### <a name="fcnpc_onupdate">FCNPC_OnUpdate`(npcid)`</a>
 > * **Parameters:**
