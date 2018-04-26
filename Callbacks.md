@@ -93,7 +93,7 @@ Gets called when an NPC gives damage to a player or other NPC.
 > * **Notes:**
 >   * This callback is not called when [FCNPC_Stop](./Natives#fcnpc_stop) is used.
 
-Gets called when an NPC reaches his [FCNPC_GoTo](./Natives#fcnpc_goto) or [FCNPC_GoToPlayer](./Natives#fcnpc_gotoplayer) destination.
+Gets called when an NPC reaches his [FCNPC_GoTo](./Natives#fcnpc_goto) or [FCNPC_GoToPlayer](./Natives#fcnpc_gotoplayer) destination, or when an NPC goes to [enter](./Natives#fcnpc_entervehicle) a vehicle, it has moved when he reaches the position the vehicle should be at.
 
 # Weapons
 #### <a name="fcnpc_onweaponshot">FCNPC_OnWeaponShot`(npcid, weaponid, hittype, hitid, Float:x, Float:y, Float:z)`</a>
