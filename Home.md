@@ -15,7 +15,7 @@ Questions can be asked in the [forum thread](http://forum.sa-mp.com/showthread.p
 The latest version can be found on the [releases page](/ziggi/FCNPC/releases).
 
 ## Installation
-* Open `server.cfg`, find and edit maxnpc to maximum value of your NPC's. If maxnpc does not exists add it.
+* Add a `maxnpc` line in the `server.cfg` file if one does not already exist and set it to the maximum amount of NPCs you want. Make sure it is not more than `maxplayers`, else increase that value.
 * Create a `plugins` folder in the root of the server directory if one does not already exist.
 * Put the `FCNPC.dll` file (for Windows) or the `FCNPC.so` file (for Linux) in the `plugins` folder.
 * Add a `plugins` line in the `server.cfg` file if one does not already exist.
