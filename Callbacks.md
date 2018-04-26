@@ -186,6 +186,8 @@ Gets called when an NPC [exits](./Natives#fcnpc_exitvehicle) a vehicle.
 Gets called when an NPC's vehicle that that NPC is driving takes damage from a player or other NPC.
 
 # Playback
+Playback or recording files are `.rec` files containing information regarding various player actions, including movement. The plugin can utilise these files to let an NPC reproduce these actions, in the same way [standard NPCs](./Standard-NPC-Alternatives#npcstartrecordingplayback) can. To learn more about recording such a file, see the SA-MP native [StartRecordingPlayerData](http://wiki.sa-mp.com/wiki/StartRecordingPlayerData). The files should be put in the `npcmodes/recordings` folder. To learn more about recording files and their structure, see [this](http://wiki.sa-mp.com/wiki/Rec) page on the SA-MP wiki.
+
 #### <a name="fcnpc_onfinishplayback">FCNPC_OnFinishPlayback`(npcid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that finished playback.
@@ -194,11 +196,15 @@ Gets called when an NPC's vehicle that that NPC is driving takes damage from a p
 Gets called when an NPC finishes playing back a recording file, when [FCNPC_StopPlayingPlayback](./Natives#fcnpc_stopplayingplayback) is called, when an NPC gets [destroyed](./Natives#fcnpc_destroy), when an NPC gets [killed](./Natives#fcnpc_kill) programatically or via damage, or when an NPC starts playing a [node](./Natives#fcnpc_playnode).
 
 # Nodes
+Nodes are `.dat` files containing information regarding ped on foot and vehicle paths. They are used by the game to let peds walk and drive on roads. The plugin can utilise these files to let an NPC move on the same paths from the game. The needed files are included in the [download](https://github.com/ziggi/FCNPC/releases) and should be put in the `scriptfiles/FCNPC/nodes` folder. To learn more about nodes and their structure, see [this](http://www.gtamodding.com/wiki/Paths_(GTA_SA)) page on the GTAModding wiki.
+
 #### <a name="fcnpc_onfinishnode">FCNPC_OnFinishNode`(npcid)`</a>
 #### <a name="fcnpc_onfinishnodepoint">FCNPC_OnFinishNodePoint`(npcid, point)`</a>
 #### <a name="fcnpc_onchangenode">FCNPC_OnChangeNode`(npcid, nodeid)`</a>
 
 # Paths
+Paths are a sequence of coordinates that an NPC can move along. With [normal movement](./Natives#fcnpc_goto), you can move an NPC from his current position to point A. Using [paths](./Natives#fcnpc_gobymovepath), you can move an NPC from his current position to point A, then from point A to point B, then from point B to point C, and so on.
+
 #### <a name="fcnpc_onfinishmovepath">FCNPC_OnFinishMovePath`(npcid, pathid)`</a>
 #### <a name="fcnpc_onfinishmovepathpoint">FCNPC_OnFinishMovePathPoint`(npcid, pathid, pointid)`</a>
 
