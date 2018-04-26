@@ -186,7 +186,7 @@ Gets called when an NPC [exits](./Natives#fcnpc_exitvehicle) a vehicle.
 Gets called when an NPC's vehicle that that NPC is driving takes damage from a player or other NPC.
 
 # Playback
-Playback or recording files are `.rec` files containing information regarding various player actions, including movement. The plugin can utilise these files to let an NPC reproduce these actions, in the same way [standard NPCs](./Standard-NPC-Alternatives#npcstartrecordingplayback) can. To learn more about recording such a file, see the SA-MP native [StartRecordingPlayerData](http://wiki.sa-mp.com/wiki/StartRecordingPlayerData). The files should be put in the `npcmodes/recordings` folder. To learn more about recording files and their structure, see [this](http://wiki.sa-mp.com/wiki/Rec) page on the SA-MP wiki.
+Playback or recording files are `.rec` files containing information regarding various player actions, including movement. The plugin can utilise these files to let an NPC reproduce these actions, in the same way [standard NPCs](./Standard-NPC-Alternatives#npc_startrecordingplayback) can. To learn more about recording such a file, see the SA-MP native [StartRecordingPlayerData](http://wiki.sa-mp.com/wiki/StartRecordingPlayerData). The files should be put in the `npcmodes/recordings` folder. To learn more about recording files and their structure, see [this](http://wiki.sa-mp.com/wiki/Rec) page on the SA-MP wiki.
 
 #### <a name="fcnpc_onfinishplayback">FCNPC_OnFinishPlayback`(npcid)`</a>
 > * **Parameters:**
