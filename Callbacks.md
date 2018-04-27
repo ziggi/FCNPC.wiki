@@ -205,7 +205,16 @@ Nodes are `.dat` files containing information regarding ped on foot and vehicle 
 
 Gets called when an NPC finishes playing a complete node file, or when [FCNPC_StopPlayingNode](./Natives#fcnpc_stopplayingnode) is called, or when an NPC gets [destroyed](./Natives#fcnpc_destroy), or when an NPC gets [killed](./Natives#fcnpc_kill) programatically or via damage, or when an NPC starts playing another [node](./Natives#fcnpc_playnode).
 
-#### <a name="fcnpc_onfinishnodepoint">FCNPC_OnFinishNodePoint`(npcid, point)`</a>
+#### <a name="fcnpc_onfinishnodepoint">FCNPC_OnFinishNodePoint`(npcid, pointid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that passed a point in a node.
+>   * `pointid`: The ID of the point in the node that the NPC passed.
+> * **Return values:**
+>   * `1`: The NPC will continue playing the node.
+>   * `0`: The NPC will stop playing the node.
+
+Gets called when an NPC passes a point in a node.
+
 #### <a name="fcnpc_onchangenode">FCNPC_OnChangeNode`(npcid, nodeid)`</a>
 
 # Move Paths
