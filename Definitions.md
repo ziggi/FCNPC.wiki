@@ -3,7 +3,7 @@
 Don't try to change these definitions. If you do, you might break the plugin.
 ```Pawn
 #define FCNPC_INCLUDE_VERSION		The current FCNPC include version.
-#define FCNPC_DISABLE_VERSION_CHECK	When added the include doesn't check for newer FCNPC releases.
+#define FCNPC_DISABLE_VERSION_CHECK	When added, FCNPC won't check for new releases.
 
 #define FCNPC_MOVE_TYPE_AUTO		(-1)
 #define FCNPC_MOVE_TYPE_WALK		(0)
