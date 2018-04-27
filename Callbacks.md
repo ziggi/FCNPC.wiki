@@ -220,6 +220,13 @@ Move paths are a sequence of coordinates that an NPC can move along. With [norma
 Gets called when an NPC finishes moving along a complete move path.
 
 #### <a name="fcnpc_onfinishmovepathpoint">FCNPC_OnFinishMovePathPoint`(npcid, pathid, pointid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that passed a point in a move path.
+>   * `pathid`: The ID of the move path that the NPC passed a point of.
+>   * `pointid`: The ID of the point in the move path that the NPC passed.
+> * **Return values:** This callback does not handle returns.
+
+Gets called when an NPC passes a point in a move path.
 
 # MapAndreas
 #### <a name="fcnpc_onchangeheightpos">FCNPC_OnChangeHeightPos`(npcid, Float:new_z, Float:old_z)`</a>
