@@ -198,16 +198,18 @@ Gets called when an NPC finishes playing back a recording file, or when [FCNPC_S
 # Nodes
 Nodes are `.dat` files containing information regarding ped on foot and vehicle paths. They are used by the game to let peds walk and drive on roads. The plugin can utilise these files to let an NPC move on the same paths from the game. The needed files are included in the [download](https://github.com/ziggi/FCNPC/releases) and should be put in the `scriptfiles/FCNPC/nodes` folder. To learn more about nodes and their structure, see [this](http://www.gtamodding.com/wiki/Paths_(GTA_SA)) page on the GTAModding wiki.
 
-#### <a name="fcnpc_onfinishnode">FCNPC_OnFinishNode`(npcid)`</a>
+#### <a name="fcnpc_onfinishnode">FCNPC_OnFinishNode`(npcid, nodeid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that finished playing a node.
+>   * `nodeid`: The ID of the node that the NPC finished playing.
 > * **Return values:** This callback does not handle returns.
 
 Gets called when an NPC finishes playing a complete node file, or when [FCNPC_StopPlayingNode](./Natives#fcnpc_stopplayingnode) is called, or when an NPC gets [destroyed](./Natives#fcnpc_destroy), or when an NPC gets [killed](./Natives#fcnpc_kill) programatically or via damage, or when an NPC starts playing another [node](./Natives#fcnpc_playnode).
 
-#### <a name="fcnpc_onfinishnodepoint">FCNPC_OnFinishNodePoint`(npcid, pointid)`</a>
+#### <a name="fcnpc_onfinishnodepoint">FCNPC_OnFinishNodePoint`(npcid, nodeid, pointid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that passed a point in a node.
+>   * `nodeid`: The ID of the node that the NPC passed a point of.
 >   * `pointid`: The ID of the point in the node that the NPC passed.
 > * **Return values:**
 >   * `1`: The NPC will continue playing the node.
@@ -215,10 +217,11 @@ Gets called when an NPC finishes playing a complete node file, or when [FCNPC_St
 
 Gets called when an NPC passes a point in a node.
 
-#### <a name="fcnpc_onchangenode">FCNPC_OnChangeNode`(npcid, nodeid)`</a>
+#### <a name="fcnpc_onchangenode">FCNPC_OnChangeNode`(npcid, newnodeid, oldnodeid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that is about to change nodes.
->   * `nodeid`: The ID of the new node that the NPC is about to change to.
+>   * `newnodeid`: The ID of the new node that the NPC is about to change to.
+>   * `oldnodeid`: The ID of the old node that the NPC is about to change from.
 > * **Return values:**
 >   * `1`: The NPC will start playing the new node.
 >   * `0`: The NPC will stop playing any nodes.
