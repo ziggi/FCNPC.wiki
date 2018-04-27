@@ -193,7 +193,7 @@ Playback or recording files are `.rec` files containing information regarding va
 >   * `npcid`: The ID of the NPC that finished playback.
 > * **Return values:** This callback does not handle returns.
 
-Gets called when an NPC finishes playing back a recording file, when [FCNPC_StopPlayingPlayback](./Natives#fcnpc_stopplayingplayback) is called, when an NPC gets [destroyed](./Natives#fcnpc_destroy), when an NPC gets [killed](./Natives#fcnpc_kill) programatically or via damage, or when an NPC starts playing a [node](./Natives#fcnpc_playnode).
+Gets called when an NPC finishes playing back a recording file, or when [FCNPC_StopPlayingPlayback](./Natives#fcnpc_stopplayingplayback) is called, or when an NPC gets [destroyed](./Natives#fcnpc_destroy), or when an NPC gets [killed](./Natives#fcnpc_kill) programatically or via damage, or when an NPC starts playing a [node](./Natives#fcnpc_playnode).
 
 # Nodes
 Nodes are `.dat` files containing information regarding ped on foot and vehicle paths. They are used by the game to let peds walk and drive on roads. The plugin can utilise these files to let an NPC move on the same paths from the game. The needed files are included in the [download](https://github.com/ziggi/FCNPC/releases) and should be put in the `scriptfiles/FCNPC/nodes` folder. To learn more about nodes and their structure, see [this](http://www.gtamodding.com/wiki/Paths_(GTA_SA)) page on the GTAModding wiki.
@@ -203,7 +203,7 @@ Nodes are `.dat` files containing information regarding ped on foot and vehicle 
 >   * `npcid`: The ID of the NPC that finished playing a node.
 > * **Return values:** This callback does not handle returns.
 
-Gets called when an NPC finishes playing a node, when [FCNPC_StopPlayingNode](./Natives#fcnpc_stopplayingnode) is called, when an NPC gets [destroyed](./Natives#fcnpc_destroy), when an NPC gets [killed](./Natives#fcnpc_kill) programatically or via damage, or when an NPC starts playing another [node](./Natives#fcnpc_playnode).
+Gets called when an NPC finishes playing a node, or when [FCNPC_StopPlayingNode](./Natives#fcnpc_stopplayingnode) is called, or when an NPC gets [destroyed](./Natives#fcnpc_destroy), or when an NPC gets [killed](./Natives#fcnpc_kill) programatically or via damage, or when an NPC starts playing another [node](./Natives#fcnpc_playnode).
 
 #### <a name="fcnpc_onfinishnodepoint">FCNPC_OnFinishNodePoint`(npcid, point)`</a>
 #### <a name="fcnpc_onchangenode">FCNPC_OnChangeNode`(npcid, nodeid)`</a>
