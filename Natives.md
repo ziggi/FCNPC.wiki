@@ -256,7 +256,7 @@ Sends the RPC packets to the streamed players, works like ApplyAnimation (should
 
 Clears all animations for the given player by sending RPC packet to the streamed players, works like ClearAnimations.
 
-# Move path
+# Move Paths
 #### <a name="fcnpc_createmovepath">FCNPC_CreateMovePath`()`</a>
 > * **Return values:**
 >   * `FCNPC_INVALID_MOVEPATH_ID`: The function failed to execute. Memory allocation failure.
@@ -398,6 +398,6 @@ Moves an NPC by the move path.
 
 # Nodes
 
-# Paths
+# Move Paths
 
 # MapAndreas
