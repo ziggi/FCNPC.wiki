@@ -208,8 +208,8 @@ Gets called when an NPC finishes playing a complete node file, or when [FCNPC_St
 #### <a name="fcnpc_onfinishnodepoint">FCNPC_OnFinishNodePoint`(npcid, point)`</a>
 #### <a name="fcnpc_onchangenode">FCNPC_OnChangeNode`(npcid, nodeid)`</a>
 
-# Paths
-Paths are a sequence of coordinates that an NPC can move along. With [normal movement](./Natives#fcnpc_goto), you can move an NPC from his current position to point A. Using [paths](./Natives#fcnpc_gobymovepath), you can move an NPC from his current position to point A, then from point A to point B, then from point B to point C, and so on.
+# Move Paths
+Move paths are a sequence of coordinates that an NPC can move along. With [normal movement](./Natives#fcnpc_goto), you can move an NPC from his current position to point A. Using [move paths](./Natives#fcnpc_gobymovepath), you can move an NPC from his current position to point A, then from point A to point B, then from point B to point C, and so on.
 
 #### <a name="fcnpc_onfinishmovepath">FCNPC_OnFinishMovePath`(npcid, pathid)`</a>
 #### <a name="fcnpc_onfinishmovepathpoint">FCNPC_OnFinishMovePathPoint`(npcid, pathid, pointid)`</a>
