@@ -3,7 +3,6 @@
 Don't try to change these definitions. If you do, you might break the plugin.
 ```Pawn
 #define FCNPC_INCLUDE_VERSION		The current FCNPC include version.
-#define FCNPC_DISABLE_VERSION_CHECK	When added, FCNPC won't check for new releases.
 
 #define FCNPC_MOVE_TYPE_AUTO		(-1)
 #define FCNPC_MOVE_TYPE_WALK		(0)
@@ -25,3 +24,6 @@ Don't try to change these definitions. If you do, you might break the plugin.
 #define FCNPC_INVALID_MOVEPATH_ID	(-1)
 #define FCNPC_INVALID_RECORD_ID		(-1)
 ```
+
+##### FCNPC_DISABLE_VERSION_CHECK
+> If you don't want FCNPC to check for new releases and notify you when there is a new version available, add `#define FCNPC_DISABLE_VERSION_CHECK` before `#include <FCNPC>`.
