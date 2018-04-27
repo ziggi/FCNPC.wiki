@@ -243,7 +243,9 @@ Gets called when an NPC finishes moving along a complete move path.
 >   * `npcid`: The ID of the NPC that passed a point in a move path.
 >   * `pathid`: The ID of the move path that the NPC passed a point of.
 >   * `pointid`: The ID of the point in the move path that the NPC passed.
-> * **Return values:** This callback does not handle returns.
+> * **Return values:**
+>   * `1`: The NPC will continue moving along the move path.
+>   * `0`: The NPC will stop moving along the move path.
 
 Gets called when an NPC passes a point in a move path.
 
