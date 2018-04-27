@@ -204,7 +204,7 @@ Nodes are `.dat` files containing information regarding ped on foot and vehicle 
 >   * `nodeid`: The ID of the node that the NPC finished playing.
 > * **Return values:** This callback does not handle returns.
 
-Gets called when an NPC finishes playing a complete node file, or when [FCNPC_StopPlayingNode](./Natives#fcnpc_stopplayingnode) is called, or when an NPC gets [destroyed](./Natives#fcnpc_destroy), or when an NPC gets [killed](./Natives#fcnpc_kill) programatically or via damage, or when an NPC starts playing another [node](./Natives#fcnpc_playnode), or when [FCNPC_OnFinishNodePoint](#fcnpc_onfinishnodepoint) returns `0`, or when the plugin can't find a new node for the NPC to play.
+Gets called when an NPC finishes playing a complete node file, or when [FCNPC_StopPlayingNode](./Natives#fcnpc_stopplayingnode) is called, or when an NPC gets [destroyed](./Natives#fcnpc_destroy), or when an NPC gets [killed](./Natives#fcnpc_kill) programatically or via damage, or when an NPC starts playing another [node](./Natives#fcnpc_playnode), or when [FCNPC_OnFinishNodePoint](#fcnpc_onfinishnodepoint) returns `0`, or when [FCNPC_OnChangeNode](#fcnpc_onchangenode) returns `0`, or when the plugin can't find a new node for the NPC to play.
 
 #### <a name="fcnpc_onfinishnodepoint">FCNPC_OnFinishNodePoint`(npcid, nodeid, pointid)`</a>
 > * **Parameters:**
