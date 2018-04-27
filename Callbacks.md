@@ -252,6 +252,5 @@ Gets called when an NPC finishes moving along a complete move path, or when [FCN
 
 Gets called when an NPC passes a point in a move path.
 
-# MapAndreas
+# MapAndreas & ColAndreas
 #### <a name="fcnpc_onchangeheightpos">FCNPC_OnChangeHeightPos`(npcid, Float:new_z, Float:old_z)`</a>
-This callback is disabled by default. See [FCNPC_SetMinHeightPosCall](./Natives#fcnpc_setminheightposcall) to enable it.
