@@ -212,6 +212,13 @@ Gets called when an NPC finishes playing a complete node file, or when [FCNPC_St
 Move paths are a sequence of coordinates that an NPC can move along. With [normal movement](./Natives#fcnpc_goto), you can move an NPC from his current position to point A. Using [move paths](./Natives#fcnpc_gobymovepath), you can move an NPC from his current position to point A, then from point A to point B, then from point B to point C, and so on.
 
 #### <a name="fcnpc_onfinishmovepath">FCNPC_OnFinishMovePath`(npcid, pathid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that finished moving along a move path.
+>   * `pathid`: The ID of the move path that the NPC finished moving along.
+> * **Return values:** This callback does not handle returns.
+
+Gets called when an NPC finishes moving along a complete move path.
+
 #### <a name="fcnpc_onfinishmovepathpoint">FCNPC_OnFinishMovePathPoint`(npcid, pathid, pointid)`</a>
 
 # MapAndreas
