@@ -216,6 +216,16 @@ Gets called when an NPC finishes playing a complete node file, or when [FCNPC_St
 Gets called when an NPC passes a point in a node.
 
 #### <a name="fcnpc_onchangenode">FCNPC_OnChangeNode`(npcid, nodeid)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that is about to change nodes.
+>   * `nodeid`: The ID of the new node that the NPC is about to change to.
+> * **Return values:**
+>   * `1`: The NPC will start playing the new node.
+>   * `0`: The NPC will stop playing any nodes.
+> * **Notes:**
+>   * When an NPC is at the end of a node, the plugin will try to find a new node for him to play and thus change to that new node.
+
+Gets called when an NPC is about to change nodes.
 
 # Move Paths
 Move paths are a sequence of coordinates that an NPC can move along. With [normal movement](./Natives#fcnpc_goto), you can move an NPC from his current position to point A. Using [move paths](./Natives#fcnpc_gobymovepath), you can move an NPC from his current position to point A, then from point A to point B, then from point B to point C, and so on.
