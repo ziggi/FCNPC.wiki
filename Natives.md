@@ -364,8 +364,8 @@ Gets the number of the move points in the move path.
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC.
 >   * `pathid`: The ID of the move path.
->   * `type`: The [type](./Definitions) of the move. Default is `FCNPC_MOVE_TYPE_AUTO`.
->   * `Float:speed`: The [speed](./Definitions) of the move. Default is `FCNPC_MOVE_SPEED_AUTO`.
+>   * `type`: The [type](./Constants) of the move. Default is `FCNPC_MOVE_TYPE_AUTO`.
+>   * `Float:speed`: The [speed](./Constants) of the move. Default is `FCNPC_MOVE_SPEED_AUTO`.
 >   * `bool:UseMapAndreas`: Use whether MapAndreas plugin for the getting Z coords while NPC is moving. Default is `false`.
 >   * `Float:radius`: To change a position on the point at random offset. Default is `0.0`.
 >   * `bool:setangle`: Change whether NPC angle while moving. Default is `true`.
