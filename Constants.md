@@ -1,6 +1,6 @@
-[Home](Home) ▸ **Definitions**
+[Home](Home) ▸ **Constants**
 
-Don't try to change these definitions. If you do, you might break the plugin.
+Don't try to change these constants. If you do, you might break the plugin.
 ```Pawn
 #define FCNPC_INCLUDE_VERSION		The current FCNPC include version.
 
