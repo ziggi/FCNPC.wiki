@@ -1,6 +1,6 @@
 Everything in the plugin is prefixed with `FCNPC_`.<br />
 Questions can be asked in the [forum thread](http://forum.sa-mp.com/showthread.php?t=428066), or in the [Russian forum thread](http://forum.sa-mp.com/showthread.php?t=602965).
-* [Definitions](./Definitions)
+* [Constants](./Constants)
 * [Callbacks](./Callbacks)
 * [Natives](./Natives)
 * [Standard NPC alternatives](./Standard-NPC-Alternatives)
