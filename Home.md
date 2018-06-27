@@ -19,7 +19,7 @@ The latest version can be found on the [releases page](/ziggi/FCNPC/releases).
 * Create a `plugins` folder in the root of the server directory if one does not already exist.
 * Put the `FCNPC.dll` file (for Windows) or the `FCNPC.so` file (for Linux) in the `plugins` folder.
 * Add a `plugins` line in the `server.cfg` file if one does not already exist.
-* Add `FCNPC` (for Windows) or `FCNPC.so` (for Linux) to that line. If there is already another plugin on that line separate the plugins by using a space between them.
+* Add `FCNPC` (for Windows) or `FCNPC.so` (for Linux) to that line. If there is already another plugin on that line, separate the plugins by using a space between them.
 * Put the `FCNPC.inc` file in the `pawno/include` folder.
 * Put `#include <FCNPC>` in the filterscript/gamemode you want to use the plugin in.
 * Enable [lag compensation](http://wiki.sa-mp.com/wiki/Lag_Compensation) in `server.cfg` if not done already. This is to ensure that [OnPlayerWeaponShot](http://wiki.sa-mp.com/wiki/OnPlayerWeaponShot) will be called, and as a result NPC vehicle damage will work.
