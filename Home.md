@@ -8,7 +8,7 @@ Questions can be asked in the [forum thread](http://forum.sa-mp.com/showthread.p
 
 ## Requirements
 * A [samp version](http://sa-mp.com/download.php) which is compatible with the latest FCNPC version.
-* Optionally, [MapAndreas v1.2.1](http://forum.sa-mp.com/showthread.php?t=275492).
+* Optionally, [MapAndreas v1.2.1](http://forum.sa-mp.com/showthread.php?t=275492) or [ColAndreas](http://forum.sa-mp.com/showthread.php?t=586068), for better NPC height positioning.
 * Optionally, [foreach](https://github.com/Open-GTO/foreach), to add the ability to use: `foreach (new npcid : FCNPC)`.
 
 ## Download
