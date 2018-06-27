@@ -1,5 +1,5 @@
 * [Home](.)
-* [Definitions](./Definitions)
+* [Constants](./Constants)
 * [Callbacks](./Callbacks)
   * [General](./Callbacks#general)
   * [Survivability](./Callbacks#survivability)
