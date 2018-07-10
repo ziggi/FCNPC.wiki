@@ -29,11 +29,11 @@ Gets called when an NPC gets [spawned](./Natives#fcnpc_spawn) for the **first** 
 
 Gets called when an NPC gets [respawned](./Natives#fcnpc_respawn).
 
-#### <a name="fcnpc_ondeath">FCNPC_OnDeath`(npcid, killerid, weaponid)`</a>
+#### <a name="fcnpc_ondeath">FCNPC_OnDeath`(npcid, killerid, reason)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that died.
 >   * `killerid`: The ID of the player that killed the NPC who died, or `INVALID_PLAYER_ID` if there was none.
->   * `weaponid`: The ID of the [reason](http://wiki.sa-mp.com/wiki/Weapons) for the player's death.
+>   * `reason`: The ID of the [reason/weapon](http://wiki.sa-mp.com/wiki/Weapons) for the player's death.
 > * **Return values:** This callback does not handle returns.
 
 Gets called when an NPC gets killed [programmatically](./Natives#fcnpc_kill), or when an NPC gets killed by another player, or when an NPC gets killed by being inside an exploding vehicle. 
@@ -52,34 +52,34 @@ Gets called when an NPC gets killed [programmatically](./Natives#fcnpc_kill), or
 Gets called when an NPC gets updated by the plugin.
 
 # Survivability
-#### <a name="fcnpc_ontakedamage">FCNPC_OnTakeDamage`(npcid, damagerid, weaponid, bodypart, Float:health_loss)`</a>
+#### <a name="fcnpc_ontakedamage">FCNPC_OnTakeDamage`(npcid, issuerid, Float:amount, weaponid, bodypart)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that took damage.
->   * `damagerid`: The ID of the player or NPC that caused damage.
+>   * `issuerid`: The ID of the player or NPC that caused damage.
 >   * `weaponid`: The [reason](http://wiki.sa-mp.com/wiki/Weapons) that caused damage.
+>   * `Float:amount`: The amount of health/armour the npcid has lost (combined).
 >   * `bodypart`: The [body part](http://wiki.sa-mp.com/wiki/Body_Parts) that was hit.
->   * `Float:health_loss`: The amount of health/armour the npcid has lost (combined).
 > * **Return values:**
 >   * `1`: The NPC will receive the damage.
 >   * `0`: The NPC will not receive the damage.
 > * **Notes:**
->   * The health_loss is always the maximum damage the weaponid can do, even when the health left is less than that maximum damage. So when an NPC has `100.0` health and gets shot with a Desert Eagle which has a damage value of `46.2`, it takes 3 shots to kill that NPC. All 3 shots will show a health_loss of `46.2`, even though when the last shot hits, the NPC only has `7.6` health left. This is conform with OnPlayerTakeDamage.
+>   * The amount is always the maximum damage the weaponid can do, even when the health left is less than that maximum damage. So when an NPC has `100.0` health and gets shot with a Desert Eagle which has a damage value of `46.2`, it takes 3 shots to kill that NPC. All 3 shots will show an amount of `46.2`, even though when the last shot hits, the NPC only has `7.6` health left. This is conform with OnPlayerTakeDamage.
 >   * See [this](http://wiki.sa-mp.com/wiki/OnPlayerTakeDamage) wiki page for some exeptions regarding the weaponid.
 >   * When a player is in a different interior than an NPC, the NPC is still visible and can thus also take damage from that player.
 >   * This callback is not called when the NPC is [invulnerable](./Natives#fcnpc_setinvulnerable).
 
 Gets called when an NPC takes damage from a player or other NPC.
 
-#### <a name="fcnpc_ongivedamage">FCNPC_OnGiveDamage`(npcid, damagedid, weaponid, bodypart, Float:health_loss)`</a>
+#### <a name="fcnpc_ongivedamage">FCNPC_OnGiveDamage`(npcid, damagedid, Float:amount, weaponid, bodypart)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that gave damage.
 >   * `damagedid`: The ID of the player or NPC that received damage.
+>   * `Float:amount`: The amount of health/armour the damagedid has lost (combined).
 >   * `weaponid`: The [reason](http://wiki.sa-mp.com/wiki/Weapons) that caused damage.
 >   * `bodypart`: The [body part](http://wiki.sa-mp.com/wiki/Body_Parts) that was hit.
->   * `Float:health_loss`: The amount of health/armour the damagedid has lost (combined).
 > * **Return values:** This callback does not handle returns.
 > * **Notes:**
->   * The health_loss is always the maximum damage the weaponid can do, even when the health left is less than that maximum damage. So when an NPC has `100.0` health and gets shot with a Desert Eagle which has a damage value of `46.2`, it takes 3 shots to kill that NPC. All 3 shots will show a health_loss of `46.2`, even though when the last shot hits, the NPC only has `7.6` health left. This is conform with OnPlayerGiveDamage.
+>   * The amount is always the maximum damage the weaponid can do, even when the health left is less than that maximum damage. So when an NPC has `100.0` health and gets shot with a Desert Eagle which has a damage value of `46.2`, it takes 3 shots to kill that NPC. All 3 shots will show an amount of `46.2`, even though when the last shot hits, the NPC only has `7.6` health left. This is conform with OnPlayerGiveDamage.
 >   * See [this](http://wiki.sa-mp.com/wiki/OnPlayerGiveDamage) wiki page for some exeptions regarding the weaponid.
 >   * When a player is in a different interior than an NPC, the NPC is still visible and can thus also deal damage to that player.
 
@@ -96,15 +96,15 @@ Gets called when an NPC gives damage to a player or other NPC.
 Gets called when an NPC reaches his [FCNPC_GoTo](./Natives#fcnpc_goto) or [FCNPC_GoToPlayer](./Natives#fcnpc_gotoplayer) destination, or when an NPC goes to [enter](./Natives#fcnpc_entervehicle) a vehicle, it has moved when he reaches the position the vehicle should be at.
 
 # Weapons
-#### <a name="fcnpc_onweaponshot">FCNPC_OnWeaponShot`(npcid, weaponid, hittype, hitid, Float:x, Float:y, Float:z)`</a>
+#### <a name="fcnpc_onweaponshot">FCNPC_OnWeaponShot`(npcid, weaponid, hittype, hitid, Float:fX, Float:fY, Float:fZ)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that shot a weapon.
 >   * `weaponid`: The ID of the [weapon](http://wiki.sa-mp.com/wiki/Weapons) shot by the NPC.
 >   * `hittype`: The [type](http://wiki.sa-mp.com/wiki/BulletHitTypes) of thing the shot hit.
 >   * `hitid`: The ID of the thing that was hit.
->   * `Float:x`: The X coordinate that the shot hit.
->   * `Float:Y`: The Y coordinate that the shot hit.
->   * `Float:Z`: The Z coordinate that the shot hit.
+>   * `Float:fX`: The X coordinate that the shot hit.
+>   * `Float:fY`: The Y coordinate that the shot hit.
+>   * `Float:fZ`: The Z coordinate that the shot hit.
 > * **Return values:**
 >   * `1`: The shot from this NPC will cause damage.
 >   * `0`: The shot from this NPC will not cause damage.
@@ -146,39 +146,42 @@ Gets called when an NPC is streamed in by a player.
 Gets called when an NPC is streamed out by a player.
 
 # Vehicles
-#### <a name="fcnpc_onvehicleentrycomplete">FCNPC_OnVehicleEntryComplete`(npcid, vehicleid, seat)`</a>
+#### <a name="fcnpc_onvehicleentrycomplete">FCNPC_OnVehicleEntryComplete`(npcid, vehicleid, seatid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that entered a vehicle.
 >   * `vehicleid`: The ID of the vehicle that the NPC entered.
->   * `seat`: The ID of the [seat](http://wiki.sa-mp.com/wiki/GetPlayerVehicleSeat) of that vehicle.
+>   * `seatid`: The ID of the [seat](http://wiki.sa-mp.com/wiki/GetPlayerVehicleSeat) of that vehicle.
 > * **Return values:** This callback does not handle returns.
 > * **Notes:**
 >   * This callback is not called when [FCNPC_PutInVehicle](./Natives#fcnpc_putinvehicle) is used.
 
 Gets called when an NPC [enters](./Natives#fcnpc_entervehicle) a vehicle.
 
-#### <a name="fcnpc_onvehicleexitcomplete">FCNPC_OnVehicleExitComplete`(npcid)`</a>
+#### <a name="fcnpc_onvehicleexitcomplete">FCNPC_OnVehicleExitComplete`(npcid, vehicleid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that exited a vehicle.
+>   * `vehicleid`: The ID of the vehicle that the NPC exited.
 > * **Return values:** This callback does not handle returns.
 > * **Notes:**
 >   * This callback is not called when [FCNPC_RemoveFromVehicle](./Natives#fcnpc_removefromvehicle) is used.
 
 Gets called when an NPC [exits](./Natives#fcnpc_exitvehicle) a vehicle.
 
-#### <a name="fcnpc_onvehicletakedamage">FCNPC_OnVehicleTakeDamage`(npcid, damagerid, vehicleid, weaponid, Float:x, Float:y, Float:z)`</a>
+#### <a name="fcnpc_onvehicletakedamage">FCNPC_OnVehicleTakeDamage`(npcid, issuerid, vehicleid, Float:amount, weaponid, Float:fX, Float:fY, Float:fZ)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC whose vehicle took damage.
->   * `damagerid`: The ID of the player or NPC that caused damage.
+>   * `issuerid`: The ID of the player or NPC that caused damage.
 >   * `vehicleid`: The ID of the NPC's vehicle that took damage.
+>   * `Float:amount`: The amount of health the vehicleid has lost.
 >   * `weaponid`: The [reason](http://wiki.sa-mp.com/wiki/Weapons) that caused damage.
->   * `Float:x`: The X coordinate that the shot hit.
->   * `Float:Y`: The Y coordinate that the shot hit.
->   * `Float:Z`: The Z coordinate that the shot hit.
+>   * `Float:fX`: The X coordinate that the shot hit.
+>   * `Float:fY`: The Y coordinate that the shot hit.
+>   * `Float:fZ`: The Z coordinate that the shot hit.
 > * **Return values:**
 >   * `1`: The NPC's vehicle will receive the damage.
 >   * `0`: The NPC's vehicle will not receive the damage.
 > * **Notes:**
+>   * The amount is always the maximum damage the weaponid can do, even when the health left is less than that maximum damage. So when a vehicle has `1000.0` health and gets shot with a Desert Eagle which has a damage value of `46.2`, it takes 22 shots to kill that vehicle. All 22 shots will show an amount of `46.2`, even though when the last shot hits, the vehicle only has `29.8` health left. This is conform with OnPlayerTakeDamage.
 >   * [Lag compensation](http://wiki.sa-mp.com/wiki/Lag_Compensation) has to be enabled in `server.cfg` if not done already. Otherwise NPC vehicle damage will not work and this callback will not be called.
 >   * When a player is in a different interior than an NPC, the NPC's vehicle can still take damage from that player.
 >   * This callback will still be called when the NPC is [invulnerable](./Natives#fcnpc_setinvulnerable).
@@ -253,4 +256,4 @@ Gets called when an NPC finishes moving along a complete move path, or when [FCN
 Gets called when an NPC passes a point in a move path.
 
 # MapAndreas & ColAndreas
-#### <a name="fcnpc_onchangeheightpos">FCNPC_OnChangeHeightPos`(npcid, Float:new_z, Float:old_z)`</a>
+#### <a name="fcnpc_onchangeheightpos">FCNPC_OnChangeHeightPos`(npcid, Float:newz, Float:oldz)`</a>
