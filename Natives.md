@@ -121,9 +121,9 @@ Kill an NPC.
 #### <a name="fcnpc_isspawned">FCNPC_IsSpawned`(npcid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to check.
-> * **Return values:**
->   * `1`: The function executed successfully. The NPC is spawned.
->   * `0`:
+> * **Return values (bool):**
+>   * `true`: The function executed successfully. The NPC is spawned.
+>   * `false`:
 >     * The function executed successfully. The NPC is not spawned.
 >     * The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC.
 
@@ -132,9 +132,9 @@ Checks whether an NPC is spawned.
 #### <a name="fcnpc_isdead">FCNPC_IsDead`(npcid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to check.
-> * **Return values:**
->   * `1`: The function executed successfully. The NPC is dead.
->   * `0`:
+> * **Return values (bool):**
+>   * `true`: The function executed successfully. The NPC is dead.
+>   * `false`:
 >     * The function executed successfully. The NPC is not dead.
 >     * The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC.
 
@@ -143,9 +143,9 @@ Checks whether an NPC is dead ([player state](http://wiki.sa-mp.com/wiki/Players
 #### <a name="fcnpc_isvalid">FCNPC_IsValid`(npcid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to check.
-> * **Return values:**
->   * `1`: The function executed successfully. The given ID is a valid playerid, is online and is an NPC created by FCNPC.
->   * `0`: The function executed successfully. The given ID is an invalid playerid, or the playerid given is not online, or the playerid given is not an NPC created by FCNPC.
+> * **Return values (bool):**
+>   * `true`: The function executed successfully. The given ID is a valid playerid, is online and is an NPC created by FCNPC.
+>   * `false`: The function executed successfully. The given ID is an invalid playerid, or the playerid given is not online, or the playerid given is not an NPC created by FCNPC.
 
 Checks whether a given ID is a valid NPC. This function returns 0 in `OnPlayerConnect` for newly created NPC.
 
@@ -153,20 +153,20 @@ Checks whether a given ID is a valid NPC. This function returns 0 in `OnPlayerCo
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to check.
 >   * `forplayerid`: The ID of the player to check.
-> * **Return values:**
->   * `1`: The function executed successfully. The NPC is streamed in for the given player.
->   * `0`:
+> * **Return values (bool):**
+>   * `true`: The function executed successfully. The NPC is streamed in for the given player.
+>   * `false`:
 >     * The function executed successfully. The NPC is not streamed in for the given player.
 >     * The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC, or the forplayerid given was invalid, or the forplayerid given was not online, or the given forplayerid is the NPC.
 
 Checks whether an NPC is streamed in for the given player.
 
-#### <a name="fcnpc_isstreamedinforanyone">FCNPC_IsStreamedForAnyone`(npcid)`</a>
+#### <a name="fcnpc_isstreamedinforanyone">FCNPC_IsStreamedInForAnyone`(npcid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC to check.
-> * **Return values:**
->   * `1`: The function executed successfully. The NPC is streamed in for at least one player.
->   * `0`:
+> * **Return values (bool):**
+>   * `true`: The function executed successfully. The NPC is streamed in for at least one player.
+>   * `false`:
 >     * The function executed successfully. The NPC is not streamed in for any player.
 >     * The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC.
 
@@ -276,13 +276,13 @@ Destroys move path from the memory.
 #### <a name="fcnpc_isvalidmovepath">FCNPC_IsValidMovePath`(pathid)`</a>
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
-> * **Return values:**
->   * `1`: The function executed successfully. The move path is valid.
->   * `0`: The function failed to execute. An invalid move path id was given.
+> * **Return values (bool):**
+>   * `true`: The function executed successfully. The move path is valid.
+>   * `false`: The function failed to execute. An invalid move path id was given.
 
 Checks whether a move path is valid.
 
-#### <a name="fcnpc_addpointtopath">FCNPC_AddPointToPath`(pathid, Float:x, Float:y, Float:z)`</a>
+#### <a name="fcnpc_addpointtomovepath">FCNPC_AddPointToMovePath`(pathid, Float:x, Float:y, Float:z)`</a>
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 >   * `Float:x`: The X coordinate to position the point at.
@@ -294,7 +294,7 @@ Checks whether a move path is valid.
 
 Adds point to the move path.
 
-#### <a name="fcnpc_addpointstopath">FCNPC_AddPointsToPath`(pathid, Float:points[][3], const size = sizeof(points))`</a>
+#### <a name="fcnpc_addpointstomovepath">FCNPC_AddPointsToMovePath`(pathid, Float:points[][3], const size = sizeof(points))`</a>
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 >   * `Float:points[][3]`: The array of the array of coordinate points.
@@ -305,7 +305,7 @@ Adds point to the move path.
 
 Adds points to the move path.
 
-#### <a name="fcnpc_addpointstopath2">FCNPC_AddPointsToPath2`(pathid, Float:points_x[], Float:points_y[], Float:points_z[], const size = sizeof(points_x))`</a>
+#### <a name="fcnpc_addpointstomovepath2">FCNPC_AddPointsToMovePath2`(pathid, Float:points_x[], Float:points_y[], Float:points_z[], const size = sizeof(points_x))`</a>
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 >   * `Float:points_x[]`: The array of the X coordinate points.
@@ -318,7 +318,7 @@ Adds points to the move path.
 
 Adds points to the move path.
 
-#### <a name="fcnpc_removepointfrompath">FCNPC_RemovePointFromPath`(pathid, pointid)`</a>
+#### <a name="fcnpc_removepointfrommovepath">FCNPC_RemovePointFromMovePath`(pathid, pointid)`</a>
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 >   * `pointid`: The ID of the move path point.
@@ -328,17 +328,17 @@ Adds points to the move path.
 
 Removes point from the move path.
 
-#### <a name="fcnpc_isvalidmovepoint">FCNPC_IsValidMovePoint`(pathid, pointid)`</a>
+#### <a name="fcnpc_isvalidmovepathpoint">FCNPC_IsValidMovePathPoint`(pathid, pointid)`</a>
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 >   * `pointid`: The ID of the move path point.
-> * **Return values:**
->   * `1`: The function executed successfully. The move path point is valid.
->   * `0`: The function failed to execute. An invalid move path id or point id was given.
+> * **Return values (bool):**
+>   * `true`: The function executed successfully. The move path point is valid.
+>   * `false`: The function failed to execute. An invalid move path id or point id was given.
 
 Checks whether a move path point is valid.
 
-#### <a name="fcnpc_getmovepoint">FCNPC_GetMovePoint`(pathid, pointid, &Float:x, &Float:y, &Float:z)`</a>
+#### <a name="fcnpc_getmovepathpoint">FCNPC_GetMovePathPoint`(pathid, pointid, &Float:x, &Float:y, &Float:z)`</a>
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 >   * `pointid`: The ID of the move path point.
@@ -351,7 +351,7 @@ Checks whether a move path point is valid.
 
 Gets a move path point coordinates.
 
-#### <a name="fcnpc_getnumbermovepoint">FCNPC_GetNumberMovePoint`(pathid)`</a>
+#### <a name="fcnpc_getnumbermovepathpoint">FCNPC_GetNumberMovePathPoint`(pathid)`</a>
 > * **Parameters:**
 >   * `pathid`: The ID of the move path.
 > * **Return values:**
@@ -400,4 +400,4 @@ Moves an NPC by the move path.
 
 # Move Paths
 
-# MapAndreas
+# MapAndreas & ColAndreas
