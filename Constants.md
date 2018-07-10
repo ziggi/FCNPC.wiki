@@ -1,6 +1,5 @@
 [Home](Home) ▸ **Constants**
 
-Don't try to change these constants. If you do, you might break the plugin.
 ```Pawn
 #define FCNPC_INCLUDE_VERSION		The current FCNPC include version.
 
@@ -23,6 +22,8 @@ Don't try to change these constants. If you do, you might break the plugin.
 
 #define FCNPC_INVALID_MOVEPATH_ID	(-1)
 #define FCNPC_INVALID_RECORD_ID		(-1)
+
+#undef FCNPC_DISABLE_VERSION_CHECK
 ```
 
 ##### FCNPC_DISABLE_VERSION_CHECK
