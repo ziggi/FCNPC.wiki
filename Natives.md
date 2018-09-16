@@ -14,12 +14,14 @@
 >   * If you change this in one of your running scripts, it will change in every other running script as well. In other words, this is a global value.
 
 Set the tick rate at which the plugin should update.
+***
 
 #### <a name="fcnpc_gettickrate">FCNPC_GetTickRate`()`</a>
 > * **Parameters:** This function has no parameters.
 > * **Return values:** The tick rate.
 
 Get the tick rate set in [FCNPC_SetTickRate](#fcnpc_settickrate).
+***
 
 #### <a name="fcnpc_setupdaterate">FCNPC_SetUpdateRate`(rate)`</a>
 > * **Parameters:**
@@ -34,12 +36,14 @@ Get the tick rate set in [FCNPC_SetTickRate](#fcnpc_settickrate).
 >   * If you change this in one of your running scripts, it will change in every other running script as well. In other words, this is a global value.
 
 Set the update rate at which the plugin should [update](./Callbacks#fcnpc_onupdate) every NPC.
+***
 
 #### <a name="fcnpc_getupdaterate">FCNPC_GetUpdateRate`()`</a>
 > * **Parameters:** This function has no parameters.
 > * **Return values:** The update rate.
 
 Get the update rate set in [FCNPC_SetUpdateRate](#fcnpc_setupdaterate).
+***
 
 #### <a name="fcnpc_initmapandreas">FCNPC_InitMapAndreas`(address)`</a>
 > * **Parameters:**
@@ -62,6 +66,7 @@ Stores the memory address of MapAndreas in the FCNPC plugin so that the map data
 >   * `INVALID_PLAYER_ID`: The function failed to execute. An invalid name was given, or there was already another player connected with the given name, or the server was full, or `maxnpc` in `server.cfg` was reached.
 
 Connect an NPC to the server. Or, if an NPC are already connected to the server, returns his ID.
+***
 
 #### <a name="fcnpc_destroy">FCNPC_Destroy`(npcid)`</a>
 > * **Parameters:**
@@ -71,6 +76,7 @@ Connect an NPC to the server. Or, if an NPC are already connected to the server,
 >   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC.
 
 Disconnect an NPC from the server.
+***
 
 #### <a name="fcnpc_spawn">FCNPC_Spawn`(npcid, skinid, Float:x, Float:y, Float:z)`</a>
 > * **Parameters:**
@@ -87,6 +93,7 @@ Disconnect an NPC from the server.
 >   * If the NPC has already been spawned a **first** time or is dead, use [FCNPC_Respawn](#fcnpc_respawn) instead.
 
 Spawn an NPC for the **first** time.
+***
 
 #### <a name="fcnpc_respawn">FCNPC_Respawn`(npcid)`</a>
 > * **Parameters:**
@@ -102,6 +109,7 @@ Spawn an NPC for the **first** time.
 >   * If the NPC has not yet been spawned a **first** time, use [FCNPC_Spawn](#fcnpc_spawn) instead.
 
 Respawn an NPC.
+***
 
 #### <a name="fcnpc_kill">FCNPC_Kill`(npcid)`</a>
 > * **Parameters:**
@@ -128,6 +136,7 @@ Kill an NPC.
 >     * The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC.
 
 Checks whether an NPC is spawned.
+***
 
 #### <a name="fcnpc_isdead">FCNPC_IsDead`(npcid)`</a>
 > * **Parameters:**
@@ -139,6 +148,7 @@ Checks whether an NPC is spawned.
 >     * The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC.
 
 Checks whether an NPC is dead ([player state](http://wiki.sa-mp.com/wiki/Playerstates) == `PLAYER_STATE_WASTED`).
+***
 
 #### <a name="fcnpc_isvalid">FCNPC_IsValid`(npcid)`</a>
 > * **Parameters:**
@@ -148,6 +158,7 @@ Checks whether an NPC is dead ([player state](http://wiki.sa-mp.com/wiki/Players
 >   * `false`: The function executed successfully. The given ID is an invalid playerid, or the playerid given is not online, or the playerid given is not an NPC created by FCNPC.
 
 Checks whether a given ID is a valid NPC. This function returns 0 in `OnPlayerConnect` for newly created NPC.
+***
 
 #### <a name="fcnpc_isstreamedin">FCNPC_IsStreamedIn`(npcid, forplayerid)`</a>
 > * **Parameters:**
@@ -160,6 +171,7 @@ Checks whether a given ID is a valid NPC. This function returns 0 in `OnPlayerCo
 >     * The function failed to execute. An invalid playerid was given, or the playerid given was not online, or the playerid given was not an NPC, or the forplayerid given was invalid, or the forplayerid given was not online, or the given forplayerid is the NPC.
 
 Checks whether an NPC is streamed in for the given player.
+***
 
 #### <a name="fcnpc_isstreamedinforanyone">FCNPC_IsStreamedInForAnyone`(npcid)`</a>
 > * **Parameters:**
@@ -188,6 +200,7 @@ Checks whether an NPC is streamed in for any player.
 >   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC.
 
 Sets animation to NPC by changing sync data. Animation is replayed after restreaming. Needs to use FCNPC_ResetAnimation (with small delay) before replay the current animation.
+***
 
 #### <a name="fcnpc_setanimationbyname">FCNPC_SetAnimationByName`(npcid, name[], Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
 > * **Parameters:**
@@ -204,6 +217,7 @@ Sets animation to NPC by changing sync data. Animation is replayed after restrea
 >   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC.
 
 Sets the animation to the NPC by changing sync data. Animation is replayed after restreaming. Needs to use FCNPC_ResetAnimation (with small delay) before replay the current animation.
+***
 
 #### <a name="fcnpc_resetanimation">FCNPC_ResetAnimation`(npcid)`</a>
 > * **Parameters:**
@@ -213,6 +227,7 @@ Sets the animation to the NPC by changing sync data. Animation is replayed after
 >   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC.
 
 Resets the animation to the NPC by changing the sync data.
+***
 
 #### <a name="fcnpc_getanimation">FCNPC_GetAnimation`(npcid, &animationid = 0, &Float:fDelta = 4.1, &loop = 0, &lockx = 1, &locky = 1, &freeze = 0, &time = 1)`</a>
 > * **Parameters:**
@@ -229,6 +244,7 @@ Resets the animation to the NPC by changing the sync data.
 >   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC.
 
 Gets the animation from the NPC sync data.
+***
 
 #### <a name="fcnpc_applyanimation">FCNPC_ApplyAnimation`(npcid, animlib[], animname[], Float:fDelta = 4.1, loop = 0, lockx = 1, locky = 1, freeze = 0, time = 1)`</a>
 > * **Parameters:**
@@ -246,6 +262,7 @@ Gets the animation from the NPC sync data.
 >   * `0`: The function failed to execute. An invalid playerid was given, or the playerid given was not an NPC.
 
 Sends the RPC packets to the streamed players, works like ApplyAnimation (should be recalled after restreaming).
+***
 
 #### <a name="fcnpc_clearanimations">FCNPC_ClearAnimations`(npcid)`</a>
 > * **Parameters:**
@@ -263,6 +280,7 @@ Clears all animations for the given player by sending RPC packet to the streamed
 >   * The function returns created move path id.
 
 Creates new move path.
+***
 
 #### <a name="fcnpc_destroymovepath">FCNPC_DestroyMovePath`(pathid)`</a>
 > * **Parameters:**
@@ -272,6 +290,7 @@ Creates new move path.
 >   * `0`: The function failed to execute. An invalid move path id was given.
 
 Destroys move path from the memory.
+***
 
 #### <a name="fcnpc_isvalidmovepath">FCNPC_IsValidMovePath`(pathid)`</a>
 > * **Parameters:**
@@ -281,6 +300,7 @@ Destroys move path from the memory.
 >   * `false`: The function failed to execute. An invalid move path id was given.
 
 Checks whether a move path is valid.
+***
 
 #### <a name="fcnpc_addpointtomovepath">FCNPC_AddPointToMovePath`(pathid, Float:x, Float:y, Float:z)`</a>
 > * **Parameters:**
@@ -293,6 +313,7 @@ Checks whether a move path is valid.
 >   * `0`: The function failed to execute. An invalid move path id was given.
 
 Adds point to the move path.
+***
 
 #### <a name="fcnpc_addpointstomovepath">FCNPC_AddPointsToMovePath`(pathid, Float:points[][3], const size = sizeof(points))`</a>
 > * **Parameters:**
@@ -304,6 +325,7 @@ Adds point to the move path.
 >   * `0`: The function failed to execute. An invalid move path id was given.
 
 Adds points to the move path.
+***
 
 #### <a name="fcnpc_addpointstomovepath2">FCNPC_AddPointsToMovePath2`(pathid, Float:points_x[], Float:points_y[], Float:points_z[], const size = sizeof(points_x))`</a>
 > * **Parameters:**
@@ -317,6 +339,7 @@ Adds points to the move path.
 >   * `0`: The function failed to execute. An invalid move path id was given.
 
 Adds points to the move path.
+***
 
 #### <a name="fcnpc_removepointfrommovepath">FCNPC_RemovePointFromMovePath`(pathid, pointid)`</a>
 > * **Parameters:**
@@ -327,6 +350,7 @@ Adds points to the move path.
 >   * `0`: The function failed to execute. An invalid move path id or point id was given.
 
 Removes point from the move path.
+***
 
 #### <a name="fcnpc_isvalidmovepathpoint">FCNPC_IsValidMovePathPoint`(pathid, pointid)`</a>
 > * **Parameters:**
@@ -337,6 +361,7 @@ Removes point from the move path.
 >   * `false`: The function failed to execute. An invalid move path id or point id was given.
 
 Checks whether a move path point is valid.
+***
 
 #### <a name="fcnpc_getmovepathpoint">FCNPC_GetMovePathPoint`(pathid, pointid, &Float:x, &Float:y, &Float:z)`</a>
 > * **Parameters:**
@@ -350,6 +375,7 @@ Checks whether a move path point is valid.
 >   * `0`: The function failed to execute. An invalid move path id or point id was given.
 
 Gets a move path point coordinates.
+***
 
 #### <a name="fcnpc_getnumbermovepathpoint">FCNPC_GetNumberMovePathPoint`(pathid)`</a>
 > * **Parameters:**
@@ -359,6 +385,7 @@ Gets a move path point coordinates.
 >   * The number of the move points in the move path.
 
 Gets the number of the move points in the move path.
+***
 
 #### <a name="fcnpc_gobymovepath">FCNPC_GoByMovePath`(npcid, pathid, type = FCNPC_MOVE_TYPE_AUTO, Float:speed = FCNPC_MOVE_SPEED_AUTO, bool:UseMapAndreas = false, Float:radius = 0.0, bool:setangle = true, Float:dist_offset = 0.0)`</a>
 > * **Parameters:**
