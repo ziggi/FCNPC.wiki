@@ -7,6 +7,7 @@
 > * **Return values:** This callback does not handle returns.
 
 Gets called when an NPC gets [created](./Natives#fcnpc_create).
+***
 
 #### <a name="fcnpc_ondestroy">FCNPC_OnDestroy`(npcid)`</a>
 > * **Parameters:**
@@ -14,6 +15,7 @@ Gets called when an NPC gets [created](./Natives#fcnpc_create).
 > * **Return values:** This callback does not handle returns.
 
 Gets called when an NPC gets [destroyed](./Natives#fcnpc_destroy), or when an NPC gets disconnected from the server (kicked/banned).
+***
 
 #### <a name="fcnpc_onspawn">FCNPC_OnSpawn`(npcid)`</a>
 > * **Parameters:**
@@ -21,6 +23,7 @@ Gets called when an NPC gets [destroyed](./Natives#fcnpc_destroy), or when an NP
 > * **Return values:** This callback does not handle returns.
 
 Gets called when an NPC gets [spawned](./Natives#fcnpc_spawn) for the **first** time.
+***
 
 #### <a name="fcnpc_onrespawn">FCNPC_OnRespawn`(npcid)`</a>
 > * **Parameters:**
@@ -28,6 +31,7 @@ Gets called when an NPC gets [spawned](./Natives#fcnpc_spawn) for the **first** 
 > * **Return values:** This callback does not handle returns.
 
 Gets called when an NPC gets [respawned](./Natives#fcnpc_respawn).
+***
 
 #### <a name="fcnpc_ondeath">FCNPC_OnDeath`(npcid, killerid, reason)`</a>
 > * **Parameters:**
@@ -37,6 +41,7 @@ Gets called when an NPC gets [respawned](./Natives#fcnpc_respawn).
 > * **Return values:** This callback does not handle returns.
 
 Gets called when an NPC gets killed [programmatically](./Natives#fcnpc_kill), or when an NPC gets killed by another player, or when an NPC gets killed by being inside an exploding vehicle. 
+***
 
 #### <a name="fcnpc_onupdate">FCNPC_OnUpdate`(npcid)`</a>
 > * **Parameters:**
@@ -69,6 +74,7 @@ Gets called when an NPC gets updated by the plugin.
 >   * This callback is not called when the NPC is [invulnerable](./Natives#fcnpc_setinvulnerable).
 
 Gets called when an NPC takes damage from a player or other NPC.
+***
 
 #### <a name="fcnpc_ongivedamage">FCNPC_OnGiveDamage`(npcid, damagedid, Float:amount, weaponid, bodypart)`</a>
 > * **Parameters:**
@@ -113,6 +119,7 @@ Gets called when an NPC reaches his [FCNPC_GoTo](./Natives#fcnpc_goto) or [FCNPC
 >   * See [OnPlayerWeaponShot](http://wiki.sa-mp.com/wiki/OnPlayerWeaponShot) for any other notes.
 
 Gets called when an NPC fires a shot from a weapon, or when [FCNPC_TriggerWeaponShot](./Natives#fcnpc_triggerweaponshot) is called.
+***
 
 #### <a name="fcnpc_onweaponstatechange">FCNPC_OnWeaponStateChange`(npcid, weapon_state)`</a>
 > * **Parameters:**
@@ -134,6 +141,7 @@ Gets called when an NPC changes weapon state or when [FCNPC_SetWeaponState](./Na
 >   * NPCs can't stream each other, only players can stream NPCs.
 
 Gets called when an NPC is streamed in by a player.
+***
 
 #### <a name="fcnpc_onstreamout">FCNPC_OnStreamOut`(npcid, forplayerid)`</a>
 > * **Parameters:**
@@ -156,6 +164,7 @@ Gets called when an NPC is streamed out by a player.
 >   * This callback is not called when [FCNPC_PutInVehicle](./Natives#fcnpc_putinvehicle) is used.
 
 Gets called when an NPC [enters](./Natives#fcnpc_entervehicle) a vehicle.
+***
 
 #### <a name="fcnpc_onvehicleexitcomplete">FCNPC_OnVehicleExitComplete`(npcid, vehicleid)`</a>
 > * **Parameters:**
@@ -166,6 +175,7 @@ Gets called when an NPC [enters](./Natives#fcnpc_entervehicle) a vehicle.
 >   * This callback is not called when [FCNPC_RemoveFromVehicle](./Natives#fcnpc_removefromvehicle) is used.
 
 Gets called when an NPC [exits](./Natives#fcnpc_exitvehicle) a vehicle.
+***
 
 #### <a name="fcnpc_onvehicletakedamage">FCNPC_OnVehicleTakeDamage`(npcid, issuerid, vehicleid, Float:amount, weaponid, Float:fX, Float:fY, Float:fZ)`</a>
 > * **Parameters:**
@@ -208,6 +218,7 @@ Nodes are `.dat` files containing information regarding ped on foot and vehicle 
 > * **Return values:** This callback does not handle returns.
 
 Gets called when an NPC finishes playing a complete node file, or when [FCNPC_StopPlayingNode](./Natives#fcnpc_stopplayingnode) is called, or when an NPC gets [destroyed](./Natives#fcnpc_destroy), or when an NPC gets [killed](./Natives#fcnpc_kill) programatically or via damage, or when an NPC starts playing another [node](./Natives#fcnpc_playnode), or when [FCNPC_OnFinishNodePoint](#fcnpc_onfinishnodepoint) returns `0`, or when [FCNPC_OnChangeNode](#fcnpc_onchangenode) returns `0`, or when the plugin can't find a new node for the NPC to play.
+***
 
 #### <a name="fcnpc_onfinishnodepoint">FCNPC_OnFinishNodePoint`(npcid, nodeid, pointid)`</a>
 > * **Parameters:**
@@ -219,6 +230,7 @@ Gets called when an NPC finishes playing a complete node file, or when [FCNPC_St
 >   * `0`: The NPC will stop playing the node.
 
 Gets called when an NPC passes a point in a node.
+***
 
 #### <a name="fcnpc_onchangenode">FCNPC_OnChangeNode`(npcid, newnodeid, oldnodeid)`</a>
 > * **Parameters:**
@@ -243,6 +255,7 @@ Move paths are a sequence of coordinates that an NPC can move along. With [norma
 > * **Return values:** This callback does not handle returns.
 
 Gets called when an NPC finishes moving along a complete move path, or when [FCNPC_OnFinishMovePathPoint](#fcnpc_onfinishmovepathpoint) returns `0`.
+***
 
 #### <a name="fcnpc_onfinishmovepathpoint">FCNPC_OnFinishMovePathPoint`(npcid, pathid, pointid)`</a>
 > * **Parameters:**
