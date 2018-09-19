@@ -4,13 +4,13 @@
 
 #### <a name="fcnpc_settickrate">FCNPC_SetTickRate`(rate)`</a>
 > * **Parameters:**
->   * `rate`: The amount of server ticks it takes for the plugin to update.
+>   * `rate`: The time in ms the plugin updates.
 > * **Return values:**
 >   * `1`: The function executed successfully.
 >   * `0`: The function failed to execute. A rate < `0` was given.
 > * **Notes:**
 >   * Defaults to `5` if not set manually in any script.
->   * To get the time in ms the plugin updates, multiply the tick rate by the SA-MP server [sleep time](http://wiki.sa-mp.com/wiki/Server.cfg) set in `server.cfg`.
+>   * The plugin uses this value to keep track of the time passed. Therefore it has to be the same as the SA-MP server [sleep time](http://wiki.sa-mp.com/wiki/Server.cfg) set in `server.cfg`.
 >   * If you change this in one of your running scripts, it will change in every other running script as well. In other words, this is a global value.
 
 Set the tick rate at which the plugin should update.
