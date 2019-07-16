@@ -270,3 +270,14 @@ Gets called when an NPC passes a point in a move path.
 
 # MapAndreas & ColAndreas
 #### <a name="fcnpc_onchangeheightpos">FCNPC_OnChangeHeightPos`(npcid, Float:newz, Float:oldz)`</a>
+> * **Parameters:**
+>   * `npcid`: The ID of the NPC that changed height position.
+>   * `Float:new_z`: The new height position of the NPC.
+>   * `Float:old_z`: The old height position of the NPC.
+> * **Return values:**
+>   * `1`: The NPC will change height position.
+>   * `0`: The NPC will not change height position and remain at the current height position.
+> * **Notes:**
+>   * This callback is disabled by default. See [FCNPC_SetMinHeightPosCall](./Natives#fcnpc_setminheightposcall) to enable it.
+
+Gets called when an NPC changes height position while moving, or when an NPC changes height position while under the influence of a [velocity](./Natives#fcnpc_setvelocity) change.
