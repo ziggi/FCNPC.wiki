@@ -1,5 +1,7 @@
 [Home](Home) ▸ **Natives**
 
+# THIS SECTION WILL BE COMPLETED ONCE FCNPC 2.0 IS STABLE AND IS RELEASED, TO PREVENT DOING WORK TWICE, SINCE A LOT HAS CHANGED FOR THAT VERSION
+
 # Global
 
 #### <a name="fcnpc_settickrate">FCNPC_SetTickRate`(rate)`</a>
