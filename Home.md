@@ -14,11 +14,11 @@ The latest version can be found on the [releases page](/ziggi/FCNPC/releases) fo
 * Put the `FCNPC.inc` file in the `pawno/include` folder. It supports both the non-0.3.DL SA-MP version and the 0.3.DL SA-MP version.
 * Put `#include <FCNPC>` in the filterscript/gamemode you want to use the plugin in.
 * Enable [lag compensation](http://wiki.sa-mp.com/wiki/Lag_Compensation) in `server.cfg` if not done already. This is to ensure that [OnPlayerWeaponShot](http://wiki.sa-mp.com/wiki/OnPlayerWeaponShot) will be called, and as a result NPC vehicle damage will work.
-* If your NPCs will use MapAndreas, initialize MapAndreas in your gamemode by putting the following line under [OnGameModeInit](http://wiki.sa-mp.com/wiki/OnGameModeInit) if not done already.
+* If your NPCs will use MapAndreas, initialize MapAndreas in your gamemode by putting the following line under [OnGameModeInit](http://wiki.sa-mp.com/wiki/OnGameModeInit) if not done already. You also don't need to load the MapAndreas separately in `server.cfg`, since FCNPC loads this automatically!
 ```Pawn
 MapAndreas_Init(MAP_ANDREAS_MODE_FULL);
 ```
-* If your NPCs will use ColAndreas, initialize ColaAndreas in your gamemode by putting the following line under [OnGameModeInit](http://wiki.sa-mp.com/wiki/OnGameModeInit) if not done already.
+* If your NPCs will use ColAndreas, initialize ColaAndreas in your gamemode by putting the following line under [OnGameModeInit](http://wiki.sa-mp.com/wiki/OnGameModeInit) if not done already. You also don't need to load the ColAndreas separately in `server.cfg`, since FCNPC loads this automatically!
 ```Pawn
 CA_Init();
 ```
