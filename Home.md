@@ -1,32 +1,26 @@
-Everything in the plugin is prefixed with `FCNPC_`.<br />
-Questions can be asked in the [forum thread](http://forum.sa-mp.com/showthread.php?t=428066), or in the [Russian forum thread](http://forum.sa-mp.com/showthread.php?t=602965).
-* [Constants](./Constants)
-* [Callbacks](./Callbacks)
-* [Natives](./Natives)
-* [Standard NPC alternatives](./Standard-NPC-Alternatives)
-* [Actor alternatives](./Actor-Alternatives)
-
 ## Requirements
-* A [samp version](http://sa-mp.com/download.php) which is compatible with the latest FCNPC version.
-* Optionally, [MapAndreas](https://github.com/Southclaws/samp-plugin-mapandreas) or [ColAndreas](http://forum.sa-mp.com/showthread.php?t=586068), for better NPC height positioning.
+* A [SA-MP version](http://sa-mp.com/download.php) which is compatible with the latest FCNPC version. Both the latest non-0.3.DL SA-MP version and the latest 0.3.DL SA-MP version are supported.
 * Optionally, [foreach](https://github.com/Open-GTO/foreach), to add the ability to use: `foreach (new npcid : FCNPC)`.
 
 ## Download
-The latest version can be found on the [releases page](/ziggi/FCNPC/releases).
+The latest version can be found on the [releases page](/ziggi/FCNPC/releases) for both the latest non-0.3.DL SA-MP version and the latest 0.3.DL SA-MP version.
 
 ## Installation
 * Add a `maxnpc` line in the `server.cfg` file if one does not already exist and set it to the maximum amount of NPCs you want. Make sure it is not more than `maxplayers`, else increase that value.
 * Create a `plugins` folder in the root of the server directory if one does not already exist.
-* Put the `FCNPC.dll` file (for Windows) or the `FCNPC.so` file (for Linux) in the `plugins` folder.
+* Put the `FCNPC.dll` file (for Windows) or the `FCNPC.so` file (for Linux) in the `plugins` folder if you're using the non-0.3.DL SA-MP version, otherwise put the `FCNPC-DL.dll` file (for Windows) or the `FCNPC-DL.so` file (for Linux) in the `plugins` folder if you're using the 0.3.DL SA-MP version.
 * Add a `plugins` line in the `server.cfg` file if one does not already exist.
-* Add `FCNPC` (for Windows) or `FCNPC.so` (for Linux) to that line. If there is already another plugin on that line, separate the plugins by using a space between them.
-* Put the `FCNPC.inc` file in the `pawno/include` folder.
+* Add `FCNPC` (for Windows) or `FCNPC.so` (for Linux) to that line if you're using the non-0.3.DL SA-MP version, otherwise add `FCNPC-DL` (for Windows) or `FCNPC-DL.so` (for Linux) to that line if you're using the 0.3.DL SA-MP version. If there is already another plugin on that line, separate the plugins by using a space between them.
+* Put the `FCNPC.inc` file in the `pawno/include` folder. It supports both the non-0.3.DL SA-MP version and the 0.3.DL SA-MP version.
 * Put `#include <FCNPC>` in the filterscript/gamemode you want to use the plugin in.
 * Enable [lag compensation](http://wiki.sa-mp.com/wiki/Lag_Compensation) in `server.cfg` if not done already. This is to ensure that [OnPlayerWeaponShot](http://wiki.sa-mp.com/wiki/OnPlayerWeaponShot) will be called, and as a result NPC vehicle damage will work.
-* If your NPCs will use MapAndreas, initialize MapAndreas as follows if not done already in one of your scripts in which you want to use FCNPC. If your script is a gamemode, put the following lines under [OnGameModeInit](http://wiki.sa-mp.com/wiki/OnGameModeInit). If it is a filterscript, put them under [OnFilterScriptInit](http://wiki.sa-mp.com/wiki/OnFilterScriptInit).
+* If your NPCs will use MapAndreas, initialize MapAndreas in your gamemode by putting the following line under [OnGameModeInit](http://wiki.sa-mp.com/wiki/OnGameModeInit) if not done already.
 ```Pawn
 MapAndreas_Init(MAP_ANDREAS_MODE_FULL);
-FCNPC_InitMapAndreas(MapAndreas_GetAddress());
+```
+* If your NPCs will use ColAndreas, initialize ColaAndreas in your gamemode by putting the following line under [OnGameModeInit](http://wiki.sa-mp.com/wiki/OnGameModeInit) if not done already.
+```Pawn
+CA_Init();
 ```
 
 ## Simplest Example Script
