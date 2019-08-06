@@ -209,7 +209,7 @@ Playback or recording files are `.rec` files containing information regarding va
 Gets called when an NPC finishes playing back a recording file, or when [FCNPC_StopPlayingPlayback](./Natives#fcnpc_stopplayingplayback) is called, or when an NPC gets [destroyed](./Natives#fcnpc_destroy), or when an NPC gets [killed](./Natives#fcnpc_kill) programatically or via damage, or when an NPC starts playing a [node](./Natives#fcnpc_playnode).
 
 # Nodes
-Nodes are `.dat` files containing information regarding ped on foot and vehicle paths. They are used by the game to let peds walk and drive on roads. The plugin can utilise these files to let an NPC move on the same paths from the game. The needed files are included in the [download](https://github.com/ziggi/FCNPC/releases) and should be put in the `scriptfiles/FCNPC/nodes` folder. To learn more about nodes and their structure, see [this](http://www.gtamodding.com/wiki/Paths_(GTA_SA)) page on the GTAModding wiki.
+Nodes are `.dat` files containing information regarding ped on foot and vehicle paths. They are used by the game to let peds walk and drive on roads. The plugin can utilise these files to let an NPC move on the same paths from the game. The needed files are included in the [download](https://github.com/ziggi/FCNPC/releases) and should be put in the `scriptfiles/FCNPC/nodes` folder. To learn more about nodes and their structure, see [this](http://www.gtamods.com/wiki/Paths_(GTA_SA)) page on the GTAModding wiki.
 
 #### <a name="fcnpc_onfinishnode">FCNPC_OnFinishNode`(npcid, nodeid)`</a>
 > * **Parameters:**
