@@ -18,7 +18,7 @@ The latest version can be found on the [releases page](/ziggi/FCNPC/releases) fo
 ```Pawn
 MapAndreas_Init(MAP_ANDREAS_MODE_FULL);
 ```
-* If your NPCs will use ColAndreas, initialize ColaAndreas in your gamemode by putting the following line under [OnGameModeInit](http://wiki.sa-mp.com/wiki/OnGameModeInit) if not done already. You also don't need to load the ColAndreas plugin separately in `server.cfg`, since FCNPC loads this automatically!
+* If your NPCs will use ColAndreas, initialize ColAndreas in your gamemode by putting the following line under [OnGameModeInit](http://wiki.sa-mp.com/wiki/OnGameModeInit) if not done already. You also don't need to load the ColAndreas plugin separately in `server.cfg`, since FCNPC loads this automatically!
 ```Pawn
 CA_Init();
 ```
