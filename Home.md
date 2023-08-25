@@ -6,7 +6,7 @@
 The latest version can be found on the [releases page](/ziggi/FCNPC/releases) for both the latest non-0.3.DL SA-MP version and the latest 0.3.DL SA-MP version.
 
 ## Migration from 1.8.6 to 2.0.6
-Just update your FCNPC.inc and change some callbacks and functions to a new look. You can see all reworked callbacks and functions [here](https://github.com/ziggi/FCNPC/releases/tag/v2.0.0-rc.1).
+Just update your FCNPC.inc and change some callbacks and functions to a new look. You can see all reworked callbacks and functions [here](https://github.com/ziggi/FCNPC/releases/tag/v2.0.0-rc.1) (breaking changes section).
 
 ## Installation
 * Add a `maxnpc` line in the `server.cfg` file if one does not already exist and set it to the maximum amount of NPCs you want. Make sure it is not more than `maxplayers`, else increase that value.
