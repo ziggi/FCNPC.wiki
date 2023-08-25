@@ -1,9 +1,9 @@
 ## Requirements
 * A [SA-MP version](https://www.sa-mp.com/download.php) which is compatible with the latest FCNPC version. Both the latest non-0.3.DL SA-MP version and the latest 0.3.DL SA-MP version are supported.
-* Optionally, [foreach](https://www.sa-mp.com/download.php), to add the ability to use: `foreach (new npcid : FCNPC)`.
+* Optionally, [foreach](https://github.com/Open-GTO/foreach), to add the ability to use: `foreach (new npcid : FCNPC)`.
 
 ## Download
-The latest version can be found on the [releases page](https://www.sa-mp.com/download.php) for both the latest non-0.3.DL SA-MP version and the latest 0.3.DL SA-MP version.
+The latest version can be found on the [releases page](/ziggi/FCNPC/releases) for both the latest non-0.3.DL SA-MP version and the latest 0.3.DL SA-MP version.
 
 ## Installation
 * Add a `maxnpc` line in the `server.cfg` file if one does not already exist and set it to the maximum amount of NPCs you want. Make sure it is not more than `maxplayers`, else increase that value.
