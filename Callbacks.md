@@ -1,6 +1,12 @@
 [Home](Home) ▸ **Callbacks**
 
 # General
+#### <a name="fcnpc_oncreate">FCNPC_OnInit`(npcid)`</a>
+> * **Return values:** This callback does not handle returns.
+
+Gets called when an FCNPC plugin are fully initialized (call [FCNPC_Create](../Natives#fcnpc_createname) here).
+***
+
 #### <a name="fcnpc_oncreate">FCNPC_OnCreate`(npcid)`</a>
 > * **Parameters:**
 >   * `npcid`: The ID of the NPC that connected to the server.
