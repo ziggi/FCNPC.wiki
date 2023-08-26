@@ -1,7 +1,7 @@
 [Home](Home) ▸ **Callbacks**
 
 # General
-#### <a name="fcnpc_oncreate">FCNPC_OnInit`(npcid)`</a>
+#### <a name="fcnpc_oninit">FCNPC_OnInit`()`</a>
 > * **Return values:** This callback does not handle returns.
 
 Gets called when an FCNPC plugin are fully initialized (call [FCNPC_Create](../Natives#fcnpc_createname) here).
