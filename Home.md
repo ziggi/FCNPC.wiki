@@ -36,7 +36,7 @@ This example filterscript creates an NPC named `FirstNPC` and spawns him at the 
 new myFirstNPC = INVALID_PLAYER_ID;
 
 #if defined FILTERSCRIPT
-public OnFilterScriptInit()
+public FCNPC_OnInit()
 {
 	myFirstNPC = FCNPC_Create("FirstNPC");
 	FCNPC_Spawn(myFirstNPC, 0, 0.0, 0.0, 3.1);
