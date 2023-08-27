@@ -1,6 +1,6 @@
 ## Requirements
 * A [SA-MP version](https://www.sa-mp.com/download.php) which is compatible with the latest FCNPC version. Both the latest non-0.3.DL SA-MP version and the latest 0.3.DL SA-MP version are supported.
-* Optionally, [foreach](https://github.com/Open-GTO/foreach), to add the ability to use: `foreach (new npcid : FCNPC)`.
+* Optionally, [foreach](https://github.com/Open-GTO/foreach) (include it before `FCNPC`), to add the ability to use: `foreach (new npcid : FCNPC)`.
 
 ## Download
 The latest version can be found on the [releases page](/ziggi/FCNPC/releases) for both the latest non-0.3.DL SA-MP version and the latest 0.3.DL SA-MP version.
